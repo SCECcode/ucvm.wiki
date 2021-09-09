@@ -72,7 +72,7 @@ git clone https://github.com/SCECCode/UCVMC.git
 3. Move to the UCVMC/largefiles subdirectory, the user will run:
 
 <pre>
-./get_large_files.py
+./get_largefiles.py
 </pre>
 
 This script runs in a terminal window and asks user which large file is to be retrieved and will display the message below when all requested large files are downloaded:
@@ -100,7 +100,7 @@ The required md5sum utility does not exist on Mac. If you are installing on a Ma
 5. Still in the UCVMC/largefiles subdirectory, to move the largefiles to the required directories for installation, the user will run:
 
 <pre>
-./stage_large_files.py
+./stage_largefiles.py
 </pre>
 
 The script will display the message below:
@@ -121,39 +121,6 @@ All required library and model files staged in ucvmc work directories.
 8. The automake tools will run, configure, make, install, which will build the system, and install it in the installation directory. The config, make, install process takes about 10 minutes.
 
 When the script completes successfully, it will display the following instructions:
-
-<pre>
-Installing UCVM software...
-
-Running aclocal
-
-Running automake
-
-Running autoconf
-
-Running ./configure for UCVM
-
-Making UCVM
-
-Installing UCVM
-
-Done installing UCVM!
-
-Thank you for installing UCVM. Please export the following library paths (note this is in Bash format):
-	LD_LIBRARY_PATH=/home/scec-00/maechlin/t1/lib/euclid3/lib:$LD_LIBRARY_PATH
-	LD_LIBRARY_PATH=/home/scec-00/maechlin/t1/lib/proj-5/lib:$LD_LIBRARY_PATH
-	LD_LIBRARY_PATH=/home/scec-00/maechlin/t1/model/cvms426/lib:$LD_LIBRARY_PATH
-	LD_LIBRARY_PATH=/home/scec-00/maechlin/t1/model/cencal/lib:$LD_LIBRARY_PATH
-	export LD_LIBRARY_PATH        
-        UCVM_INSTALL_PATH=/home/scec-00/maechlin/t1
-        export UCVM_INSTALL_PATH
-
-</pre>
-
-We recommend adding the above lines to the end of your ~/.bashrc file so that
-they are preserved for the next time you login.
-
-Once you have set these environment variables, return to the UCVMC source directory and type
 
 <pre>
 make check
