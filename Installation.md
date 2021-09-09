@@ -1,9 +1,12 @@
-UCVM Installation Options
-=========================
+#SCEC Unified Community Velocity Model (UCVM) Software
+## UCVM Installation Options
 
+* UCVM Website
+* UCVM Dockerhub Image in Docker on users computer
+* UCVM Linux installation from source code on users computer
 
-UCVM Installation from Souce Code
-=================================
+## UCVM Installation from Souce Code
+
 ### Required Software Stack
 
 UCVMC is developed for computers that use recent Linux distributions. We define a reference target computing environment. It uses GNU automake, C and Fortran compilers, and Python 3.8. We use the reference environment for development and testing. This is the supported computing environment. Our development environment is available on the USC Center for Advanced Research Computing (CARC) cluster computing environment, and should be readily available through most cloud providers. It may be possible to build and run UCVM in other computing environments, like MacOS, but we currently support only Linux distributions with specific compiler and software versions.
