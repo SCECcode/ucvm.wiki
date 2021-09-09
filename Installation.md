@@ -1,4 +1,4 @@
-#SCEC Unified Community Velocity Model (UCVM) Software
+# SCEC Unified Community Velocity Model (UCVM) Software
 ## UCVM Installation Options
 
 * UCVM Website
