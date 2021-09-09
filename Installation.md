@@ -2,8 +2,14 @@
 ## UCVM Installation Options
 
 * UCVM Website
+SCEC had developed a web-based Community Model Viewer
+[SCEC Community Model Viewer](http://moho.scec.org/UCVM_web/web/viewer.php)
+
 * UCVM Dockerhub Image in Docker on users computer
+[Dockerhub](https://dockerhub.com)
+
 * UCVM Linux installation from source code on users computer
+UCVM was designed to support geoscientists performing physics-based computational simulations of earthquakes. Research run large earthquake simulations run on supercomputers so UCVM was designed to be compiled and run on Linux-type computers. UCVM can be compiled and run using current Linux installation with recent GNU compilers, Python 3.8+, using the automake build system. Installation on Mac and Windows is not currently supported. We recommend the UCVM in Docker option for using UCVM on those systems.
 
 ## UCVM Installation from Souce Code
 
