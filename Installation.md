@@ -9,10 +9,9 @@ SCEC had developed a web-based Community Model Viewer
 [Dockerhub](https://dockerhub.com)
 
 * UCVM Linux installation from source code on users computer
-UCVM was designed to support geoscientists performing physics-based computational simulations of earthquakes. Research run large earthquake simulations run on supercomputers so UCVM was designed to be compiled and run on Linux-type computers. UCVM can be compiled and run using current Linux installation with recent GNU compilers, Python 3.8+, using the automake build system. Installation on Mac and Windows is not currently supported. We recommend the UCVM in Docker option for using UCVM on those systems.
+UCVM was designed to support geoscientists using computational methods to perform physics-based earthquakes simulations. UCVM can be compiled and run on computers with a current Linux installation and recent GNU compilers, Python 3.8+, and the automake build system. Installation on Mac and Windows is not currently supported. We recommend using the UCVM Docker option for those systems.
 
 ## UCVM Installation from Souce Code
-
 ### Required Software Stack
 The UCVM Software framework integrates a wide range of scientific software including software written in C, FORTRAN, and Python. This repository contains the core UCVM software which is primarily written in C. During the UCVM compile and installation process for UCVM, it retrieves the community velocity models selected by the user during installation. The required velocity model souce code and data files are retrieved from cloud storage during UCVM installation.
 
@@ -34,16 +33,18 @@ Optional Software for building MPI binaries:
 
 The following California velocity models packages are included as part of a standard UCVMC installation. Each of these models can be downloaded during the installation process:
 * SCEC CVM-S4.26: 'cvms5':'1.2G'
-* SCEC CCA06: 'cca':'9.2G'
-* SCEC CS17.3: 'cs173':'72G'
-* SCEC CS17.3H: 'cs173h':'72G'
 * SCEC CVM-S4: 'cvms4':'326M'
 * SCEC CVM-S4.26.M01: 'cvmsi':'1.6G'
 * USGS BayArea Velocity Model 0.8.3: 'cencal080':'21G'
 * SCEC CVM-H v15.1": 'cvmh':'1.6G'
-* Albacore: 'albacore':'2.3M'
-* Coachela Valley: 'cvlsu':'1M'
+* SCEC CCA06: 'cca':'9.2G'  [Tomography improved Central California model from CVM-S4 and USGS Cencal starting models.]
+* Albacore: 'albacore':'2.3M' [Albacore Offshore southern California model)
+* Coachela Valley: 'cvlsu':'1M' 
 * Imperial Valley: 'ivlsu':'1M'
+
+These two models represent "tiled" models created and used for CyberShake simulations. We preserve these models to support analysis and reproducibility of SCEC CyberShake results. Unless you are analyzing CyberShake results, it is unlikely you will want to install these.
+* SCEC CS17.3: 'cs173':'72G' [CyberShake Central California - 2017](https://strike.scec.org/scecpedia/CyberShake_Study_17.3#Velocity_Models)
+* SCEC CS17.3H: 'cs173h':'72G'[CyberShake Central Califorina w/ Harvard San Joaquin and Santa Maria Basins](https://strike.scec.org/scecpedia/UCVMC_CS17.3-H_plots)
 
 Two 1D models are defined in the ucvm codebase:
 * Southern California 1D Velocity Model
