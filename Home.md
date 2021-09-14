@@ -1,6 +1,6 @@
 # UCVM
-## Preliminary UCVM Software Release v21.10
-This is SCEC's UCVM source code repository for a preliminary version of UCVM software, expected to be released in Fall 2021. In this version of UCVM, we have integrated new velocity models and new capabilities. These changes are available on the **target** branch in this github repository.
+## Preliminary UCVM Software Release v21.10 - Wiki-based documentation
+This wiki documents SCEC's UCVM source code repository for a version of UCVM software that is expected to be released in Fall 2021. In this version of UCVM, we have integrated new velocity models and new capabilities. The most recent updates to UCVM are available on the **target** branch in this github repository.
 
 ## Web-based UCVM Documentation
 Over and technical information about UCVM is posted in the online UCVM github wiki: 
