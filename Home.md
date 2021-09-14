@@ -9,6 +9,14 @@ UCVM provides seismic velocity information for several California regions. Seism
 
 The Unified Community Velocity Model (UCVM) software framework is a collection of software tools designed to provide a standard interface to multiple, alternative, California velocity models. UCVM development is an interdisciplinary research collaboration involving geoscientists, computer scientists, and software developers. UCVM is used in high resolution 3D wave propagation simulations for California.
 
+## UCVM Access Options
+UCVM is open-source scientific software that is designed to be installed and run on recent Linux computers using GNU compilers. We are aware that the UCVM installation process is a significant barrier to use by the research community. To simplify access to UCVM, we've developed
+1. [UCVM Website](http://moho.scec.org/UCVM_web/web/viewer.php)
+2. [UCVM Dockerhub Images](https://github.com/SCECcode/ucvm_docker)
+3. [UCVM C-language source code for UCVM core functions](https://github.com/SCECcode/ucvm)
+4. [UCVM Python-based source code for UCVM plotting Libraries](https://github.com/SCECcode/ucvm_plotting)
+
+
 ## Modular UCVM
 To simplify UCVM software development, we have separated the previous version of the UCVM software (called UCVM v19.4) into a collection of compatible software packages. The following collection of repositories are now used to manage UCVM software.
 1. This UCVM github repository is for the [UCVM core package](https://github.com/SCECcode/ucvm.git) that provides the UCVM query interface.
@@ -30,11 +38,6 @@ Issue Tracking:
 Email:
 * Contact: software@scec.usc.edu
 
-## UCVM Access Options
-1. [http://moho.scec.org/UCVM_web/web/viewer.php UCVM Website]
-2. [https://hub.docker.com UCVM Dockerhub Images]
-3. [https://github.com/sceccode/ucvm UCVM C-language source code for UCVM core functions]
-4. [https://github.com/sceccode/ucvm_plotting Python-based source code for Python plotting Libraries]
 
 ## Project Support
 UCVM was developed with support from National Science Foundation (NSF), US Geological Survey (USGS), and other sources.
