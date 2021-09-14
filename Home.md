@@ -1,13 +1,10 @@
 # UCVM
-## Current UCVM Software Release v19.4
-The current UCVM software version is [UCVM v19.4.0](http://github.com/SCECcode/UCVMC/wiki) which was released in June 2019. We recommend that new users work with that version of the software because it contains improvements not found in earlier versions.
-
 ## Preliminary UCVM Software Release v21.10
-We have continued to integrate new velocity models and new capabilities into UCVM and have developed a preliminary version of a new UCVM v21.10. These changes are available on the target branch in this github repository. This preliminary version has not been released as an official UCVM release. 
+We have integrated new velocity models and new capabilities into UCVM and have developed a preliminary version of a new UCVM v21.10. These changes are available on the target branch in this github repository. This preliminary version has not been released as an official UCVM release. 
 
 ## Web-based UCVM Documentation
 Over and technical information about UCVM is posted in the online UCVM github wiki: 
-- [UCVM Wiki-based documentation](https://github.com/sceccode/ucvm/wiki)
+- [UCVM Wiki-based documentation](https://github.com/SCECcode/ucvm/wiki)
 
 ## Overview of SCEC UCVM
 The SCEC Unified Community Velocity Model (UCVM) software is used to access information, including estimated Vp and Vs seismic wave velocities and density, about the earth's crust. 
@@ -21,36 +18,34 @@ UCVM software repository contains a software codebase developed by  Patrick Smal
 ### Introduction
 The SCEC Unified Community Velocity Model (UCVM) software is used to access information, including estimated Vp and Vs seismic wave velocities and density, about the earth's crust. 
 
-UCVM provides seismic velocity information for several California regions. Seismic velocities of rocks and sediments at shallow depths determine how strongly an area will shake. By assigning velocities to rock types in the 3-D geologic model, geologists can gain an understanding of the extent of areas of low shear velocity that are most likely to experience localized strong shaking and future earthquake damage. An important application for the models accessible through UCVM is for use in computer simulations of California earthquakes.
-
-UCVM was developed with support from National Science Foundation (NSF), US Geological Survey (USGS), and other sources.
+UCVM provides seismic velocity information for several California regions. Seismic velocities of rocks and sediments at shallow depths determine how strongly an area will shake. By assigning velocities to rock types in the 3-D geologic model, geologists can gain an understanding of the extent of areas of low shear velocity that are most likely to experience localized strong shaking and future earthquake damage. An important application of UCVM is to help build simulation meshes used in computer simulations of California earthquakes.
 
 ## Modular UCVM
 To simplify UCVM software development, we have separated the UCVM v19.4 software distribution into a collection of compatible software packages. 
-- This UCVM github repository is for the [UCVM core package](https://github.com/SCECcode/ucvm.git) that provides the UCVM query interface. 
-- The velocity models are managed in their own github repositories (e.g. [CVM-S4](https://github.com/SCECcode/cvms), [CVM-H v15.1](https://github.com/SCECcode/cvmh), [CVM-S4.26](https://github.com/SCECcode/cvms5), [CVM-S4.26.M01](https://github.com/SCECcode/cvmsi)). 
-- UCVM plotting scripts are now located in the [UCVM plotting package](https://github.com/SCECcode/ucvm_plotting) github repository.
+1. This UCVM github repository is for the [UCVM core package](https://github.com/SCECcode/ucvm.git) that provides the UCVM query interface.
+2. The velocity models are managed in their own github repositories (e.g. [CVM-S4](https://github.com/SCECcode/cvms), [CVM-H v15.1](https://github.com/SCECcode/cvmh), [CVM-S4.26](https://github.com/SCECcode/cvms5), [CVM-S4.26.M01](https://github.com/SCECcode/cvmsi)).
+3. UCVM plotting scripts are now located in the [UCVM plotting package](https://github.com/SCECcode/ucvm_plotting) github repository.
 
 ## Documentation
 UCVM is distributed as open-source scientific software. It can be installed compiled and run on most Linux-based computer systems if the system includes software development tools including Python, C, and Fortran compilers, and other software tools.
 
 Online UCVM documentation is available at:
-*  https://github.com/SCECcode/ucvm/wiki
+*  [https://github.com/SCECcode/ucvm/wiki UCVM Wiki Documentation]
 
 Additional documentation advanced features and previous versions of UCVM are posted at:
-*  http://scec.usc.edu/scecpedia/UCVM
+*  [http://scec.usc.edu/scecpedia/UCVM UCVM SCECpedia Wiki Documentation]
  
 ## Software and User Support
 Issue Tracking:
-* GitHub: https://github.com/SCECcode/ucvm/issues
+* GitHub: [https://github.com/SCECcode/ucvm/issues UCVM Github Issues]
 Email:
 * Contact: software@scec.usc.edu
 
 ## UCVM Access Options
-(1) [http://moho.scec.org/UCVM_web/web/viewer.php UCVM Website]
-(2) [https://hub.docker.com UCVM Dockerhub Images]
-(3) [https://github.com/sceccode/ucvm UCVM C-language source code for UCVM core functions]
-(4) [https://github.com/sceccode/ucvm_plotting Python-based source code for Python plotting Libraries]
+1. [http://moho.scec.org/UCVM_web/web/viewer.php UCVM Website]
+2. [https://hub.docker.com UCVM Dockerhub Images]
+3. [https://github.com/sceccode/ucvm UCVM C-language source code for UCVM core functions]
+4. [https://github.com/sceccode/ucvm_plotting Python-based source code for Python plotting Libraries]
 
 ## Project Support
 UCVM was developed with support from National Science Foundation (NSF), US Geological Survey (USGS), and other sources.
