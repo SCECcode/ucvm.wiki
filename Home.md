@@ -27,14 +27,14 @@ To simplify UCVM software development, we have separated the previous version of
 UCVM is distributed as open-source scientific software. It can be installed compiled and run on most Linux-based computer systems if the system includes software development tools including Python, C, and Fortran compilers, and other software tools.
 
 Online UCVM documentation is available at:
-* [https://github.com/SCECcode/ucvm/wiki UCVM Wiki Documentation]
+* [UCVM Wiki Documentation](https://github.com/SCECcode/ucvm/wiki)
 
 Additional documentation advanced features and previous versions of UCVM are posted at:
-* [http://scec.usc.edu/scecpedia/UCVM UCVM SCECpedia Wiki Documentation]
+* [UCVM SCECpedia Wiki Documentation](http://scec.usc.edu/scecpedia/UCVM)
  
 ## Software and User Support
 Issue Tracking:
-* GitHub: [https://github.com/SCECcode/ucvm/issues UCVM Github Issues]
+* GitHub: [UCVM Github Issues](https://github.com/SCECcode/ucvm/issues)
 Email:
 * Contact: software@scec.usc.edu
 
@@ -49,7 +49,7 @@ Documentation on previous versions of the UCVMC software is posted on a SCEC web
 UCVM software repository contains a software codebase developed by  Patrick Small, Mei-Hui Su, Philip Maechling, David Gill, and others at SCEC.
 
 ## Preferred UCVM Software Reference
-If you use the UCVM software in your research, please include a reference to the following publication in your research publications. References help us obtain continued financial support for the development of the software. The preferred reference for the UCVM software is:
+References help us obtain continued financial support for the development of the UCVM software. If you use the UCVM software in your research, please include a reference to UCVM in your research publications. The preferred reference for the UCVM software is:
 
 Small, P., Gill, D., Maechling, P. J., Taborda, R., Callaghan, S., Jordan, T. H., Ely, G. P., Olsen, K. B., & Goulet, C. A. (2017). The SCEC Unified Community Velocity Model Software Framework. Seismological Research Letters, 88(5). doi:10.1785/0220170082.
 
