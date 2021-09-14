@@ -1,10 +1,10 @@
 # UCVM
 ## Preliminary UCVM Software Release v21.10
-We have integrated new velocity models and new capabilities into UCVM and have developed a preliminary version of a new UCVM v21.10. These changes are available on the target branch in this github repository. This preliminary version has not been released as an official UCVM release. 
+This is SCEC's UCVM source code repository for a preliminary version of UCVM software, expected to be released in Fall 2021. In this version of UCVM, we have integrated new velocity models and new capabilities. These changes are available on the **target** branch in this github repository.
 
 ## Web-based UCVM Documentation
 Over and technical information about UCVM is posted in the online UCVM github wiki: 
-- [UCVM Wiki-based documentation](https://github.com/SCECcode/ucvm/wiki)
+* [UCVM Wiki-based documentation](https://github.com/SCECcode/ucvm/wiki)
 
 ## Overview of SCEC UCVM
 The SCEC Unified Community Velocity Model (UCVM) software is used to access information, including estimated Vp and Vs seismic wave velocities and density, about the earth's crust. 
@@ -30,10 +30,10 @@ To simplify UCVM software development, we have separated the UCVM v19.4 software
 UCVM is distributed as open-source scientific software. It can be installed compiled and run on most Linux-based computer systems if the system includes software development tools including Python, C, and Fortran compilers, and other software tools.
 
 Online UCVM documentation is available at:
-*  [https://github.com/SCECcode/ucvm/wiki UCVM Wiki Documentation]
+* [https://github.com/SCECcode/ucvm/wiki UCVM Wiki Documentation]
 
 Additional documentation advanced features and previous versions of UCVM are posted at:
-*  [http://scec.usc.edu/scecpedia/UCVM UCVM SCECpedia Wiki Documentation]
+* [http://scec.usc.edu/scecpedia/UCVM UCVM SCECpedia Wiki Documentation]
  
 ## Software and User Support
 Issue Tracking:
