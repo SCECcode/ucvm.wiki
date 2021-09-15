@@ -36,7 +36,7 @@ Online UCVM documentation is available at:
 * [UCVM Wiki Documentation](https://github.com/SCECcode/ucvm/wiki)
 
 Additional documentation advanced features and previous versions of UCVM are posted at:
-* [UCVM SCECpedia Wiki Documentation](http://scec.usc.edu/scecpedia/UCVM)
+* [UCVM SCECpedia Wiki Documentation](http://strike.scec.org/scecpedia/UCVM)
  
 ## Software and User Support
 Issue Tracking:
@@ -44,12 +44,8 @@ Issue Tracking:
 Email:
 * Contact: software@scec.usc.edu
 
-
 ## Project Support
 UCVM was developed with support from National Science Foundation (NSF), US Geological Survey (USGS), and other sources.
-
-### Information about Previous Versions of UCVM
-Documentation on previous versions of the UCVMC software is posted on a SCEC website at [SCEC UCVM Documentation](http://scec.usc.edu/scecpedia/UCVM)
 
 ## UCVM Developers
 UCVM software repository contains a software codebase developed by  Patrick Small, Mei-Hui Su, Philip Maechling, David Gill, and others at SCEC.
