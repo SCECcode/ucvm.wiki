@@ -1,6 +1,18 @@
-### Required Software Stack
+## Ways to Access UCVM Velocity Models
+Users have serveral options for accessing the UCVM software:
 
-UCVMC is developed for computers that use recent Linux distributions. We define a reference target computing environment. It uses GNU automake, C and Fortran compilers, and Python 3.8. We use the reference environment for development and testing. This is the supported computing environment. Our development environment is available on the USC Center for Advanced Research Computing (CARC) cluster computing environment, and should be readily available through most cloud providers. It may be possible to build and run UCVM in other computing environments, like MacOS, but we currently support only Linux distributions with specific compiler and software versions.
+1. [SCEC Community Model Viewer (preliminary version)](http://moho.scec.org/UCVM_web/web/viewer.php)
+* No UCVM software installation required.
+2. Run UCVM Docker Images in a container on thier local computer
+* Users must install a free [Docker](https://docker.com) Docker software client on their computers. Then UCVM runs on the users computer.
+3. UCVM is used to build large simulation meshes for ground motion simulations. 
+* The UCVM has parallel extensions that use MPI to signicantly speed-up the extraction of material properties from California velocity models by using parallel extractions. To build and run UCVM on Linux clusters, users can retrieve [UCVM souce code](https://github.com/sceccode/ucvm.git) from Github and compile it on a Linux-type system using GNU compilers. 
+
+## Considerations before Building Docker from Source code
+* UCVM users may find the [UCVM Webviewer](http://moho.scec.org/UCVM_web/web/viewer.php) easier to use than building UCVM from source code. UCVM Docker images can be used for moderate UCVM queries, without requiring an installation of UCVM from source code. However, large parallel mesh extractions on supercomputer will require users to compile and run on systems with recent Linux and GNU Compilers.
+
+## Required Software Stack
+UCVM is developed for computers that use recent Linux distributions. We define a reference target computing environment. It uses GNU automake, C and Fortran compilers, and Python 3.8. We use the reference environment for development and testing. This is the supported computing environment. Our development environment is available on the USC Center for Advanced Research Computing (CARC) cluster computing environment, and should be readily available through most cloud providers. It may be possible to build and run UCVM in other computing environments, like MacOS, but we currently support only Linux distributions with specific compiler and software versions.
 * Linux operating system (e.g. Centos-8) x86_64-linux
 * vi or emacs
 * Automake, Autoconf build tools for Linux
@@ -14,7 +26,7 @@ External Libraries Installed by UCVMC:
 * Proj.5 projection library: http://trac.osgeo.org/proj/ (provided during installation)
 
 Optional Software for building MPI binaries:
-* openmpi 4.0.1
+* openmpi 4.0.2
 
 The following California velocity models packages are included as part of a standard UCVMC installation. Each of these models can be downloaded during the installation process:
 * SCEC CVM-S4.26: 'cvms5':'1.2G'
@@ -33,69 +45,57 @@ Two 1D models are defined in the ucvm codebase:
 * Southern California 1D Velocity Model
 * Northridge Region 1D Velocity Model
 
-### Standard UCVMC installation requires the following considerations:
+### Standard UCVM installation requires the following considerations:
 Installation will require two directories (1) the source directory, and (2) the installation directory. The source directory requires at least 23Gb of storage (231Gb with both CS17.3 and CS17.3H). The installation directory requires at least 21Gb of storage (165G with both CS17.3 and CS17.3H). While preparing to install UCVMC, users should identify filesystems on their computer that have these amounts of free disk space.
 
-As part of the installation process, users download the UCVMC code from the git repository into the source directory. Once the git distribution has been downloaded, the user will need to retrieve "largefiles" into a largefiles subdirectory in the source directory tree. Once the largefiles have been retrieved, and the user has to run the stage_ucvm_files.py script that moves the files into the proper subdirectories for installation, the source directory tree will require at least 231Gb of storage, assuming all standard CVM models are installed.
+As part of the installation process, users download the UCVM code from the git repository into the source directory. Once the git distribution has been downloaded, the user will need to retrieve "largefiles" into a largefiles subdirectory in the source directory tree. Once the largefiles have been retrieved, and the user has to run the stage_ucvm_files.py script that moves the files into the proper subdirectories for installation, the source directory tree will require at least 231Gb of storage, assuming all standard CVM models are installed.
 
-In general use, once the UCVMC software has been installed, all required files are copied into the installation directory tree and the source directory tree can be deleted. Advanced users that want to modify the UCVMC codebase, or might want to change
+In general use, once the UCVM software has been installed, all required files are copied into the installation directory tree and the source directory tree can be deleted. Advanced users that want to modify the UCVM codebase, or might want to change
 installation location, or that are building their own customized etrees, will need the source directory tree, in which case, it should not be removed. The installation directory should not be moved once installed because of the model configuration. If a new location is desired, ucvm_setup.py in the source directory should be rerun with the new location.
 
-The UCVMC application is built using gnu automake tools. These automake tools extend the standard Make system. While these tools add another layer of complexity into the system, they automatically construct the required Makefiles, and users do not need to edit Makefiles by hand. When the automake tools work properly, they will build the UCVMC software automatically, with warnings, but no errors, on a variety of Linux and GNU software stacks. The automake tools, and GNU C and FORTRAN compilers, and a Python 2.7 distribution with extensions, must be installed on the target system for the UCVMC installation scripts to work.
+The UCVM application is built using gnu automake tools. These automake tools extend the standard Make system. While these tools add another layer of complexity into the system, they automatically construct the required Makefiles, and users do not need to edit Makefiles by hand. When the automake tools work properly, they will build the UCVM software automatically, with warnings, but no errors, on a variety of Linux and GNU software stacks. The automake tools, and GNU C and FORTRAN compilers, and a Python 2.7 distribution with extensions, must be installed on the target system for the UCVM installation scripts to work.
 
 The basic steps to building the application are:
 
-1. Identify the directories on the installation computer that have sufficient storage for the source directory, the installation directory, and the largefiles collection. Users should also confirm that the installation system has the required compilers (GNU C and Fortran) and Python 2.7 (we recommend the Anaconda distribution, a free commercial python distribution that includes many optional python packages) installed.
+1. Identify the directories on the installation computer that have sufficient storage for the source directory, the installation directory, and the largefiles collection. Users should also confirm that the installation system has the required compilers (GNU C and Fortran) and Python 3 interpreter.
 
 2. Move to the UCVM source directory. Check the UCVMC distribution out from github with:
-
 <pre>
 git clone https://github.com/SCECCode/UCVMC.git
 </pre>
 
-3. Move to the UCVMC/largefiles subdirectory, the user will run:
-
+3. Move to the UCVM/largefiles subdirectory, the user will run:
 <pre>
-./get_large_files.py
+./get_largefiles.py
 </pre>
-
 This script runs in a terminal window and asks user which large file is to be retrieved and will display the message below when all requested large files are downloaded:
-
 <pre>
 ...
 Completed all required downloads. This computer is now ready to build and install the UCVMC programs and scripts.
 </pre>
 
 4. To check that the downloaded files are intact, the user will run:
-
 <pre>
 ./check_largefiles_md5.py
 </pre>
-
 The script will display a message similar to below. If the script reports and errors, please re-download that file, and try again. If you get repeated errors, please contact us for help.
-
 <pre>
 ...
 Checked 10 UCVM large files with: 10 OK, and: 0 errors
 </pre>
-
 The required md5sum utility does not exist on Mac. If you are installing on a Mac, skip this check_largefiles_md5.py step, and proceed, assuming that the downloaded largefiles are intact.
 
-5. Still in the UCVMC/largefiles subdirectory, to move the largefiles to the required directories for installation, the user will run:
-
+5. Still in the UCVM/largefiles subdirectory, to move the largefiles to the required directories for installation, the user will run:
 <pre>
-./stage_large_files.py
+./stage_largefiles.py
 </pre>
 
 The script will display the message below:
-
 <pre>
-All required library and model files staged in ucvmc work directories.
+All required library and model files staged in ucvm work directories.
 </pre>
 
-
-6. Move back to the UCVMC source directory and run:
-
+6. Move back to the UCVM source directory and run:
 <pre>
 ./ucvm_setup.py
 </pre>
@@ -134,16 +134,12 @@ Thank you for installing UCVM. Please export the following library paths (note t
 
 </pre>
 
-We recommend adding the above lines to the end of your ~/.bashrc file so that
-they are preserved for the next time you login.
-
-Once you have set these environment variables, return to the UCVMC source directory and type
-
+Return to the UCVMC source directory and type
 <pre>
 make check
 </pre>
 
-This will run the UCVMC unit and acceptance tests. If all tests pass. UCVMC is correctly installed and ready to use on your computer.
+This will run the UCVM unit and acceptance tests. If all tests pass. UCVM is correctly installed and ready to use on your computer.
 
 A successful make check includes following messages.  The model unittest tests only the
 models you have installed.
@@ -188,7 +184,6 @@ Runnning test test_vs30_query
 To try out ucvm, once the tests pass, move to the UCVMC installation directory, and run an example query.
 
 As an example:
-
 <pre>
 ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms < ./tests/inputs/test_latlons.txt
 </pre>
@@ -205,31 +200,6 @@ Using Geo Depth coordinates as default mode.
 
 </pre>
 
-
-### Using a User Response File
-If you are performing repeated installations, you may want to put the required inputs into a file and run the installation as a script, something like the following:
- 
-9. Create install_inputs.txt containing these lines:
-
-<pre>
-/home/scec-00/username/ucvm194
-yes
-yes
-yes
-yes
-yes
-yes
-yes
-yes
-</pre>
-
-10. In UCVMC source directory
-
-<pre>
-./ucvm_setup.py < install_inputs.txt &> install_results.log &
-</pre>
-
-11. The automake, configure, install process takes about 30 minutes on a recent laptop level system.
 
 ### ucvm_setup.py messages
 As the ucvm_setup.py script, it prints user instructions to the screen. These can be hard to read or capture while the script is running. These two messages are information messages. If the user follows the installation process as described, these messages can be ignored and UCVM will still be usable. These messages are potentially relevant for  advanced users that want to make use of libraries used by UCVM that installed during UCVM process. These message are shown below:
