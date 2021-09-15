@@ -19,8 +19,5 @@ Most registered CVM's are available as standalone UCVM Docker Images. The curren
 * wfcvm : Wasatch Front Utah Model - 3D model for Wasatch Front and Salt Lake City region.
 
 ## UCVM Docker Image Repo
-The scripts to run and build UCVM Docker images have been moved to a github UCVM Docker repo at:
+The scripts and instructions how to run and build UCVM Docker images have been moved to a github UCVM Docker repo at:
 * [UCVM Docker Images Github Repo](https://github.com/sceccode/ucvm_docker/wiki)
-** [UCVM Docker Images README.md]
-
-This repo provides instructions for running UCVM Docker images.
