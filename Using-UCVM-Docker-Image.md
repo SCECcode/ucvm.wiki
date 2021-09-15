@@ -18,40 +18,9 @@ Most registered CVM's are available as standalone UCVM Docker Images. The curren
 * ivlsu : Imperial Valley - 3D model developed using Salton Seismic Imaging Project (SSIP) dense seismic array data
 * wfcvm : Wasatch Front Utah Model - 3D model for Wasatch Front and Salt Lake City region.
 
-# Install Docker on Laptop
-To run Docker images on your laptop, users need to download the Docker client software from [Docker](https://docker.com) and install it on their computer. 
+## UCVM Docker Image Repo
+The scripts to run and build UCVM Docker images have been moved to a github UCVM Docker repo at:
+*[UCVM Docker Images Github Repo](https://github.com/sceccode/ucvm_docker/wiki)
+**[UCVM Docker Images README.md]
 
-# Create Dockerhub Account
-They will also need a Dockerhub account. [Dockerhub](https://dockerhub.com)
-
-# Startup Docker on Laptop
-Users must start the Docker client on their laptop and wait until it has finished initializing.
-They then can open a terminal window on their computers to continue the installation.
-
-# Exchanging files between Docker and Laptop computer
-Containers provide only termporary file storage. Files created in the container will be lost once the container is deleted. 
-
-So, users will want to transfer selected files between the Docker container and the laptops file system.
-
-In the UCVM docker, files are exchanged by putting them in a "shared" directory that is visible and accessible to the container and the laptop user.
-
-In UCVM, the shared directory is called target.
-
-The target directory is where users put large input files (e.g. mesh.txt) or where ucvm writes large output files.
-
-# Creating a target directory
-# Setup target directory on laptop
-/Users/maechlin/ucvm_docker
-
-# Create a target subdirectory
-cd /User/maechlin/ucvm_docker
-mkdir target
-
-# Clone ucvm git repo
-$git clone -g target --single-branch sceccode/ucvm.git
-
-# Move into docker subdirectory
-cd ucvm/docker
-
-# Run docker image
-$ run_ucvm_docker.sh <model abbreviation>
+This repo provides instructions for running UCVM Docker images.
