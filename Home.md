@@ -1,6 +1,6 @@
 # UCVM
 ## Preliminary UCVM Software Release v21.10 - Wiki-based documentation
-This wiki documents SCEC's UCVM source code repository for a version of UCVM software that is expected to be released in Fall 2021. In this version of UCVM, we have integrated new velocity models and new capabilities. The most recent updates to UCVM are available on the **target** branch in this github repository.
+This wiki documents SCEC's UCVM source code repository for UCVM v21.10. This version of UCVM integrates new velocity models and new capabilities. The most recent updates to UCVM are available on the **target** branch in this github repository.
 
 ## Overview of SCEC UCVM
 The SCEC Unified Community Velocity Model (UCVM) software is used to access information, including estimated Vp and Vs seismic wave velocities and density, about the earth's crust. 
