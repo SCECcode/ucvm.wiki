@@ -1,4 +1,4 @@
-## UCVM In Docker Images
+## UCVM Docker Images
 The SCEC UCVM developers are using container technology called [Docker](https://www.docker.com) to distributed UCVM software. When distributed as a Docker image, UCVM users do not need to compile the UCVM software on their computer before using it.
 
 One advantage of UCVM Docker images is they can be run on Mac, and Windows computers. This makes it possible for researcher with Mac or Window laptops (or servers) to run UCVM on their computer.
