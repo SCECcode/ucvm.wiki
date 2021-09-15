@@ -21,14 +21,14 @@ UCVM is developed for computers that use recent Linux distributions. We define a
 * Python 3.8 (Anaconda 4.10.0 (64-bit))
 * Autotools build software for Linux
 
-External Libraries Installed by UCVMC:
+External Libraries Installed by UCVM:
 * Euclid Etree library: http://www.cs.cmu.edu/~euclid/ (provided during installation)
 * Proj.5 projection library: http://trac.osgeo.org/proj/ (provided during installation)
 
 Optional Software for building MPI binaries:
 * openmpi 4.0.2
 
-The following California velocity models packages are included as part of a standard UCVMC installation. Each of these models can be downloaded during the installation process:
+The following California velocity models packages are included as part of a standard UCVM installation. Each of these models can be downloaded during the installation process:
 * SCEC CVM-S4.26: 'cvms5':'1.2G'
 * SCEC CCA06: 'cca':'9.2G'
 * SCEC CS17.3: 'cs173':'72G'
@@ -46,7 +46,7 @@ Two 1D models are defined in the ucvm codebase:
 * Northridge Region 1D Velocity Model
 
 ### Standard UCVM installation requires the following considerations:
-Installation will require two directories (1) the source directory, and (2) the installation directory. The source directory requires at least 23Gb of storage (231Gb with both CS17.3 and CS17.3H). The installation directory requires at least 21Gb of storage (165G with both CS17.3 and CS17.3H). While preparing to install UCVMC, users should identify filesystems on their computer that have these amounts of free disk space.
+Installation will require two directories (1) the source directory, and (2) the installation directory. The source directory requires at least 23Gb of storage (231Gb with both CS17.3 and CS17.3H). The installation directory requires at least 21Gb of storage (165G with both CS17.3 and CS17.3H). While preparing to install UCVM, users should identify filesystems on their computer that have these amounts of free disk space.
 
 As part of the installation process, users download the UCVM code from the git repository into the source directory. Once the git distribution has been downloaded, the user will need to retrieve "largefiles" into a largefiles subdirectory in the source directory tree. Once the largefiles have been retrieved, and the user has to run the stage_ucvm_files.py script that moves the files into the proper subdirectories for installation, the source directory tree will require at least 231Gb of storage, assuming all standard CVM models are installed.
 
@@ -59,9 +59,9 @@ The basic steps to building the application are:
 
 1. Identify the directories on the installation computer that have sufficient storage for the source directory, the installation directory, and the largefiles collection. Users should also confirm that the installation system has the required compilers (GNU C and Fortran) and Python 3 interpreter.
 
-2. Move to the UCVM source directory. Check the UCVMC distribution out from github with:
+2. Move to the UCVM source directory. Check the UCVM distribution out from github with:
 <pre>
-git clone https://github.com/SCECCode/UCVMC.git
+git clone https://github.com/SCECCode/ucvm.git
 </pre>
 
 3. Move to the UCVM/largefiles subdirectory, the user will run:
@@ -71,7 +71,7 @@ git clone https://github.com/SCECCode/UCVMC.git
 This script runs in a terminal window and asks user which large file is to be retrieved and will display the message below when all requested large files are downloaded:
 <pre>
 ...
-Completed all required downloads. This computer is now ready to build and install the UCVMC programs and scripts.
+Completed all required downloads. This computer is now ready to build and install the UCVM programs and scripts.
 </pre>
 
 4. To check that the downloaded files are intact, the user will run:
@@ -134,7 +134,7 @@ Thank you for installing UCVM. Please export the following library paths (note t
 
 </pre>
 
-Return to the UCVMC source directory and type
+Return to the UCVM source directory and type
 <pre>
 make check
 </pre>
@@ -181,7 +181,7 @@ Runnning test test_vs30_query
 ...
 </pre>
 
-To try out ucvm, once the tests pass, move to the UCVMC installation directory, and run an example query.
+To try out ucvm, once the tests pass, move to the UCVM installation directory, and run an example query.
 
 As an example:
 <pre>
@@ -296,14 +296,14 @@ UCVM is developed to be compiled and run on computers using a recent Linux distr
 * Python 3.8 (Anaconda 4.10.0 (64-bit))
 * Autotools build software for Linux
 
-External Libraries Installed by UCVMC:
+External Libraries Installed by UCVM:
 * Euclid Etree library: http://www.cs.cmu.edu/~euclid/ (provided during installation)
 * Proj.5 projection library: http://trac.osgeo.org/proj/ (provided during installation)
 
 Optional Software for building MPI binaries:
 * openmpi 4.0.1
 
-The following California velocity models packages are included as part of a standard UCVMC installation. Each of these models can be downloaded during the installation process:
+The following California velocity models packages are included as part of a standard UCVM installation. Each of these models can be downloaded during the installation process:
 * SCEC CVM-S4.26: 'cvms5':'1.2G'
 * SCEC CVM-S4: 'cvms4':'326M'
 * SCEC CVM-S4.26.M01: 'cvmsi':'1.6G'
@@ -322,7 +322,7 @@ Two 1D models are defined in the ucvm codebase:
 * Southern California 1D Velocity Model
 * Northridge Region 1D Velocity Model
 
-### Standard UCVMC installation requires the following considerations:
+### Standard UCVM installation requires the following considerations:
 Installation will require two directories (1) the source directory, and (2) the installation directory. The source directory requires at least 23Gb of storage (231Gb with both CS17.3 and CS17.3H). The installation directory requires at least 21Gb of storage (165G with both CS17.3 and CS17.3H). While preparing to install UCVMC, users should identify filesystems on their computer that have these amounts of free disk space.
 
 As part of the installation process, users download the UCVMC code from the git repository into the source directory. Once the git distribution has been downloaded, the user will need to retrieve "largefiles" into a largefiles subdirectory in the source directory tree. Once the largefiles have been retrieved, and the user has to run the stage_ucvm_files.py script that moves the files into the proper subdirectories for installation, the source directory tree will require at least 231Gb of storage, assuming all standard CVM models are installed.
