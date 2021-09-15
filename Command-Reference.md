@@ -1,1 +1,24 @@
-## UCVM Command Reference:
+## UCVM Command Reference - Programs in UCVM bin directory:
+1.     ssh_generate
+1.     ssh_merge
+1.     vs30_query
+1.     vs30_query_mpi
+1.     basin_query
+1.     basin_query_mpi
+1.     basin_query_mpi_complete
+1.     ecoalesce
+1.     ecompact
+1.     grd2etree
+1.     grd_query
+1.     mesh_check
+1.     mesh_op
+1.     mesh_strip_ijk
+1.     patchmodel
+1.     ucvm2mesh
+1.     ucvm2mesh_mpi
+1.     ucvm2mesh_mpi_layer
+1.     ucvm2etree
+1.     ucvm2etree_extract_MPI
+1.     ucvm2etree_merge_MPI
+1.     ucvm2etree_sort_MPI
+1.     ucvm_query
