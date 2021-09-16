@@ -9,17 +9,18 @@ Users have serveral options for accessing the UCVM software:
 * The UCVM has parallel extensions that use MPI to signicantly speed-up the extraction of material properties from California velocity models by using parallel extractions. To build and run UCVM on Linux clusters, users can retrieve [UCVM souce code](https://github.com/sceccode/ucvm.git) from Github and compile it on a Linux-type system using GNU compilers. 
 
 ## Considerations before Building Docker from Source code
-* UCVM users may find the [UCVM Webviewer](http://moho.scec.org/UCVM_web/web/viewer.php) easier to use than building UCVM from source code. UCVM Docker images can be used for moderate UCVM queries, without requiring an installation of UCVM from source code. However, large parallel mesh extractions on supercomputer will require users to compile and run on systems with recent Linux and GNU Compilers.
+* UCVM users may find the [UCVM Webviewer](http://moho.scec.org/UCVM_web/web/viewer.php) easier to use than building UCVM from source code. UCVM Docker images can also be used for moderate UCVM queries, without requiring an installation of UCVM from source code. And UCVM Docker images run on Mac, Windows, and Linux systems. However, large parallel mesh extractions on supercomputer will require users to compile and run on systems with recent Linux and GNU Compilers.
 
 ## Required Software Stack
-UCVM is developed for computers that use recent Linux distributions. We define a reference target computing environment. It uses GNU automake, C and Fortran compilers, and Python 3.8. We use the reference environment for development and testing. This is the supported computing environment. Our development environment is available on the USC Center for Advanced Research Computing (CARC) cluster computing environment, and should be readily available through most cloud providers. It may be possible to build and run UCVM in other computing environments, like MacOS, but we currently support only Linux distributions with specific compiler and software versions.
+The UCVM Software framework integrates a wide range of scientific software including software written in C, FORTRAN, and Python. This repository contains the core UCVM software which is primarily written in C. During the UCVM compile and installation process for UCVM, it retrieves the community velocity models selected by the user during installation. The required velocity model souce code and data files are retrieved from cloud storage during UCVM installation.
+
+UCVM is developed for computers that use recent Linux distributions with automake and GNU compilers. It uses GNU automake, C and Fortran compilers, and Python 3.8.  Since UCVM is to build large simulation meshes on supercomputers, SCEC uses the USC Center for Advanced Research Computing (CARC) Linux cluster, based on CentOS as our primary UCVM software develoment environment. It may be possible to build and run UCVM in other computing environments, like MacOS, but we currently support only Linux distributions with specific compiler and software versions.
 * Linux operating system (e.g. Centos-8) x86_64-linux
 * vi or emacs
 * Automake, Autoconf build tools for Linux
 * Git client
 * GNU gcc/gfortran compilers version 8.3+
 * Python 3.8 (Anaconda 4.10.0 (64-bit))
-* Autotools build software for Linux
 
 External Libraries Installed by UCVM:
 * Euclid Etree library: http://www.cs.cmu.edu/~euclid/ (provided during installation)
@@ -31,19 +32,21 @@ Optional Software for building MPI binaries:
 The following California velocity models packages are included as part of a standard UCVM installation. Each of these models can be downloaded during the installation process:
 * SCEC CVM-S4.26: 'cvms5':'1.2G'
 * SCEC CCA06: 'cca':'9.2G'
-* SCEC CS17.3: 'cs173':'72G'
-* SCEC CS17.3H: 'cs173h':'72G'
 * SCEC CVM-S4: 'cvms4':'326M'
 * SCEC CVM-S4.26.M01: 'cvmsi':'1.6G'
-* USGS BayArea Velocity Model 0.8.3: 'cencal080':'21G'
+* USGS BayArea Velocity Model 0.8.3: 'cencal':'21G'
 * SCEC CVM-H v15.1": 'cvmh':'1.6G'
-* Albacore: 'albacore':'2.3M'
+* ALBACORE: 'albacore':'2.3M'
 * Coachela Valley: 'cvlsu':'1M'
 * Imperial Valley: 'ivlsu':'1M'
 
+These two models represent "tiled" models created and used for CyberShake simulations. We preserve these models to support analysis and reproducibility of SCEC CyberShake results. Unless you are analyzing CyberShake results, it is unlikely you will want to install these.
+* SCEC CS17.3: 'cs173':'72G' [CyberShake Central California - 2017](https://strike.scec.org/scecpedia/CyberShake_Study_17.3#Velocity_Models)
+* SCEC CS17.3H: 'cs173h':'72G'[CyberShake Central Califorina w/ Harvard San Joaquin and Santa Maria Basins](https://strike.scec.org/scecpedia/UCVMC_CS17.3-H_plots)
+
 Two 1D models are defined in the ucvm codebase:
 * Southern California 1D Velocity Model
-* Northridge Region 1D Velocity Model
+* Southern California Northridge Region 1D Velocity Model
 
 ### Standard UCVM installation requires the following considerations:
 Installation will require two directories (1) the source directory, and (2) the installation directory. The source directory requires at least 23Gb of storage (231Gb with both CS17.3 and CS17.3H). The installation directory requires at least 21Gb of storage (165G with both CS17.3 and CS17.3H). While preparing to install UCVM, users should identify filesystems on their computer that have these amounts of free disk space.
@@ -315,8 +318,7 @@ The following California velocity models packages are included as part of a stan
 * Imperial Valley: 'ivlsu':'1M'
 
 These two models represent "tiled" models created and used for CyberShake simulations. We preserve these models to support analysis and reproducibility of SCEC CyberShake results. Unless you are analyzing CyberShake results, it is unlikely you will want to install these.
-* SCEC CS17.3: 'cs173':'72G' [CyberShake Central California - 2017](https://strike.scec.org/scecpedia/CyberShake_Study_17.3#Velocity_Models)
-* SCEC CS17.3H: 'cs173h':'72G'[CyberShake Central Califorina w/ Harvard San Joaquin and Santa Maria Basins](https://strike.scec.org/scecpedia/UCVMC_CS17.3-H_plots)
+
 
 Two 1D models are defined in the ucvm codebase:
 * Southern California 1D Velocity Model
