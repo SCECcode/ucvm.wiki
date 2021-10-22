@@ -1,13 +1,280 @@
 # Overview of Installation Options
-UCVM was developed to support seismic simulations run on high-performance computing systems, so it is designed to compile and run on Linux-based computers. Before installing UCVM, please be aware that there are several ways to get access to UCVM without installing the software on your own Linux computer. Below, we outline several of the options:
+Users have serveral options for accessing the UCVM software. UCVM was developed to support seismic simulations run on high-performance computing systems, so it is designed to compile and run on Linux-based computers. Before installing UCVM, please be aware that there are several ways to get access to UCVM without installing the software on your own Linux computer. Below, we outline several of the options:
 
-1. Query UCVM velocity models, without installing UCVM, using the UCVM website.
-[SCEC UCVM Web viewer](https://scec.org/research/UCVM)
+1. [SCEC Community Model Viewer (preliminary version):](http://moho.scec.org/UCVM_web/web/viewer.php) This site provides a web-based interface which can be used to query UCVM velocity models, without installing UCVM. A key advantange of this approach is that no UCVM software installation required. 
 
-2. Run UCVM in Docker on you laptop. Users can install free Docker software on most computers (e.g. Linux, MacOS, Windows) then run an UCVM Docker image in a terminal window on their computer. Instructions for using the ucvm_docker images are found here:
-[UCVM Docker Images](https://github.com/sceccode/ucvm_docker)
+2. [UCVM Docker Images:](https://github.com/sceccode/ucvm_docker) Users can run UCVM in Docker on thier laptop, even if their laptop runs a non-Linux operating system including Mac OS and Windows. After installing free Docker software on most computers (e.g. Linux, MacOS, Windows), users can run an UCVM Docker image in a terminal window on their computer. Instructions for using the ucvm_docker images can be found in the ucvm_docker repository listed above.
 
-3. Install UCVM on Linux system Advanced users that want to install many of the UCVM models, or that want to run large parallel queries of the CVM models, should install the UCVM software on a Linux system. UCVM software is developed on [USC Center for Advanced Research Computing (CARC)](https://carc.usc.edu/) Linux cluster which provide MPI libraries. The UCVM software framework has several MPI-based executables. These executables are built using the automake system if the required MPI libraries are found in the installation computing environment. The following materials describe how to install UCVM on a Linux system.
+3. [UCVM souce code](https://github.com/sceccode/ucvm.git) Install UCVM on Linux system Advanced users that want to install many of the UCVM models, or that want to run large parallel queries of the CVM models, should install the UCVM software on a Linux system. UCVM software is developed on [USC Center for Advanced Research Computing (CARC)](https://carc.usc.edu/) Linux cluster which provide MPI libraries. The UCVM software framework has several MPI-based executables. These parallel extensions use MPI to signicantly speed-up the extraction of material properties from California velocity models. These UCVM mpi-based executables are built using the automake system if the required MPI libraries are found in the installation computing environment. To build and run UCVM on Linux clusters, users should retrieve UCVM source code from Github and compile it on a Linux-type system using GNU compilers.
+
+## Considerations before Building Docker from Source code
+* UCVM users may find the [UCVM Webviewer](http://moho.scec.org/UCVM_web/web/viewer.php) easier to use than building UCVM from source code. UCVM Docker images can also be used for moderate UCVM queries, without requiring an installation of UCVM from source code. And UCVM Docker images run on Mac, Windows, and Linux systems. However, large parallel mesh extractions on supercomputer will require users to compile and run on systems with recent Linux and GNU Compilers.
+
+## Required Software Stack
+The UCVM Software framework integrates a wide range of scientific software including software written in C, FORTRAN, and Python. This repository contains the core UCVM software which is primarily written in C. During the UCVM compile and installation process for UCVM, it retrieves the community velocity models selected by the user during installation. The required velocity model souce code and data files are retrieved from cloud storage during UCVM installation.
+
+UCVM is developed for computers that use recent Linux distributions with automake and GNU compilers. It uses GNU automake, C and Fortran compilers, and Python 3.8.  Since UCVM is to build large simulation meshes on supercomputers, SCEC uses the USC Center for Advanced Research Computing (CARC) Linux cluster, based on CentOS as our primary UCVM software develoment environment. It may be possible to build and run UCVM in other computing environments, like MacOS, but we currently support only Linux distributions with specific compiler and software versions.
+* Linux operating system (e.g. Centos-8) x86_64-linux
+* vi or emacs or nano - Text Editors
+* Automake, Autoconf build tools for Linux
+* Git client
+* GNU gcc/gfortran compilers version 8.3+
+* Python 3.8 (Anaconda 4.10.0 (64-bit))
+
+External Libraries Installed by UCVM:
+* Euclid Etree library: http://www.cs.cmu.edu/~euclid/ (provided during installation)
+* Proj.5 projection library: http://trac.osgeo.org/proj/ (provided during installation)
+
+Optional Software for building MPI binaries:
+* openmpi 4.0.2
+
+The following California velocity models packages are included as part of a standard UCVM installation. Each of these models can be downloaded during the installation process:
+* SCEC CVM-S4.26: 'cvms5':'1.2G'
+* SCEC CCA06: 'cca':'9.2G':[Tomography improved Central California model from CVM-S4 and USGS Cencal starting models.]
+* SCEC CVM-S4: 'cvms4':'326M'
+* SCEC CVM-S4.26.M01: 'cvmsi':'1.6G'
+* USGS BayArea Velocity Model 0.8.3: 'cencal':'21G'
+* SCEC CVM-H v15.1": 'cvmh':'1.6G'
+* ALBACORE: 'albacore':'2.3M':[Albacore Offshore southern California model]
+* Coachela Valley: 'cvlsu':'1M'
+* Imperial Valley: 'ivlsu':'1M'
+
+These two models represent "tiled" models created and used for CyberShake simulations. We preserve these models to support analysis and reproducibility of SCEC CyberShake results. Unless you are analyzing CyberShake results, it is unlikely you will want to install these.
+* SCEC CS17.3: 'cs173':'72G' [CyberShake Central California - 2017](https://strike.scec.org/scecpedia/CyberShake_Study_17.3#Velocity_Models)
+* SCEC CS17.3H: 'cs173h':'72G'[CyberShake Central Califorina w/ Harvard San Joaquin and Santa Maria Basins](https://strike.scec.org/scecpedia/UCVMC_CS17.3-H_plots)
+
+Two 1D models are defined in the ucvm codebase:
+* Southern California 1D Velocity Model
+* Southern California Northridge Region 1D Velocity Model
+
+### Standard UCVM installation requires the following considerations:
+UCVM installation from source code on a Linux computer requires two directories: (1) the source directory, and (2) the installation directory. The source directory requires at least 23Gb of storage (231Gb with both CS17.3 and CS17.3H). The installation directory requires at least 21Gb of storage (165G with both CS17.3 and CS17.3H). While preparing to install UCVM, users should identify filesystems on their computer that have these amounts of free disk space.
+
+As part of the installation process, users download the UCVM code from the git repository into the source directory. Once the git distribution has been downloaded, the user will need to retrieve "largefiles" into a largefiles subdirectory in the source directory tree. Once the largefiles have been retrieved, and the user has to run the stage_ucvm_files.py script that moves the files into the proper subdirectories for installation, the source directory tree will require at least 231Gb of storage, assuming all standard CVM models are installed.
+
+In general use, once the UCVM software has been installed, all required files are copied into the installation directory tree and the source directory tree can be deleted. Advanced users that want to modify the UCVM codebase, or might want to change installation location, or that are building their own customized etrees, will need the source directory tree, in which case, it should not be removed. The installation directory should not be moved once installed because of the model configuration. If a new location is desired, ucvm_setup.py in the source directory should be rerun with the new location.
+
+The UCVM application is built using gnu automake tools. These automake tools extend the standard Make system. While these tools add another layer of complexity into the system, they automatically construct the required Makefiles, and users do not need to edit Makefiles by hand. When the automake tools work properly, they will build the UCVM software automatically, with warnings, but no errors, on a variety of Linux and GNU software stacks. The automake tools, and GNU C and FORTRAN compilers, and a Python 2.7 distribution with extensions, must be installed on the target system for the UCVM installation scripts to work.
+
+The basic steps to building the application are:
+
+1. Identify the directories on the installation computer that have sufficient storage for the source directory, the installation directory, and the largefiles collection. Users should also confirm that the installation system has the required compilers (GNU C and Fortran) and Python 3 interpreter.
+
+2. Move to the UCVM source directory. Check the UCVM distribution out from github with:
+<pre>
+git clone https://github.com/SCECCode/ucvm.git
+</pre>
+
+3. Move to the UCVM/largefiles subdirectory, the user will run:
+<pre>
+./get_largefiles.py
+</pre>
+This script runs in a terminal window and asks user which large file is to be retrieved and will display the message below when all requested large files are downloaded:
+<pre>
+...
+Completed all required downloads. This computer is now ready to build and install the UCVM programs and scripts.
+</pre>
+
+4. To check that the downloaded files are intact, the user will run:
+<pre>
+./check_largefiles_md5.py
+</pre>
+The script will display a message similar to below. If the script reports and errors, please re-download that file, and try again. If you get repeated errors, please contact us for help.
+<pre>
+...
+Checked 10 UCVM large files with: 10 OK, and: 0 errors
+</pre>
+The required md5sum utility does not exist on Mac. If you are installing on a Mac, skip this check_largefiles_md5.py step, and proceed, assuming that the downloaded largefiles are intact.
+
+5. Still in the UCVM/largefiles subdirectory, to move the largefiles to the required directories for installation, the user will run:
+<pre>
+./stage_largefiles.py
+</pre>
+
+The script will display the message below:
+<pre>
+All required library and model files staged in ucvm work directories.
+</pre>
+
+6. Move back to the UCVM source directory and run:
+<pre>
+./ucvm_setup.py
+</pre>
+
+7. It will ask you questions about the installation directory, and which retrieved models you wish to install. The default installation is to install all the models. The installation script will try to create the specified installation directory. The specified directory does not need to exist.
+
+8. The automake tools will run, configure, make, install, which will build the system, and install it in the installation directory. The config, make, install process takes about 10 minutes.
+
+When the script completes successfully, it will display the following instructions:
+
+<pre>
+Installing UCVM software...
+
+Running aclocal
+
+Running automake
+
+Running autoconf
+
+Running ./configure for UCVM
+
+Making UCVM
+
+Installing UCVM
+
+Done installing UCVM!
+
+Thank you for installing UCVM. Please export the following library paths (note this is in Bash format):
+	LD_LIBRARY_PATH=/home/scec-00/maechlin/t1/lib/euclid3/lib:$LD_LIBRARY_PATH
+	LD_LIBRARY_PATH=/home/scec-00/maechlin/t1/lib/proj-5/lib:$LD_LIBRARY_PATH
+	LD_LIBRARY_PATH=/home/scec-00/maechlin/t1/model/cvms426/lib:$LD_LIBRARY_PATH
+	LD_LIBRARY_PATH=/home/scec-00/maechlin/t1/model/cencal/lib:$LD_LIBRARY_PATH
+	export LD_LIBRARY_PATH        
+        UCVM_INSTALL_PATH=/home/scec-00/maechlin/t1
+        export UCVM_INSTALL_PATH
+
+</pre>
+
+Return to the UCVM source directory and type
+<pre>
+make check
+</pre>
+
+This will run the UCVM unit and acceptance tests. If all tests pass. UCVM is correctly installed and ready to use on your computer.
+
+A successful make check includes following messages.  The model unittest tests only the
+models you have installed.
+
+<pre>
+...
+./unittest
+Test: UCVM lib initialization
+PASS
+Test: UCVM lib add model 1D
+PASS
+Test: UCVM lib query 1D
+PASS
+Test: UCVM lib get model label 1D
+PASS
+Test: UCVM lib setparam querymode geo-depth 1D
+PASS
+Test: UCVM lib setparam querymode geo-elev 1D
+PASS
+Test: UCVM lib model version 1D
+PASS
+Test: UCVM lib add model USGS CenCal
+PASS
+Test: UCVM lib add model SCEC CVM-H
+PASS
+Test: UCVM lib add model SCEC CVM-S
+PASS
+Test: UCVM lib add model SCEC CVM-SI
+PASS
+./accepttest
+Test: ucvm library 1d model w/ large grid
+PASS
+./accept_test.py /home/scec-00/maechlin/t1/tests
+Runnning test test_ssh_generate
+[SUCCESS]
+Runnning test test_vs30_query
+[SUCCESS]
+
+...
+</pre>
+
+To try out ucvm, once the tests pass, move to the UCVM installation directory, and run an example query.
+
+As an example:
+<pre>
+./bin/ucvm_query -f ./conf/ucvm.conf -m cvms < ./tests/inputs/test_latlons.txt
+</pre>
+
+You will then see the following output:
+
+<pre>
+Using Geo Depth coordinates as default mode.
+ -118.0000    34.0000      0.000    280.896    468.400       cvms    696.491    213.000   1974.976       none      0.000      0.000      0.000      crust    696.491    213.000   1974.976
+ -118.0000    34.0000     50.000    280.896    468.400       cvms   1669.540    548.000   2128.620       none      0.000      0.000      0.000      crust   1669.540    548.000   2128.620
+ -118.0000    34.0000    100.000    280.896    468.400       cvms   1683.174    603.470   2130.773       none      0.000      0.000      0.000      crust   1683.174    603.470   2130.773
+ -118.0000    34.0000    500.000    280.896    468.400       cvms   3097.562   1656.495   2354.105       none      0.000      0.000      0.000      crust   3097.562   1656.495   2354.105
+ -118.0000    34.0000   1000.000    280.896    468.400       cvms   3660.809   2056.628   2443.042       none      0.000      0.000      0.000      crust   3660.809   2056.628   2443.042
+
+</pre>
+
+
+### ucvm_setup.py messages
+As the ucvm_setup.py script, it prints user instructions to the screen. These can be hard to read or capture while the script is running. These two messages are information messages. If the user follows the installation process as described, these messages can be ignored and UCVM will still be usable. These messages are potentially relevant for  advanced users that want to make use of libraries used by UCVM that installed during UCVM process. These message are shown below:
+
+The following message in associated with the fast-courier transfer library the UCVM installs and uses:
+<pre>
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /home/scec-00/maechlin/t1/lib/fftw/lib
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the `-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the `LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the `LD_RUN_PATH' environment variable
+     during linking
+   - use the `-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to `/etc/ld.so.conf'
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+</pre>
+
+The following message is associated with the USGS Bay Area model which is installed as port of the UCVM platform. 
+<pre>
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /home/scec-00/maechlin/t1/model/cencal/lib
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the `-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the `LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the `LD_RUN_PATH' environment variable
+     during linking
+   - use the `-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to `/etc/ld.so.conf'
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+</pre>
+
+### Setting Required Environment Variables
+Default environment uses a bash shell. Edit the .bash_profile, adding these entries:
+<pre>
+# UCVM Install Cmds
+LD_LIBRARY_PATH=/home/scec-00/username/t1/lib/euclid3/lib:$LD_LIBRARY_PATH
+LD_LIBRARY_PATH=/home/scec-00/username/t1/lib/proj-5/lib:$LD_LIBRARY_PATH
+LD_LIBRARY_PATH=/home/scec-00/username/t1/model/cvms426/lib:$LD_LIBRARY_PATH
+LD_LIBRARY_PATH=/home/scec-00/username/t1/model/cencal/lib:$LD_LIBRARY_PATH
+export LD_LIBRARY_PATH
+UCVM_INSTALL_PATH=/home/scec-00/maechlin/t1
+export UCVM_INSTALL_PATH
+#
+PYTHONPATH=${PYTHONPATH}:/home/scec-00/username/t3/utilities:/home/scec-00/username/t1/utilities/pycvm
+export PYTHONPATH
+</pre>
+
+Then make the setting take effect by typing:
+%source .bashrc
+
+### Confirm UCVM MPI utilities (optional)
+UCVM contains MPI codes for building large meshes and for retrieving basin depths
+using parallel codes and  You can confirm the MPI utilities were correctly built and installed using examples in examples/programs. They are designed to run on USC's hpc cluster.
+
+### UCVM is ready for use
+A description of the basic UCVM commands can be found in the UCVM wiki: [UCVM Command Reference](https://github.com/SCECcode/ucvm/wiki/Command-Reference)
+
 
 ## Required Computing Environment
 
