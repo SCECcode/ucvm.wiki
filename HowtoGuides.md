@@ -1,4 +1,8 @@
-# UCVM Access Options
+*[Getting Started](Getting Started)
+*[Installation](installation)
+*[Basic Queries](queries)
+
+# Getting Started
 UCVM is open-source scientific software that is designed to be installed and run on computers using a recent Linux OS with GNU compilers. We are aware that the UCVM installation process is a significant barrier to use by the research community. To simplify access to UCVM, we've developed alternative access methods that can simplify access. 
 1. [UCVM Website](http://moho.scec.org/UCVM_web/web/viewer.php)
 SCEC's Community Model Viewer website lets users query UCVM using a map-based interface. Good for small to moderate number of query points.
