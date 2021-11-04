@@ -1,4 +1,4 @@
-## Documation for UCVM Release v21.10
+## Documentation for UCVM Release v21.10
 This wiki documents SCEC's UCVM source code repository for UCVM v21.10. This version of UCVM integrates new velocity models, improves the installation proces, and simplifies the codebase by moving the UCVM plotting utilities into their own [UCVM Plotting](https://github.com/sceccode/ucvm_plotting.git) repository.
 
 ## Overview of SCEC UCVM
