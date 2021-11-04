@@ -1,8 +1,8 @@
 # UCVM How-to Guides
 
-* [Getting Started](Getting&nbsp;Started)
-* [Installation](installation)
-* [Basic Queries](queries)
+* [Getting Started](#Getting&nbsp;Started)
+* [Installation](#installation)
+* [Basic Queries](#basic queries)
 
 # Getting Started
 UCVM is open-source scientific software that is designed to be installed and run on computers using a recent Linux OS with GNU compilers. We are aware that the UCVM installation process is a significant barrier to use by the research community. To simplify access to UCVM, we've developed alternative access methods that can simplify access. 
@@ -17,3 +17,7 @@ This repo contains the UCVM core source code distribution written primarily in C
 
 4. [UCVM Python-based source code for UCVM plotting Libraries](https://github.com/SCECcode/ucvm_plotting)
 This repo contains the UCVM matplotlib plotting scripts. These scripts currently use Python 2.7.
+
+## Installation
+
+## Basic Queries
