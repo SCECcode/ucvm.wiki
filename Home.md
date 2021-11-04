@@ -45,4 +45,4 @@ Small, P., Gill, D., Maechling, P. J., Taborda, R., Callaghan, S., Jordan, T. H.
 * Example Citation:
 
 ## License
-The UCVM software is released using a BSD-3 open-source license. Please see the [LICENSE.txt)(License.txt) file for distribution license and disclaimers. The underlying velocity models may be released under their own open-source license.
+The UCVM software is released using a BSD-3 open-source license. Please see the [LICENSE.txt](License.txt) file for distribution license and disclaimers. The underlying velocity models may be released under their own open-source license.
