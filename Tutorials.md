@@ -1,5 +1,5 @@
 1. [ucvm_query](#ucvm_query)
-2. [Determine Installed Models (#whichmodels)
+2. [Determine Installed Models](#whichmodels)
 
 ## ucvm_query
 This is the basic UCVM interface that queries velocity model of interest.
