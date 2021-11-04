@@ -1,10 +1,10 @@
-1. [ucvm_query Parameters](#ucvm_query%20parameters)
-2. [UCVM Programs](#ucvm%20programs)
-3. [Utilities]
-4. [C API](#c api)
-4. [Tests]
+1. [ucvm_query Parameters](#parameters)
+2. [UCVM Programs](#programs)
+3. [Utilities](#utilities)
+4. [C API](#api)
+4. [Tests](#tests)
 
-# ucvm_query Parameters
+# Parameters
 The ucvm_query has both basic, and advanced parameters, as shown in the UCVM. In this section, we describe the common, and less common parameters in the ucvm_query command.
 
 A manual page description is shown by typing ucvm_query -H
@@ -88,3 +88,7 @@ Installed Resources:
 * ucvm_query
 * vs30_query
 * vs30_query_mpi
+
+# Utilities
+# Api
+# Tests
