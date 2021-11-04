@@ -9,7 +9,7 @@ The Unified Community Velocity Model (UCVM) software framework is a collection o
 The map below shows the coverage regions for currently supported California velocity models that are accessible through UCVM. Each of the models shown is considered a regional velocity model. Typically the models return values down to about 50km or 100km, but most models are undefined below 100km. For earth material properties below 100km, global seismic velocity models, such as the Preliminary Earth Reference Model (PREM), are possible alternative models.
 
 
-<img src="documentation/coverage.png" width="80%">
+[comment]: <img src="documentation/coverage.png" width="80%">
 
 Map shows coverage region for California CVMs registered into UCVM.
 Coverage region for UCVM 2D maps (yellow) overlayed upon regions of various California 3D velocity models 
@@ -28,11 +28,10 @@ Havard Santa Maria Basin Model: orange square,
 CS18.5 Cypershake Study's Tiled Velocity Model: blue
 ) : [Coverage.kml](documentation/coverage.kml)
 
-UCVM software repository contains a software codebase developed by Philip Maechling, Mei-Hui Su, David Gill, Patrick Small, and others at SCEC. UCVM is released as open-source scientific software under an open-source BSD 3-Clause License.
+The most recent UCVM software in distributed into a collection of inter-operable software packages. 
+1. This is the UCVM github repository for the [UCVM core package](https://github.com/SCECcode/ucvm.git) that provides the UCVM query interface. 
+2. The velocity models are managed in their own github repositories (e.g. [CVM-S4](https://github.com/SCECcode/cvms), [CVM-H v15.1](https://github.com/SCECcode/cvmh), [CVM-S4.26](https://github.com/SCECcode/cvms5), [CVM-S4.26.M01](https://github.com/SCECcode/cvmsi)). 
+3. Specialized UCVM plotting tools can be retrieved from the [UCVM plotting package](https://github.com/SCECcode/ucvm_plotting) github repository if needed. We expect to release this multi-package version of UCVM in mid-2021.
 
-UCVM was developed with support from National Science Foundation (NSF), US Geological Survey (USGS), and other sources.
-
-## Developing a Modular UCVM
-To simplify UCVM software development, we are separating the next UCVM software distribution into a collection of inter-operable software packages. This is the UCVM github repository for the [UCVM core package](https://github.com/SCECcode/ucvm.git) that provides the UCVM query interface. The velocity models are managed in their own github repositories (e.g. [CVM-S4](https://github.com/SCECcode/cvms), [CVM-H v15.1](https://github.com/SCECcode/cvmh), [CVM-S4.26](https://github.com/SCECcode/cvms5), [CVM-S4.26.M01](https://github.com/SCECcode/cvmsi)). Specialized UCVM plotting tools can be retrieved from the [UCVM plotting package](https://github.com/SCECcode/ucvm_plotting) github repository if needed. We expect to release this multi-package version of UCVM in mid-2021.
-
-UCVM is distributed as open-source scientific software. It can be installed compiled and run on most Linux-based computer systems if the system includes software development tools including Python, C, and Fortran compilers, and other software tools.
+## Computing Environment
+UCVM is distributed as open-source scientific software. It can be installed compiled and run on most Linux-based computer systems if the system includes software development tools including Python, C, and Fortran compilers, and other software tools. UCVM can be run on other operating systems with use of Docker, a free software that can run containerized version of UCVM. Information about using the Docker version of UCVM can be found in the [UCVM Docker images](https://github.com/sceccode/ucvm_docker.git) repository.
