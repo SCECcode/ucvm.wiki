@@ -1,5 +1,5 @@
 ## Documentation for UCVM Release v21.10
-This wiki documents SCEC's UCVM source code repository for UCVM v21.10. This version of UCVM integrates new velocity models, improves the installation proces, and simplifies the codebase by moving the UCVM plotting utilities into their own [UCVM Plotting](https://github.com/sceccode/ucvm_plotting.git) repository.
+This wiki documents SCEC's UCVM source code repository for UCVM v21.10. This version of UCVM integrates new velocity models, improves the installation proces, and simplifies the codebase by moving the UCVM plotting utilities into their own repository.
 
 ## Overview of SCEC UCVM
 The SCEC Unified Community Velocity Model (UCVM) software is used to access information, including estimated Vp and Vs seismic wave velocities and density, about the earth's crust. 
