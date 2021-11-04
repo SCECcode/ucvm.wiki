@@ -1,6 +1,5 @@
-# UCVM
-## Preliminary UCVM Software Release v21.10 - Wiki-based documentation
-This wiki documents SCEC's UCVM source code repository for UCVM v21.10. This version of UCVM integrates new velocity models and new capabilities. The most recent updates to UCVM are available on the **target** branch in this github repository.
+# UCVM Software Release v21.10
+This wiki documents SCEC's UCVM source code repository for UCVM v21.10. This version of UCVM integrates new velocity models and new capabilities.
 
 ## Overview of SCEC UCVM
 The SCEC Unified Community Velocity Model (UCVM) software is used to access information, including estimated Vp and Vs seismic wave velocities and density, about the earth's crust. 
@@ -9,19 +8,7 @@ UCVM provides seismic velocity information for several California regions. Seism
 
 The Unified Community Velocity Model (UCVM) software framework is a collection of software tools designed to provide a standard interface to multiple, alternative, California velocity models. UCVM development is an interdisciplinary research collaboration involving geoscientists, computer scientists, and software developers. UCVM is used in high resolution 3D wave propagation simulations for California.
 
-## UCVM Access Options
-UCVM is open-source scientific software that is designed to be installed and run on computers using a recent Linux OS with GNU compilers. We are aware that the UCVM installation process is a significant barrier to use by the research community. To simplify access to UCVM, we've developed alternative access methods that can simplify access. 
-1. [UCVM Website](http://moho.scec.org/UCVM_web/web/viewer.php)
-SCEC's Community Model Viewer website lets users query UCVM using a map-based interface. Good for small to moderate number of query points.
 
-2. [UCVM Dockerhub Images](https://github.com/SCECcode/ucvm_docker)
-SCEC has posted UCVM Docker Images on Dockerhub with one 3D velocity model in each image. Users can install Docker on Mac and Windows computers, and then run UCVM on their computer using Docker. Good for small to moderate number of query points. Good for users who are comfortable running UCVM at a command line in a terminal window.
-
-3. [UCVM C-language source code for UCVM core functions](https://github.com/SCECcode/ucvm)
-This repo contains the UCVM core source code distribution written primarily in C-language. UCVM users building large simulation meshes will probably need to install this UCVM repo and build it using GNU automake tool and GNU compilers.
-
-4. [UCVM Python-based source code for UCVM plotting Libraries](https://github.com/SCECcode/ucvm_plotting)
-This repo contains the UCVM matplotlib plotting scripts. These scripts currently use Python 2.7.
 
 ## Creating a more Modular UCVM
 To simplify UCVM software development, we have separated the previous version of the UCVM software (called UCVM v19.4) into a collection of compatible software packages. The following collection of repositories are now used to manage UCVM software.
