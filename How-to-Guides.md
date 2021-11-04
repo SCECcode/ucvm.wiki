@@ -68,14 +68,14 @@ Two 1D models are defined in the ucvm codebase:
 * Southern California 1D Velocity Model
 * Southern California Northridge Region 1D Velocity Model
 
-### Standard UCVM installation requires the following considerations:
+## Standard UCVM installation requires the following considerations:
 UCVM installation from source code on a Linux computer requires two directories: (1) the source directory, and (2) the installation directory. The source directory requires at least 23Gb of storage (231Gb with both CS17.3 and CS17.3H). The installation directory requires at least 21Gb of storage (165G with both CS17.3 and CS17.3H). While preparing to install UCVM, users should identify filesystems on their computer that have these amounts of free disk space.
 
 As part of the installation process, users download the UCVM code from the git repository into the source directory. Once the git distribution has been downloaded, the user will need to retrieve "largefiles" into a largefiles subdirectory in the source directory tree. Once the largefiles have been retrieved, and the user has to run the stage_ucvm_files.py script that moves the files into the proper subdirectories for installation, the source directory tree will require at least 231Gb of storage, assuming all standard CVM models are installed.
 
 In general use, once the UCVM software has been installed, all required files are copied into the installation directory tree and the source directory tree can be deleted. Advanced users that want to modify the UCVM codebase, or might want to change installation location, or that are building their own customized etrees, will need the source directory tree, in which case, it should not be removed. The installation directory should not be moved once installed because of the model configuration. If a new location is desired, ucvm_setup.py in the source directory should be rerun with the new location.
 
-The UCVM application is built using gnu automake tools. These automake tools extend the standard Make system. While these tools add another layer of complexity into the system, they automatically construct the required Makefiles, and users do not need to edit Makefiles by hand. When the automake tools work properly, they will build the UCVM software automatically, with warnings, but no errors, on a variety of Linux and GNU software stacks. The automake tools, and GNU C and FORTRAN compilers, and a Python 2.7 distribution with extensions, must be installed on the target system for the UCVM installation scripts to work.
+The UCVM application is built using gnu automake tools. These automake tools extend the standard Make system. While these tools add another layer of complexity into the system, they automatically construct the required Makefiles, and users do not need to edit Makefiles by hand. When the automake tools work properly, they will build the UCVM software automatically, with warnings, but no errors, on a variety of Linux and GNU software stacks. The automake tools, and GNU C and FORTRAN compilers, and a Python 3.6+ distribution must be installed on the target system for the UCVM installation scripts to work.
 
 The basic steps to building the application are:
 
@@ -105,7 +105,6 @@ The script will display a message similar to below. If the script reports and er
 ...
 Checked 10 UCVM large files with: 10 OK, and: 0 errors
 </pre>
-The required md5sum utility does not exist on Mac. If you are installing on a Mac, skip this check_largefiles_md5.py step, and proceed, assuming that the downloaded largefiles are intact.
 
 5. Still in the UCVM/largefiles subdirectory, to move the largefiles to the required directories for installation, the user will run:
 <pre>
@@ -264,5 +263,3 @@ more information, such as the ld(1) and ld.so(8) manual pages.
 ### Confirm UCVM MPI utilities (optional)
 UCVM contains MPI codes for building large meshes and for retrieving basin depths
 using parallel codes and  You can confirm the MPI utilities were correctly built and installed using examples in examples/programs. They are designed to run on USC's hpc cluster.
-
-## Basic Queries
