@@ -1,5 +1,5 @@
-# UCVM Software Release v21.10
-This wiki documents SCEC's UCVM source code repository for UCVM v21.10. This version of UCVM integrates new velocity models and new capabilities.
+## Documation for UCVM Release v21.10
+This wiki documents SCEC's UCVM source code repository for UCVM v21.10. This version of UCVM integrates new velocity models, improves the installation proces, and simplifies the codebase by moving the UCVM plotting utilities into their own [UCVM Plotting](https://github.com/sceccode/ucvm_plotting.git) repository.
 
 ## Overview of SCEC UCVM
 The SCEC Unified Community Velocity Model (UCVM) software is used to access information, including estimated Vp and Vs seismic wave velocities and density, about the earth's crust. 
@@ -8,9 +8,7 @@ UCVM provides seismic velocity information for several California regions. Seism
 
 The Unified Community Velocity Model (UCVM) software framework is a collection of software tools designed to provide a standard interface to multiple, alternative, California velocity models. UCVM development is an interdisciplinary research collaboration involving geoscientists, computer scientists, and software developers. UCVM is used in high resolution 3D wave propagation simulations for California.
 
-
-
-## Creating a more Modular UCVM
+## Important changes this version of UCVM
 To simplify UCVM software development, we have separated the previous version of the UCVM software (called UCVM v19.4) into a collection of compatible software packages. The following collection of repositories are now used to manage UCVM software.
 1. This UCVM github repository is for the [UCVM core package](https://github.com/SCECcode/ucvm.git) that provides the UCVM query interface.
 2. The velocity models are managed in their own github repositories (e.g. [CVM-S4](https://github.com/SCECcode/cvms), [CVM-H v15.1](https://github.com/SCECcode/cvmh), [CVM-S4.26](https://github.com/SCECcode/cvms5), [CVM-S4.26.M01](https://github.com/SCECcode/cvmsi)).
@@ -35,12 +33,17 @@ Email:
 UCVM was developed with support from National Science Foundation (NSF), US Geological Survey (USGS), and other sources.
 
 ## UCVM Developers
-UCVM software repository contains a software codebase developed by  Patrick Small, Mei-Hui Su, Philip Maechling, David Gill, and others at SCEC.
+Contributors to UCVM development are listed in the [Credits.md](Credits.md) file.
 
 ## Preferred UCVM Software Reference
 References help us obtain continued financial support for the development of the UCVM software. If you use the UCVM software in your research, please include a reference to UCVM in your research publications. The preferred reference for the UCVM software is:
 
+* Preferred Reference:
 Small, P., Gill, D., Maechling, P. J., Taborda, R., Callaghan, S., Jordan, T. H., Ely, G. P., Olsen, K. B., & Goulet, C. A. (2017). The SCEC Unified Community Velocity Model Software Framework. Seismological Research Letters, 88(5). doi:10.1785/0220170082.
 
+* Example Acknowlegement:
+
+* Example Citation:
+
 ## License
-The UCVM software is released using a BSD-3 open-source license. Please see the LICENSE file for distribution license and disclaimers. The underlying velocity models may be released under their own open-source license.
+The UCVM software is released using a BSD-3 open-source license. Please see the [LICENSE.txt)(License.txt) file for distribution license and disclaimers. The underlying velocity models may be released under their own open-source license.
