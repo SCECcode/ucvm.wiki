@@ -1,5 +1,5 @@
 UCVM Documentation
-* [How-to Guides](https://github.com/sceccode/ucvm/wiki/How-to&nbsp;Guides)
+* [How-to Guides](https://github.com/sceccode/ucvm/wiki/How-to-Guides)
 * [Tutorials](https://github.com/sceccode/ucvm/wiki/Tutorials)
 * [Background/Concepts](https://github.com/sceccode/ucvm/wiki/BackgroundConcepts)
 * [Reference](https://github.com/sceccode/ucvm/Reference)
