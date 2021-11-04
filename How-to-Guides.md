@@ -69,7 +69,13 @@ Two 1D models are defined in the ucvm codebase:
 * Southern California Northridge Region 1D Velocity Model
 
 ## Standard UCVM installation requires the following considerations:
-UCVM installation from source code on a Linux computer requires two directories: (1) the source directory, and (2) the installation directory. The source directory requires at least 23Gb of storage (231Gb with both CS17.3 and CS17.3H). The installation directory requires at least 21Gb of storage (165G with both CS17.3 and CS17.3H). While preparing to install UCVM, users should identify filesystems on their computer that have these amounts of free disk space.
+UCVM installation from source code on a Linux computer requires two directories: 
+
+1. The source directory. The source directory requires at least 23Gb of storage (231Gb with both CS17.3 and CS17.3H). 
+
+2. The installation directory. The installation directory requires at least 21Gb of storage (165G with both CS17.3 and CS17.3H). 
+
+While preparing to install UCVM, users should identify filesystems on their computer that have these amounts of free disk space.
 
 As part of the installation process, users download the UCVM code from the git repository into the source directory. Once the git distribution has been downloaded, the user will need to retrieve "largefiles" into a largefiles subdirectory in the source directory tree. Once the largefiles have been retrieved, and the user has to run the stage_ucvm_files.py script that moves the files into the proper subdirectories for installation, the source directory tree will require at least 231Gb of storage, assuming all standard CVM models are installed.
 
