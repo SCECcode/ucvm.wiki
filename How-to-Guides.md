@@ -219,6 +219,11 @@ Using Geo Depth coordinates as default mode.
 
 </pre>
 
+## Setting UCVM environment
+For ucvm to run correctly, environment variables including PATH and LD_LIBRARY_PATH must be set correctly. During the UCVM installation process, a script is created in the <ucvm_install>/conf/ucvm_env.sh which will set all the required environment variables.
+
+Users should call this script from their .bash_profile, to ensure the UCVM environment is setup automaticall when the log into their account.
+
 ### ucvm_setup.py messages
 As the ucvm_setup.py script, it prints user instructions to the screen. These can be hard to read or capture while the script is running. These two messages are information messages. If the user follows the installation process as described, these messages can be ignored and UCVM will still be usable. These messages are potentially relevant for  advanced users that want to make use of libraries used by UCVM that installed during UCVM process. These message are shown below:
 
