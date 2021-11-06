@@ -231,8 +231,44 @@ Making UCVM
 
 Installing UCVM
 
+....
 Done installing UCVM!
 
+Thank you for installing UCVM. 
+Once you have set these environment variables, return to the UCVM source directory and type
+make check
+This will run the UCVM unit and acceptance tests. If all tests pass. UCVM is correctly installed
+and ready to use on your computer.
+
+To try out ucvm, once the tests pass, move to the UCVM installation directory, and run an example query.
+
+As an example:
+cd /project/scec_608/maechlin/ucvm_bin
+./bin/ucvm_query -f ./conf/ucvm.conf -m cvms < ./tests/inputs/test_latlons.txt
+You will then see the following output:
+Using Geo Depth coordinates as default mode.
+ -118.0000    34.0000      0.000    280.896    390.000       cvms    696.491    213.000   1974.976       none      0.000      0.000      0.000      crust    696.491    213.000   1974.976
+ -118.0000    34.0000     50.000    280.896    390.000       cvms   1669.540    548.000   2128.620       none      0.000      0.000      0.000      crust   1669.540    548.000   2128.620
+ -118.0000    34.0000    100.000    280.896    390.000       cvms   1683.174    603.470   2130.773       none      0.000      0.000      0.000      crust   1683.174    603.470   2130.773
+-118.0000    34.0000    500.000    280.896    390.000       cvms   3097.562   1656.495   2354.105       none      0.000      0.000      0.000      crust   3097.562   1656.495   2354.105
+ -118.0000    34.0000   1000.000    280.896    390.000       cvms   3660.809   2056.628   2443.042       none      0.000      0.000      0.000      crust   3660.809   2056.628   2443.042
+
+Installation complete. Installation log file saved at ./setup_log.sh
+
+</pre>
+
+## Setting Environment Variables
+The UCVM installation script creates a script in the "<ucvm_install_dir>/conf/setup_env.sh". When run, this script will set the required PATH, and LD_LIBRARY environment variables needed by UCVM.
+
+Users should edit their .bashrc and call this script automatically when they run a process, or they log into their account.
+
+<pre>
+% cd ~
+% vi .bashrc
+</pre>
+An example of this in a working .bashrc looks like this
+<pre>
+source /project/scec_608/maechlin/ucvm_bin/conf/setup_env.sh
 </pre>
 
 Now, log out and log back in to setup the required UCVM environment variables. The move to the UCVM installation directory and run the tests script to confirm 
