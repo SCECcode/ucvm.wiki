@@ -97,7 +97,52 @@ git clone https://github.com/SCECCode/ucvm.git
 <pre>
 ./get_largefiles.py
 </pre>
-This script runs in a terminal window and asks user which large file is to be retrieved and will display the message below when all requested large files are downloaded:
+This script runs in a terminal window and asks user which large file is to be retrieved.
+<pre>
+(base) [maechlin@discovery2 largefiles]$ ./get_largefiles.py 
+Running in ./largefiles source directory. 
+This script will download and install ucvm.e, ucvm_utah.e and several other files.
+Due to the size of the files, this download could take minutes to hours to complete.
+
+Would you like to download cvms5, will need 1.2G?
+Enter yes or no: yes
+
+Would you like to download cca, will need 9.2G?
+Enter yes or no: yes
+
+Would you like to download cs173, will need 72G?
+Enter yes or no: yes
+
+Would you like to download cs173h, will need 72G?
+Enter yes or no: yes
+
+Would you like to download cvms, will need 326M?
+Enter yes or no: yes
+
+Would you like to download cvmsi, will need 1.6G?
+Enter yes or no: yes
+
+Would you like to download cencal, will need 21G?
+Enter yes or no: yes
+
+Would you like to download cvmh, will need 1.6G?
+Enter yes or no: yes
+
+Would you like to download albacore, will need 2.3M?
+Enter yes or no: yes
+
+Would you like to download cvlsu, will need 7.0M?
+Enter yes or no: yes
+
+Would you like to download ivlsu, will need 3.1M?
+Enter yes or no: yes
+
+Would you like to download wfcvm, will need 50M?
+Enter yes or no: yes
+</pre>
+
+
+After the user responds to these questions, the window will display the message below when all requested large files are downloaded:
 <pre>
 ...
 Completed all required downloads. This computer is now ready to build and install the UCVM programs and scripts.
