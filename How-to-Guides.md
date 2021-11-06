@@ -233,13 +233,19 @@ Installing UCVM
 
 ....
 Done installing UCVM!
-
-Thank you for installing UCVM. 
-Once you have set these environment variables, return to the UCVM source directory and type
-make check
-This will run the UCVM unit and acceptance tests. If all tests pass. UCVM is correctly installed
-and ready to use on your computer.
-
+Thank you for installing UCVM.
+Now edit your .bashrc file to call the <ucvm_bin>/conf/ucvm_env.sh script.
+This script will set the required UCVM environment variables.
+For example, we added this line to our .bashrc
+<pre>
+source /project/scec_608/username/ucvm_bin/conf/ucvm_env.sh
+</pre>
+Then log out, and log in, and move to the <ucvm_bin>/tests directory, and run the tests.
+<pre>
+% cd /project/scec_608/username/ucvm_bin/tests
+% ./run-tests
+</pre>
+This will run the UCVM unit and acceptance tests. If all tests pass. UCVM is correctly installed and ready to use on your computer.
 To try out ucvm, once the tests pass, move to the UCVM installation directory, and run an example query.
 
 As an example:
@@ -277,14 +283,8 @@ Now, log out and log back in to setup the required UCVM environment variables. T
 % ./run-testing
 </pre>
 
-This will run the UCVM unit and acceptance tests. If all tests pass. UCVM is correctly installed and ready to use on your computer.
-
-A successful make check includes following messages.  The model unittest tests only the
-models you have installed.
-
 <pre>
-...
-./unittest
+(base) [maechlin@discovery1 tests]$ ./run-testing 
 Test: UCVM lib initialization
 PASS
 Test: UCVM lib add model 1D
@@ -307,19 +307,79 @@ Test: UCVM lib add model SCEC CVM-S
 PASS
 Test: UCVM lib add model SCEC CVM-SI
 PASS
-./accepttest
+Test: UCVM lib add model IVLSU
+PASS
+Test: UCVM lib add model CVLSU
+PASS
+Test: UCVM lib add model WFCVM
+PASS
+Test: UCVM lib add model ALBACORE
+PASS
+Test: UCVM lib add model CVMS5
+PASS
+Test: UCVM lib add model CCA
+PASS
+Test: UCVM lib add model CS173
+WARNING: Could not load model into memory. Reading the model from the
+hard disk may result in slow performance.
+PASS
+Test: UCVM lib add model CS173H
+WARNING: Could not load model into memory. Reading the model from the
+hard disk may result in slow performance.
+PASS
 Test: ucvm library 1d model w/ large grid
 PASS
-./accept_test.py /home/scec-00/maechlin/t1/tests
 Runnning test test_ssh_generate
 [SUCCESS]
 Runnning test test_vs30_query
 [SUCCESS]
-
-...
+Running examples_api query_1d_gtl
+[SUCCESS]
+Running examples_programs_basin z2500 basin_query_cvmh
+[SUCCESS]
+Running examples_programs_basin z1000 basin_query_cvmh
+[SUCCESS]
+Running examples_programs_basin basin_query_mpi_cvms5
+[SUCCESS]
+Running examples_programs_basin basin_query_mpi_complete_cencal_cvms
+[SUCCESS]
+Running examples_programs_basin basin_query_mpi_cencal_cvms
+[SUCCESS]
+Running examples_programs_basin basin_query_mpi_complete_cencal_cvms5
+[SUCCESS]
+Running examples_programs_basin basin_query_mpi_complete_cencal_cvmsi
+[SUCCESS]
+Running examples_programs_basin basin_query_mpi_cencal_cvmsi
+[SUCCESS]
+Running examples_programs_ucvm ucvm_query_cvmh
+[SUCCESS]
+Running examples_programs_ucvm ucvm_query_cvlsu
+[SUCCESS]
+Running examples_programs_ucvm ucvm_query_ivlsu
+[SUCCESS]
+Running examples_programs_ucvm ucvm_query_wfcvm
+[SUCCESS]
+Running examples_programs_ucvm ucvm_query_albacore
+[SUCCESS]
+Running examples_programs_ucvm ucvm_query_cencal_cvms5
+[SUCCESS]
+Running examples_programs_ucvm ucvm_query_cencal_cvms
+[SUCCESS]
+Running examples_programs_ucvm2etree ucvm2etree_cvmh
+[SUCCESS]
+Running examples_programs_ucvm2mesh ucvm2mesh_cvmh
+[SUCCESS]
+Running examples_programs_mesh ucvm2mesh_mpi_cvmh
+[SUCCESS]
+Running examples_programs_mesh ucvm2mesh_mpi_cvmsi
+[SUCCESS]
+Running examples_programs_mesh ucvm2mesh_mpi_layer_cvmsi
+[SUCCESS]
+Running examples_programs_mesh ucvm2mesh_mpi_layer_cvms
+[SUCCESS]
 </pre>
 
-Once the tests pass, move to the UCVM installation directory, and run an example query.
+Once the tests pass, ucvm is ready to run an example query.
 
 As an example:
 <pre>
@@ -335,13 +395,10 @@ Using Geo Depth coordinates as default mode.
  -118.0000    34.0000    100.000    280.896    468.400       cvms   1683.174    603.470   2130.773       none      0.000      0.000      0.000      crust   1683.174    603.470   2130.773
  -118.0000    34.0000    500.000    280.896    468.400       cvms   3097.562   1656.495   2354.105       none      0.000      0.000      0.000      crust   3097.562   1656.495   2354.105
  -118.0000    34.0000   1000.000    280.896    468.400       cvms   3660.809   2056.628   2443.042       none      0.000      0.000      0.000      crust   3660.809   2056.628   2443.042
-
 </pre>
 
-## Setting UCVM environment
-For ucvm to run correctly, environment variables including PATH and LD_LIBRARY_PATH must be set correctly. During the UCVM installation process, a script is created in the <ucvm_install>/conf/ucvm_env.sh which will set all the required environment variables.
-
-Users should call this script from their .bash_profile, to ensure the UCVM environment is setup automaticall when the log into their account.
+## Removing ucvm source directory
+The UCVM installation processes uses both a UCVM_SRC directory, and an UCVM_INSTALL directory. Once installed, users can save space on their computer
 
 ### ucvm_setup.py messages
 As the ucvm_setup.py script, it prints user instructions to the screen. These can be hard to read or capture while the script is running. These two messages are information messages. If the user follows the installation process as described, these messages can be ignored and UCVM will still be usable. These messages are potentially relevant for  advanced users that want to make use of libraries used by UCVM that installed during UCVM process. These message are shown below:
