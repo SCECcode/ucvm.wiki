@@ -233,25 +233,26 @@ Installing UCVM
 
 ....
 Done installing UCVM!
-Thank you for installing UCVM.
-Now edit your .bashrc file to call the <ucvm_bin>/conf/ucvm_env.sh script.
-This script will set the required UCVM environment variables.
-For example, we added this line to our .bashrc
-<pre>
-source /project/scec_608/username/ucvm_bin/conf/ucvm_env.sh
-</pre>
-Then log out, and log in, and move to the <ucvm_bin>/tests directory, and run the tests.
-<pre>
-% cd /project/scec_608/username/ucvm_bin/tests
-% ./run-tests
-</pre>
-This will run the UCVM unit and acceptance tests. If all tests pass. UCVM is correctly installed and ready to use on your computer.
-To try out ucvm, once the tests pass, move to the UCVM installation directory, and run an example query.
 
-As an example:
-cd /project/scec_608/maechlin/ucvm_bin
-./bin/ucvm_query -f ./conf/ucvm.conf -m cvms < ./tests/inputs/test_latlons.txt
+Thank you for installing UCVM.
+Now edit your ~/.bashrc file to call /project/scec_608/maechlin/ucvm_bin/conf/ucvm_env.sh 
+
+   source /project/scec_608/maechlin/ucvm_bin/conf/ucvm_env.sh 
+
+This will set the required UCVM environment variables.
+Then log out, and log in, move to tests directory, and run the tests
+
+   $ cd /project/scec_608/maechlin/ucvm_bin/tests 
+   $ ./run-tests 
+
+This will run the UCVM unit and acceptance tests. If all tests pass, 
+UCVM is correctly installed and ready to use on your computer.
+To try out ucvm, once the tests pass, run an example query.
+
+   $ ucvm_query -f /project/scec_608/maechlin/ucvm_bin/conf/ucvm.conf -m cvms < /project/scec_608/maechlin/ucvm_bin/tests/inputs/test_latlons.txt
+
 You will then see the following output:
+
 Using Geo Depth coordinates as default mode.
  -118.0000    34.0000      0.000    280.896    390.000       cvms    696.491    213.000   1974.976       none      0.000      0.000      0.000      crust    696.491    213.000   1974.976
  -118.0000    34.0000     50.000    280.896    390.000       cvms   1669.540    548.000   2128.620       none      0.000      0.000      0.000      crust   1669.540    548.000   2128.620
