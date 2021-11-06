@@ -145,7 +145,44 @@ Enter yes or no: yes
 After the user responds to these questions, the window will display the message below when all requested large files are downloaded:
 <pre>
 ...
-Completed all required downloads. This computer is now ready to build and install the UCVM programs and scripts.
+Installing files in: /project/scec_608/maechlin/dev/ucvm/largefiles
+Retrieving:  proj-5
+Finished downloading:  proj-5
+Retrieving:  fftw
+Finished downloading:  fftw
+Retrieving:  euclid3
+Finished downloading:  euclid3
+Retrieving:  cvms5.tar.gz
+Finished downloading:  cvms5.tar.gz
+Retrieving:  cca.tar.gz
+Finished downloading:  cca.tar.gz
+Retrieving:  cs173.tar.gz
+Finished downloading:  cs173.tar.gz
+Retrieving:  cs173h.tar.gz
+Finished downloading:  cs173h.tar.gz
+Retrieving:  cvms.tar.gz
+Finished downloading:  cvms.tar.gz
+Retrieving:  cvmsi.tar.gz
+Finished downloading:  cvmsi.tar.gz
+Retrieving:  cencal.tar.gz
+Finished downloading:  cencal.tar.gz
+Retrieving:  cvmh.tar.gz
+Finished downloading:  cvmh.tar.gz
+Retrieving:  albacore.tar.gz
+Finished downloading:  albacore.tar.gz
+Retrieving:  cvlsu.tar.gz
+Finished downloading:  cvlsu.tar.gz
+Retrieving:  ivlsu.tar.gz
+Finished downloading:  ivlsu.tar.gz
+Retrieving:  wfcvm.tar.gz
+Finished downloading:  wfcvm.tar.gz
+Retrieving:  ucvm.e
+Finished downloading:  ucvm.e
+Retrieving:  ucvm_utah.e
+Finished downloading:  ucvm_utah.e
+Retrieving:  test-grid-lib-1d.ref
+Finished downloading:  test-grid-lib-1d.ref
+Completed all required downloads to build the UCVM programs.
 </pre>
 
 4. To check that the downloaded files are intact, the user will run:
