@@ -1,8 +1,9 @@
 1. [UCVM Executables](#executables)
-2. [Manual Pages](#manpages)
-3. [C API](#api)
-4. [Tests](#tests)
-5. [Models](#models)
+2. [Query Return Parameters](#parameters)
+3. [Manual Pages](#manpages)
+4. [C API](#api)
+5. [Tests](#tests)
+6. [Models](#models)
 
 ## Executables
 * basin_query
@@ -28,6 +29,10 @@
 * ucvm_query
 * vs30_query
 * vs30_query_mpi
+
+# Parameters
+Detailed descriptions of the UCVM return parameters are listed in this UCVM query return parameter summary:
+[[images/UCVM_Query_Params.png]]
 
 # manpages
 The ucvm_query has both basic, and advanced parameters, as shown in the UCVM. In this section, we describe the common, and less common parameters in the ucvm_query command.
