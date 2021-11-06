@@ -398,7 +398,9 @@ Using Geo Depth coordinates as default mode.
 </pre>
 
 ## Removing ucvm source directory
-The UCVM installation processes uses both a UCVM_SRC directory, and an UCVM_INSTALL directory. Once installed, users can save space on their computer
+The UCVM installation processes uses both a UCVM_SRC directory, and an UCVM_INSTALL directory. Once installed, users can save space on their computer by removing the UCVM_SRC directory. 
+
+Advanced users that are modifying the UCVM source code should keep the source directory, where they can modify and recompile the code.
 
 ### ucvm_setup.py messages
 As the ucvm_setup.py script, it prints user instructions to the screen. These can be hard to read or capture while the script is running. These two messages are information messages. If the user follows the installation process as described, these messages can be ignored and UCVM will still be usable. These messages are potentially relevant for  advanced users that want to make use of libraries used by UCVM that installed during UCVM process. These message are shown below:
