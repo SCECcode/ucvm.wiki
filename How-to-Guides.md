@@ -55,10 +55,11 @@ The following California velocity models packages are included as part of a stan
 * SCEC CVM-S4: 'cvms4':'326M'
 * SCEC CVM-S4.26.M01: 'cvmsi':'1.6G'
 * USGS BayArea Velocity Model 0.8.3: 'cencal':'21G'
-* SCEC CVM-H v15.1": 'cvmh':'1.6G'
+* SCEC CVM-H v15.1: 'cvmh':'1.6G'
 * ALBACORE: 'albacore':'2.3M':[Albacore Offshore southern California model]
 * Coachela Valley: 'cvlsu':'1M'
 * Imperial Valley: 'ivlsu':'1M'
+* Wasatch Front Utah: 'wfcvm':'50M'
 
 These two models represent "tiled" models created and used for CyberShake simulations. We preserve these models to support analysis and reproducibility of SCEC CyberShake results. Unless you are analyzing CyberShake results, it is unlikely you will want to install these.
 * SCEC CS17.3: 'cs173':'72G' [CyberShake Central California - 2017](https://strike.scec.org/scecpedia/CyberShake_Study_17.3#Velocity_Models)
