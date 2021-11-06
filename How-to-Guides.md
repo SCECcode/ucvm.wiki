@@ -192,7 +192,7 @@ Completed all required downloads to build the UCVM programs.
 The script will display a message similar to below. If the script reports and errors, please re-download that file, and try again. If you get repeated errors, please contact us for help.
 <pre>
 ...
-Checked 10 UCVM large files with: 10 OK, and: 0 errors
+Checked 18 UCVM large files with: 18 OK, and: 0 errors
 </pre>
 
 5. Still in the UCVM/largefiles subdirectory, to move the largefiles to the required directories for installation, the user will run:
