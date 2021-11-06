@@ -97,7 +97,7 @@ git clone https://github.com/SCECCode/ucvm.git
 <pre>
 ./get_largefiles.py
 </pre>
-This script runs in a terminal window and asks user which large file is to be retrieved.
+This script runs in a terminal window and asks user which large file is to be retrieved. This examples, the user downloads all available models, which includes several very large, infrequently used models (e.g. cs173, cs173H). We recommend the user selects only the velocity models of interest to minimize storage and installation time.
 <pre>
 (base) [maechlin@discovery2 largefiles]$ ./get_largefiles.py 
 Running in ./largefiles source directory. 
