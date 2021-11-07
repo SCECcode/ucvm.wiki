@@ -1053,3 +1053,4 @@ The following documents provide overview of the UCVM software and it's use.
 ## Earlier versions of UCVM
 Links to the previous release of UCVM is posted here. For C-language UCVM users, we recommend working with the current version v21.10.0
 1. [UCVM Users Guide on SCEC wiki](https://strike.scec.org/scecpedia/UCVM_Users_Guide)
+2. [UCVM C-language Users Guide](https://strike.scec.org/scecpedia/UCVMC)
