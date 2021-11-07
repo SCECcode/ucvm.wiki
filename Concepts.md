@@ -1,19 +1,16 @@
 ##UCVM Introduction
-
 The Unified Community Velocity Model (UCVM) software is open-source scientific software designed to support earth scientists, civil engineers, and other groups interested in detailed information about earth properties. UCVM is primarily used by scientists to work with earth material properties on regional scales.
 
 UCVM software provides a software interface to one or more existing earth structure models. Researchers may choose to use the UCVM software, in order to access one or more UCVM specific capabilities, which include:
-
-    Provides standard query interface to multiple CVM models with different projections.
-    Converts query by elevation to query by depth to create comparable models.
-    Provides standard methods for tri-linear interpolation, Vs30, and basin query from models.
-    Provides plotting and analysis tools that make vertical profile, horizontal, and cross section plots.
-    Provides tools to add geotechnical layers and small scale heterogeneities into models.
-    Supports tiling of models and background models.
-    Make AWP and ETree format meshes including parallel extractions.
+* Provides standard query interface to multiple CVM models with different projections.
+* Converts query by elevation to query by depth to create comparable models.
+* Provides standard methods for tri-linear interpolation, Vs30, and basin query from models.
+* Provides plotting and analysis tools that make vertical profile, horizontal, and cross section plots.
+* Provides tools to add geotechnical layers and small scale heterogeneities into models.
+* Supports tiling of models and background models.
+* Make AWP and ETree format meshes including parallel extractions.
 
 ## Overview of SCEC UCVM
-
 The SCEC Unified Community Velocity Model (UCVM) software is used to access information, including estimated Vp and Vs seismic wave velocities and density, about the earth's crust. 
 
 UCVM provides seismic velocity information for several California regions. Seismic velocities of rocks and sediments at shallow depths determine how strongly an area will shake. By assigning velocities to rock types in the 3-D geologic model, geologists can gain an understanding of the extent of areas of low shear velocity that are most likely to experience localized strong shaking and future earthquake damage. An important application for the models accessible through UCVM is for use in computer simulations of California earthquakes.
