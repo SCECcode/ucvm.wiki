@@ -3,6 +3,7 @@
 * [Getting Started](#Getting&nbsp;Started)
 * [Installation](#installation)
 * [Basic Queries](#basic&nbsp;queries)
+* [Citations](#citations)
 
 # Getting Started
 UCVM is open-source scientific software that is designed to be installed and run on computers using a recent Linux OS with GNU compilers. We are aware that the UCVM installation process is a significant barrier to use by the research community. To simplify access to UCVM, we've developed alternative access methods that can simplify access. 
@@ -453,3 +454,8 @@ more information, such as the ld(1) and ld.so(8) manual pages.
 ### Confirm UCVM MPI utilities (optional)
 UCVM contains MPI codes for building large meshes and for retrieving basin depths
 using parallel codes and  You can confirm the MPI utilities were correctly built and installed using examples in examples/programs. They are designed to run on USC's hpc cluster.
+
+# Citations
+Preferred Citation:
+
+Example Acknowledgement:
