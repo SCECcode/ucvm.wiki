@@ -7,7 +7,7 @@ UCVM provides seismic velocity information for several California regions. Seism
 
 The Unified Community Velocity Model (UCVM) software framework is a collection of software tools designed to provide a standard interface to multiple, alternative, California velocity models. UCVM development is an interdisciplinary research collaboration involving geoscientists, computer scientists, and software developers. UCVM is used in high resolution 3D wave propagation simulations for California.
 
-## Important changes to UCVM v21.10
+## Changes in UCVM v21.10
 To simplify UCVM software development, we have separated the previous version of the UCVM software (called UCVM v19.4) into a collection of compatible software packages. The following collection of repositories are now used to manage UCVM software.
 1. This UCVM github repository is for the [UCVM core package](https://github.com/SCECcode/ucvm.git) that provides the UCVM query interface.
 2. The velocity models are managed in their own github repositories (e.g. [CVM-S4](https://github.com/SCECcode/cvms), [CVM-H v15.1](https://github.com/SCECcode/cvmh), [CVM-S4.26](https://github.com/SCECcode/cvms5), [CVM-S4.26.M01](https://github.com/SCECcode/cvmsi)).
