@@ -1041,3 +1041,16 @@ Toopgrahy and Vs30 Map Name | Description | UCVM Abbreviation
 ----------------------------|-------------|------------------
 USGS NED DEM and Wills-Wald Vs30, 2015| California elevation and Vs30 data in etree format | ucvm
 USGS NED DEM and Wills-Wald Vs30, 2006 | Utah elevation and Vs30 data in etree format | ucvm_utah
+
+
+## Earlier UCVM Publications
+The following documents provide overview of the UCVM software and it's use.
+*[https://pubs.geoscienceworld.org/ssa/srl/article/88/6/1539-1552/353986 SRL UCVM Article]
+*[http://hypocenter.usc.edu/research/ucvmc/pubs/Small_et_al_UCVM_Jan_2015.pdf P. Small Overivew of UCVM]
+
+== Frequently Asked Questions ==
+* [[UCVM FAQ]]
+
+== Earlier version of UCVM ==
+Links to the previous release of UCVM is posted here. For C-language UCVM users, we recommend working with the current version V19.4.0
+*[[UCVM Users Guide]]
