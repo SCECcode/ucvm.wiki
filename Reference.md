@@ -1044,12 +1044,12 @@ USGS NED DEM and Wills-Wald Vs30, 2006 | Utah elevation and Vs30 data in etree f
 
 ## Earlier UCVM Publications
 The following documents provide overview of the UCVM software and it's use.
-*[https://pubs.geoscienceworld.org/ssa/srl/article/88/6/1539-1552/353986 SRL UCVM Article]
-*[http://hypocenter.usc.edu/research/ucvmc/pubs/Small_et_al_UCVM_Jan_2015.pdf P. Small Overivew of UCVM]
+*[SRL UCVM Article](https://pubs.geoscienceworld.org/ssa/srl/article/88/6/1539-1552/353986)
+*[Article with Overivew of UCVM](http://hypocenter.usc.edu/research/ucvmc/pubs/Small_et_al_UCVM_Jan_2015.pdf)
 
 ## Frequently Asked Questions
-* [https://strike.scec.org/scecpedia/UCVM_FAQ UCVM FAQ]]
+*[UCVM FAQ](https://strike.scec.org/scecpedia/UCVM_FAQ)
 
 ## Earlier versions of UCVM
 Links to the previous release of UCVM is posted here. For C-language UCVM users, we recommend working with the current version v21.10.0
-*[https://strike.scec.org/scecpedia/UCVM_Users_Guide UCVM Users Guide on SCEC wiki]
+*[UCVM Users Guide on SCEC wiki](https://strike.scec.org/scecpedia/UCVM_Users_Guide)
