@@ -15,12 +15,8 @@ To simplify UCVM software development, we have separated the previous version of
 
 ## Documentation
 UCVM is distributed as open-source scientific software. It can be installed compiled and run on most Linux-based computer systems if the system includes software development tools including Python, C, and Fortran compilers, and other software tools.
-
-Online UCVM documentation is available at:
-* [UCVM Wiki Documentation](https://github.com/SCECcode/ucvm/wiki)
-
-Additional documentation advanced features and previous versions of UCVM are posted at:
-* [UCVM SCECpedia Wiki Documentation](http://strike.scec.org/scecpedia/UCVM)
+* [UCVM Github wiki](https://github.com/sceccode/ucvm/wiki) is the main UCVM documentation.
+* [UCVM SCECpedia Wiki Documentation](http://strike.scec.org/scecpedia/UCVM) contains additional documentation describing previous versions of UCVM.
  
 ## Software and User Support
 Issue Tracking:
