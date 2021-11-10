@@ -28,7 +28,7 @@ Email:
 UCVM was developed with support from National Science Foundation (NSF), US Geological Survey (USGS), and other sources.
 
 ## UCVM Developers
-Contributors to UCVM development are listed in the [Credits](https://github.com/sceccode/ucvm/main/Credits.md) file.
+Contributors to UCVM development are listed in the [Credits](https://github.com/sceccode/ucvm/blob/main/Credits.md) file.
 
 ## Acknowledging Use of UCVM Software
 References, citations, and acknowledgements help us obtain continued support for the development of the UCVM software. If you use the UCVM software in your research, please include the citation of the UCVM paper in the references/bibliography section of your publication. This is more effective than you providing in-text acknowledgements.
@@ -40,4 +40,4 @@ References, citations, and acknowledgements help us obtain continued support for
 * Example Acknowlegement: We would like to acknowledge the use of the SCEC Unified Community Velocity Model Software (Small 2017) in this research.
 
 ## License
-The UCVM software is released using a BSD-3 open-source license. Please see the [LICENSE.txt](License.txt) file for distribution license and disclaimers. The underlying velocity models may be released under their own open-source license.
+The UCVM software is released using a BSD-3 open-source license. Please see the [LICENSE.txt](https://github.com/sceccode/blob/main/License.txt) file for distribution license and disclaimers. The underlying velocity models may be released under their own open-source license.
