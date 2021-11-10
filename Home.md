@@ -22,13 +22,13 @@ UCVM is distributed as open-source scientific software. It can be installed comp
 Issue Tracking:
 * GitHub: [UCVM Github Issues](https://github.com/SCECcode/ucvm/issues)
 Email:
-* Contact: software@scec.usc.edu
+* Contact: software [at] scec [dot] usc [dot] edu
 
 ## Project Support
 UCVM was developed with support from National Science Foundation (NSF), US Geological Survey (USGS), and other sources.
 
 ## UCVM Developers
-Contributors to UCVM development are listed in the [Credits.md](https://github.com/sceccode/ucvm/Credits.md) file.
+Contributors to UCVM development are listed in the [Credits](Credits.md) file.
 
 ## Acknowledging Use of UCVM Software
 References, citations, and acknowledgements help us obtain continued support for the development of the UCVM software. If you use the UCVM software in your research, please include the citation of the UCVM paper in the references/bibliography section of your publication. This is more effective than you providing in-text acknowledgements.
