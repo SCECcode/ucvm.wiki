@@ -40,4 +40,4 @@ References, citations, and acknowledgements help us obtain continued support for
 * Example Acknowlegement: We would like to acknowledge the use of the SCEC Unified Community Velocity Model Software (Small 2017) in this research.
 
 ## License
-The UCVM software is released using a BSD-3 open-source license. Please see the [LICENSE.txt](https://github.com/sceccode/blob/main/License.txt) file for distribution license and disclaimers. The underlying velocity models may be released under their own open-source license.
+The UCVM software is released using a BSD-3 open-source license. Please see the [LICENSE.txt](https://github.com/sceccode/ucvm/blob/main/License.txt) file for distribution license and disclaimers. The underlying velocity models may be released under their own open-source license.
