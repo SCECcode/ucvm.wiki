@@ -1,6 +1,5 @@
 # UCVM Installation on Linux
 
-* [Getting Started](#Getting&nbsp;Started)
 * [Installation](#installation)
 
 ## Installation
