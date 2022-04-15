@@ -2,8 +2,6 @@
 
 * [Getting Started](#Getting&nbsp;Started)
 * [Installation](#installation)
-* [Basic Queries](#BasicQueries)
-* [Citations](#citations)
 
 # Getting Started
 UCVM is open-source scientific software that is designed to be installed and run on computers using a recent Linux OS with GNU compilers. We are aware that the UCVM installation process is a significant barrier to use by the research community. To simplify access to UCVM, we've developed alternative access methods that can simplify access. 
