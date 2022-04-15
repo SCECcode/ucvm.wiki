@@ -1,5 +1,6 @@
 [UCVM Documentation](https://github.com/sceccode/ucvm/wiki)
-* [How-to](https://github.com/sceccode/ucvm/wiki/How-to-Guides)
+* [Overview and Installation](https://github.com/sceccode/ucvm/wiki/How-to-Guides)
+* [Basic Queries](https://github.com/sceccode/ucvm/wiki/Basic-Queries)
 * [Tutorials](https://github.com/sceccode/ucvm/wiki/Tutorials)
 * [Concepts](https://github.com/sceccode/ucvm/wiki/Concepts)
 * [Reference](https://github.com/sceccode/ucvm/wiki/Reference)
