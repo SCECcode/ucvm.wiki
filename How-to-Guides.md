@@ -452,10 +452,3 @@ more information, such as the ld(1) and ld.so(8) manual pages.
 ### Confirm UCVM MPI utilities (optional)
 UCVM contains MPI codes for building large meshes and for retrieving basin depths
 using parallel codes and  You can confirm the MPI utilities were correctly built and installed using examples in examples/programs. They are designed to run on USC's hpc cluster.
-
-# BasicQueries
-
-# Citations
-Preferred Citation:
-
-Example Acknowledgement:
