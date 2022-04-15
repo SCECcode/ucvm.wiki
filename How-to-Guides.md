@@ -437,3 +437,16 @@ more information, such as the ld(1) and ld.so(8) manual pages.
 ### Confirm UCVM MPI utilities (optional)
 UCVM contains MPI codes for building large meshes and for retrieving basin depths
 using parallel codes and  You can confirm the MPI utilities were correctly built and installed using examples in examples/programs. They are designed to run on USC's hpc cluster.
+
+First look in the UCVM executable directory. You should see programs with the _mpi extension. If these do not exist, then the required MPI libraries where not found when the executables were built. These MPI libraries are discovered automatically by the automake programs. In many cases, you can adjust your computing environments (e.g. in many HPC environments you can use "load modules" commands) to make these MPI libraries available. The MPI codes you should expect include the following:
+
+* basin_query_mpi
+* basin_query_mpi_complete
+* ucvm2mesh_mpi
+* ucvm2mesh_mpi_layer
+* ucvm2etree_extract_MPI
+* ucvm2etree_merge_MPI
+* ucvm2etree_sort_MPI
+* vs30_query_mpi
+
+Assuming these executables exist in the ucvm/bin directory, then you can run simple MPI examples including the following:
