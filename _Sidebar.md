@@ -1,4 +1,4 @@
-[UCVM Documentation] (https://github.com/sceccode/ucvm/wiki)
+[UCVM Documentation](https://github.com/sceccode/ucvm/wiki)
 1. [Introduction](https://github.com/SCECcode/ucvm/wiki/Introduction)
 2. [Installation on Linux](https://github.com/SCECcode/ucvm/wiki/How-to-Guides)
 3. [Registered CVMs](https://github.com/SCECcode/ucvm/wiki/Registered-CVMs)
