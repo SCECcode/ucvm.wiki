@@ -1,8 +1,5 @@
 # UCVM Installation on Linux
 
-* [Installation](#installation)
-
-## Installation
 ## Overview of Installation Options
 Users have serveral options for accessing the UCVM software. UCVM was developed to support seismic simulations run on high-performance computing systems, so it is designed to compile and run on Linux-based computers. Before installing UCVM, please be aware that there are several ways to get access to UCVM without installing the software on your own Linux computer. Below, we outline several of the options:
 
