@@ -1,4 +1,4 @@
-**Documentation**
+**[UCVM Documentation] (https://github.com/sceccode/ucvm/wiki)**
 1. [Introduction](https://github.com/SCECcode/ucvm/wiki/Introduction)
 2. [Installation on Linux](https://github.com/SCECcode/ucvm/wiki/How-to-Guides)
 3. [Registered CVMs](https://github.com/SCECcode/ucvm/wiki/Registered-CVMs)
@@ -10,7 +10,6 @@
    2. [Query by Elevation or Depth](https://github.com/SCECcode/ucvm/wiki/Query-By-Elevation-Versus-Query-By-Depth)
 6. [Previous Documentation](https://github.com/SCECcode/ucvm/wiki/Doc-links)
 
-[UCVM Documentation](https://github.com/sceccode/ucvm/wiki)
 * [Overview and Installation](https://github.com/sceccode/ucvm/wiki/How-to-Guides)
 * [Basic Queries](https://github.com/sceccode/ucvm/wiki/Basic-Queries)
 * [Tutorials](https://github.com/sceccode/ucvm/wiki/Tutorials)
