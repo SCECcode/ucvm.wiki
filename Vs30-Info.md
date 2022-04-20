@@ -2,7 +2,10 @@
 VS30 is defined as the average seismic shear-wave velocity from the surface to a depth of 30 meters. Vs30 has found wide-spread use as a parameter to characterize site response for simplified earthquake resistant design as implemented in building codes worldwide.
 
 ## UCVM Vs30 Values
-UCVM provides two sources of Vs30 information, and these two sources of Vs30 may not agree. 
+UCVM provides two sources of Vs30 information, and these two sources of Vs30 may not agree. The UCVM Map-based Vs30 information is stored in UCVM etree. This etree is created when the UCVM software release is prepared. 
+
+1. Map-based Vs30 values
+  Map-based Vs30 values are returned as part of material properties returned by a standard ucvm_query. The Vs30 values returned are 
 
 ## Map-Based Vs30
 UCVM software framework contains a number of datasets that are used in certain UCVM function. These datasets include (1) a digital elevation model, (2) a bathymetry model, and (3) Vs30 data. These datasets are defines for the full UCVM coverage region. The elevation and bathymetry data are used to support query by elevation and query by depth functions in UCVM. The Vs30 data is used in the Ely/Jordan GTL calculation.
