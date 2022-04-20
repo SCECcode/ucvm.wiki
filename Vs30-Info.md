@@ -50,6 +50,7 @@ Using a selected number of southern Californ points to show results from these t
 
 ### cvms4 model
 
+<pre>
 [ucvm@0884cbf3a2e2 target]$ ucvm_query -f /app/ucvm/conf/ucvm.conf -m cvms < querypts.txt
 Using Geo Depth coordinates as default mode.
  -118.4810    34.3120    100.000    386.051    397.973       cvms   2185.167    989.497   2210.038       none      0.000      0.000      0.000      crust   2185.167    989.497   2210.038
@@ -64,5 +65,27 @@ Using Geo Depth coordinates as default mode.
  -117.5000    33.5500   1437.217
  -117.5000    35.5000   1693.852
  -116.5000    34.4000   1540.644
+<pre>
 
 ### cvm-h model
+<pre>
+[ucvm@66975967506b target]$  ucvm_query -f /app/ucvm/conf/ucvm.conf -m cvmh < querypts.txt
+Using Geo Depth coordinates as default mode.
+ -118.4810    34.3120    100.000    386.051    397.973       cvmh   1946.508    505.610   1880.905       none      0.000      0.000      0.000      crust   1946.508    505.610   1880.905
+ -118.5000    34.5000    100.000    573.044    527.718       cvmh   3994.835   2271.410   2392.620       none      0.000      0.000      0.000      crust   3994.835   2271.410   2392.620
+ -117.5000    33.5500    100.000    381.905    518.900       cvmh   5087.308   2795.410   2548.363       none      0.000      0.000      0.000      crust   5087.308   2795.410   2548.363
+ -117.5000    35.5000    100.000    721.905    394.017       cvmh   4855.963   2866.868   2513.006       none      0.000      0.000      0.000      crust   4855.963   2866.868   2513.006
+ -116.5000    34.4000    100.000    791.036    293.500       cvmh   4730.289   2751.258   2494.663       none      0.000      0.000      0.000      crust   4730.289   2751.258   2494.663
+
+[ucvm@66975967506b target]$ vs30_query -f /app/ucvm/conf/ucvm.conf -m cvmh < vs30pts.txt
+ -118.4810    34.3120    165.039
+ -118.5000    34.5000   1210.907
+ -117.5000    33.5500   1424.097
+ -117.5000    35.5000   1458.000
+ -116.5000    34.4000   1407.656
+</pre>
+
+## Interpretation
+We interpret these results this way. In both cases, when we run the ucvm_query, we get the same vs30 values because these values come from the UCVM Map-based Vs30 dataset. Also, although not show, the Vs30 value for a given lon/lat regardless of the depth or elevation.
+
+In the CVM-S4 model, we see see that the Vs30 given from the Map-based Vs30 dataset is maximum less than 800m/s. This is based on the Wills map. However, the model based Vs30 values for CVM-S4 are quite high, which reflects the high near surface Vs values in CVM-S4 in background regions.
