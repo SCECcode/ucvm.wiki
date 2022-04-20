@@ -46,3 +46,23 @@ In some cases, users want to calculate Vs30 from seismic velocity models registe
 </pre>
 
 ## Comparing Map-Based Vs30 and Model-Based Vs30 Values
+Using a selected number of southern Californ points to show results from these two queries.
+
+### cvms4 model
+
+[ucvm@0884cbf3a2e2 target]$ ucvm_query -f /app/ucvm/conf/ucvm.conf -m cvms < querypts.txt
+Using Geo Depth coordinates as default mode.
+ -118.4810    34.3120    100.000    386.051    397.973       cvms   2185.167    989.497   2210.038       none      0.000      0.000      0.000      crust   2185.167    989.497   2210.038
+ -118.5000    34.5000    100.000    573.044    527.718       cvms   2804.750    905.521   2307.870       none      0.000      0.000      0.000      crust   2804.750    905.521   2307.870
+ -117.5000    33.5500    100.000    381.905    518.900       cvms   5132.648   2826.527   2675.445       none      0.000      0.000      0.000      crust   5132.648   2826.527   2675.445
+ -117.5000    35.5000    100.000    721.905    394.017       cvms   5396.041   3331.242   2717.035       none      0.000      0.000      0.000      crust   5396.041   3331.242   2717.035
+ -116.5000    34.4000    100.000    791.036    293.500       cvms   5411.267   3029.934   2719.439       none      0.000      0.000      0.000      crust   5411.267   3029.934   2719.439
+
+[ucvm@0884cbf3a2e2 target]$ vs30_query -f /app/ucvm/conf/ucvm.conf -m cvms < vs30pts.txt
+ -118.4810    34.3120    207.030
+ -118.5000    34.5000    233.076
+ -117.5000    33.5500   1437.217
+ -117.5000    35.5000   1693.852
+ -116.5000    34.4000   1540.644
+
+### cvm-h model
