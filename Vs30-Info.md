@@ -2,14 +2,14 @@
 VS30 is defined as the average seismic shear-wave velocity from the surface to a depth of 30 meters. Vs30 has found wide-spread use as a parameter to characterize site response for simplified earthquake resistant design as implemented in building codes worldwide.
 
 ## UCVM Vs30 Values
-UCVM provides two sources of Vs30 information, and these two sources of Vs30 may not agree. The UCVM Map-based Vs30 information is stored in UCVM etree. This etree is created when the UCVM software release is prepared. The Model-based Vs30 values are calculated using the material properties from the seismic velocity models itself.
+UCVM provides two sources of Vs30 information, and these two sources of Vs30 may not agree. (1) The UCVM Map-based Vs30 information is stored in a UCVM etree. This etree is defined for a region larger than the state of California, and it is created when the UCVM software release is prepared. A seperate etree is created to cover other regions such as the Utah region, where UCVM has registered velocity models. (2) UCVM can also calculate Model-based Vs30 values using the material properties from the seismic velocity models itself.
 
 ## Map-Based Vs30
-UCVM software framework contains a number of datasets that are used in certain UCVM function. These datasets include (1) a digital elevation model, (2) a bathymetry model, and (3) Vs30 data. These datasets are defines for the full UCVM coverage region. The elevation and bathymetry data are used to support query by elevation and query by depth functions in UCVM. The Vs30 data is used in the Ely/Jordan GTL calculation.
+UCVM software framework contains a number of datasets that are used in certain UCVM function. These datasets include (1) a digital elevation model, (2) a bathymetry model, and (3) Vs30 data. These datasets are defined for the full UCVM coverage region. The elevation and bathymetry data are used to support query by elevation and query by depth functions in UCVM. The Vs30 data is used in the Ely/Jordan GTL calculation.
 
-The DEM and bathmetry sources are listed in the primary UCVM reference paper. The Vs30 data is based on two sources. Within California, the UCVM map-based Vs30 data is based on a Wills CGS Vs30 map. The version of the Vs30 data used is Wills 2017 map. Earlier version of UCVM used earlier version of the Wills map.
+The DEM and bathmetry sources are listed in the primary UCVM reference paper. The Vs30 data is based on two sources. Within California, the UCVM map-based Vs30 data is based on a Wills CGS Vs30 map. The current version of the Vs30 data used is Wills 2017 map, a reference is available in the UCVM release notes, and will be added below. Earlier versions of UCVM used earlier versions of the Wills map.
 
-Out side of California, notably nothern Mexico, the UCVM map-based Vs30 data is based on the DEM model (noted above) and a Wald topography relationship, the converts topograpy information into estimated Vs30 values. The method is described in the Wald et al paper, but the basic idea is regions with steep slopes have high Vs30s, and flat regions have lower Vs30 values.
+Outside of California, notably nothern Mexico, the UCVM map-based Vs30 data is based on the DEM model (noted above) and a Wald topography relationship, that converts topograpy information into estimated Vs30 values. This Wald method is described in the Wald et al paper, but the basic idea is that regions with steep slopes have high Vs30s, and flat regions have lower Vs30 values.
 
 As noted above, the UCVM Map-based Vs30 values are used to add the Ely/Jordan GTL to velocity models. But please note, the Vs30 values are not derived from the seismic velocity model themselves. The Map-based Vs30 data is defined externally.
 
@@ -34,7 +34,7 @@ The ucvm_query output format is:
 The UCVM map-based Vs30 value is returned in column 4.
 
 ## Model-based Vs30
-In some cases, users want to calculate Vs30 from seismic velocity models registered into UCVM. UCVM includes two C language programs that will sample the top 30 meters of a seismic velocity model, and calculate the Vs30 from the model. The two avialable routines include vs30_query.c and vs30_query_mpi.c. The MPI version of this program implements the same algorithm, but it runs a parallel job for cases in which vs30 is calculated for many points.
+In some cases, users want to calculate Vs30 from seismic velocity models registered into UCVM. UCVM includes two C language programs that will sample the top 30 meters of a seismic velocity model, and calculate the Vs30 from the model. The two available routines include vs30_query.c and vs30_query_mpi.c. The serial and MPI versions of this program implements the same algorithm, but the MPI version runs a parallel job for cases in which vs30 is calculated for many points.
 
 ## vs30_query.c
 <pre>
@@ -46,7 +46,7 @@ In some cases, users want to calculate Vs30 from seismic velocity models registe
 </pre>
 
 ## Comparing Map-Based Vs30 and Model-Based Vs30 Values
-Using a selected number of southern Californ points to show results from these two queries.
+Below, we use a selected number of southern Californ points to show results from these two queries.
 
 ### cvms4 model
 
@@ -85,7 +85,14 @@ Using Geo Depth coordinates as default mode.
  -116.5000    34.4000   1407.656
 </pre>
 
-## Interpretation
-We interpret these results this way. In both cases, when we run the ucvm_query, we get the same vs30 values because these values come from the UCVM Map-based Vs30 dataset. Also, although not show, the Vs30 value for a given lon/lat regardless of the depth or elevation.
+## Interpretation of Vs30 results
+We interpret these results this way. For both seismic velocity models (cvms and cvmh), when we run the ucvm_query, ucvm_query returns the same vs30 values for a given lon/lat because these Vs30 values come from the UCVM Map-based Vs30 dataset. Also, although not shown, the Vs30 value returned by ucvm_query for a given lon/lat will be the same, regardless of the depth or elevation used in the query.
 
-In the CVM-S4 model, we see see that the Vs30 given from the Map-based Vs30 dataset is maximum less than 800m/s. This is based on the Wills map. However, the model based Vs30 values for CVM-S4 and CVM-H models are quite high approach 1500m/s, which reflects the high near surface Vs values in background regions (non-basin regions) for these models.
+We see that the Vs30 for all the input points returned from the Map-based Vs30 dataset is less than 800m/s. These Vs30 values are based on the Wills map. However, the model based Vs30 values returned from CVM-S4 and CVM-H models are quite high for several points, in several cases they approach 1500m/s. This high model-based Vs30 values reflects the high near surface Vs values defined for background regions (non-basin regions) by these models.
+
+## References
+* DEM Reference
+* Bathmetry Reference
+* Ely Jordan GTL Reference
+* Wills Map Reference
+* Wald Topography Relation Reference
