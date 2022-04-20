@@ -6,10 +6,10 @@
 4. [List of Commands](https://github.com/SCECcode/ucvm/wiki/List-of-Commands)
    1. [Manual Pages](https://github.com/SCECcode/ucvm/wiki/Manual-Pages)
 5. [Basic UCVM Commands](https://github.com/SCECcode/ucvm/wiki/Command-Reference)
-   2. [Query by Elevation or Depth](https://github.com/SCECcode/ucvm/wiki/Query-By-Elevation-Versus-Query-By-Depth)
-   1. [Adding GTL](https://github.com/SCECcode/ucvm/wiki/GTL)
+   1. [Query by Elevation or Depth](https://github.com/SCECcode/ucvm/wiki/Query-By-Elevation-Versus-Query-By-Depth)
+   2. [Adding GTL](https://github.com/SCECcode/ucvm/wiki/GTL)
 6. [Concepts](https://github.com/sceccode/ucvm/wiki/Concepts)
-   1. [Vs30 Info](https://github.com/SCECcode/ucvm/wiki/Vs30-Info
+   1. [Vs30 Info](https://github.com/SCECcode/ucvm/wiki/Vs30-Info)
 7. [Previous Documentation](https://github.com/SCECcode/ucvm/wiki/Doc-links)
 
 * [Overview and Installation](https://github.com/sceccode/ucvm/wiki/How-to-Guides)
