@@ -7,6 +7,19 @@ UCVM provides two sources of Vs30 information, and these two sources of Vs30 may
 1. Map-based Vs30 values
   Map-based Vs30 values are returned as part of material properties returned by a standard ucvm_query. The Vs30 values returned are 
 
+  The basic query format is:
+  ucvm_query [-m models] [-f config] < file.in
+
+  Where file.in contains "long lat depth" lines, with long and lat in decimal degrees and depth in meters, like these:
+   -118.0 34.0 0
+   -118.0 34.0 100
+   -118.0 34.0 1000
+
+  The UCVM Query Output format is:
+	lon lat Z surf vs30 crustal cr_vp cr_vs cr_rho gtl gtl_vp gtl_vs gtl_rho cmb_algo cmb_vp cmb_vs
+
+The UCVM map-based Vs30 value is returned in column 4.
+
 ## Map-Based Vs30
 UCVM software framework contains a number of datasets that are used in certain UCVM function. These datasets include (1) a digital elevation model, (2) a bathymetry model, and (3) Vs30 data. These datasets are defines for the full UCVM coverage region. The elevation and bathymetry data are used to support query by elevation and query by depth functions in UCVM. The Vs30 data is used in the Ely/Jordan GTL calculation.
 
