@@ -11,12 +11,16 @@ UCVM provides two sources of Vs30 information, and these two sources of Vs30 may
   ucvm_query [-m models] [-f config] < file.in
 
   Where file.in contains "long lat depth" lines, with long and lat in decimal degrees and depth in meters, like these:
+<pre>
   -118.0 34.0 0
   -118.0 34.0 100
   -118.0 34.0 1000
+</pre>
 
   The UCVM Query Output format is:
+<pre>
 	lon lat Z surf vs30 crustal cr_vp cr_vs cr_rho gtl gtl_vp gtl_vs gtl_rho cmb_algo cmb_vp cmb_vs
+</pre>
 
 The UCVM map-based Vs30 value is returned in column 4.
 
