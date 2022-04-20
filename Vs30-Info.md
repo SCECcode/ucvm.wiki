@@ -3,7 +3,8 @@ VS30 is defined as the average seismic shear-wave velocity from the surface to a
 
 ## UCVM Vs30 Values
 UCVM provides two sources of Vs30 information, and these two sources of Vs30 may not agree. 
-1.  Map-based Vs30
+
+## Map-Based Vs30
 UCVM software framework contains a number of datasets that are used in certain UCVM function. These datasets include (1) a digital elevation model, (2) a bathymetry model, and (3) Vs30 data. These datasets are defines for the full UCVM coverage region. The elevation and bathymetry data are used to support query by elevation and query by depth functions in UCVM. The Vs30 data is used in the Ely/Jordan GTL calculation.
 
 The DEM and bathmetry sources are listed in the primary UCVM reference paper. The Vs30 data is based on two sources. Within California, the UCVM map-based Vs30 data is based on a Wills CGS Vs30 map. The version of the Vs30 data used is Wills 2017 map. Earlier version of UCVM used earlier version of the Wills map.
@@ -12,12 +13,14 @@ Out side of California, notably nothern Mexico, the UCVM map-based Vs30 data is 
 
 As noted above, the UCVM Map-based Vs30 values are used to add the Ely/Jordan GTL to velocity models. But please note, the Vs30 values are not derived from the seismic velocity model themselves. The Map-based Vs30 data is defined externally.
 
-2.  Model-based Vs30
-In some cases, uses want to know the 
-
-
-## Map-Based Vs30
-
 ## Model-based Vs30
+In some cases, users want to calculate Vs30 from seismic velocity models registered into UCVM. UCVM includes two C language programs that will sample the top 30 meters of a seismic velocity model, and calculate the Vs30 from the model. The two avialable routines include vs30_query.c and vs30_query_mpi.c. The MPI version of this program implements the same algorithm, but it runs a parallel job for cases in which vs30 is calculated for many points.
+
+## vs30_query.c
+  Usage: vs30_query [-h] [-m models] [-f config] [-i inter]
+  -h This help message
+  -f Configuration file. Default is ./ucvm.conf
+  -i Interval between query points along z-axis (m, default is 1)
+  -m Comma delimited list of crustal/GTL models to query in order
 
 ## Comparing Map-Based Vs30 and Model-Based Vs30 Values
