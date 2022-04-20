@@ -17,11 +17,12 @@ As noted above, the UCVM Map-based Vs30 values are used to add the Ely/Jordan GT
 In some cases, users want to calculate Vs30 from seismic velocity models registered into UCVM. UCVM includes two C language programs that will sample the top 30 meters of a seismic velocity model, and calculate the Vs30 from the model. The two avialable routines include vs30_query.c and vs30_query_mpi.c. The MPI version of this program implements the same algorithm, but it runs a parallel job for cases in which vs30 is calculated for many points.
 
 ## vs30_query.c
-
+<pre>
   Usage: vs30_query [-h] [-m models] [-f config] [-i inter]
     -h This help message
     -f Configuration file. Default is ./ucvm.conf
     -i Interval between query points along z-axis (m, default is 1)
     -m Comma delimited list of crustal/GTL models to query in order
+</pre>
 
 ## Comparing Map-Based Vs30 and Model-Based Vs30 Values
