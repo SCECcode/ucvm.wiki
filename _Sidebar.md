@@ -11,7 +11,6 @@
    2. [Adding GTL](https://github.com/SCECcode/ucvm/wiki/GTL)
 8. [Concepts](https://github.com/sceccode/ucvm/wiki/Concepts)
    1. [Vs30 Info](https://github.com/SCECcode/ucvm/wiki/Vs30-Info)
-
 9. [Basic Queries](https://github.com/sceccode/ucvm/wiki/Basic-Queries)
 10. [Tutorials](https://github.com/sceccode/ucvm/wiki/Tutorials)
 11. [Reference](https://github.com/sceccode/ucvm/wiki/Reference)
