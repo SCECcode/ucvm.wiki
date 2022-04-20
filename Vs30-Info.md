@@ -88,4 +88,4 @@ Using Geo Depth coordinates as default mode.
 ## Interpretation
 We interpret these results this way. In both cases, when we run the ucvm_query, we get the same vs30 values because these values come from the UCVM Map-based Vs30 dataset. Also, although not show, the Vs30 value for a given lon/lat regardless of the depth or elevation.
 
-In the CVM-S4 model, we see see that the Vs30 given from the Map-based Vs30 dataset is maximum less than 800m/s. This is based on the Wills map. However, the model based Vs30 values for CVM-S4 are quite high, which reflects the high near surface Vs values in CVM-S4 in background regions.
+In the CVM-S4 model, we see see that the Vs30 given from the Map-based Vs30 dataset is maximum less than 800m/s. This is based on the Wills map. However, the model based Vs30 values for CVM-S4 and CVM-H models are quite high approach 1500m/s, which reflects the high near surface Vs values in background regions (non-basin regions) for these models.
