@@ -2,7 +2,7 @@ UCVM can add the Ely Jordan GTL to velocity models using a command line paramete
 
 When addin the elygtl, a -z parameter is required to indicate the start and end values.
 
-## CVM-H, UCVM.conf CVM-H GTL,alse
+## CVM-H, UCVM.conf CVM-H GTL,false
 <pre>
 
 [ucvm@ac3e0e643150 target]$ ucvm_query -f /app/ucvm/conf/ucvm.conf -m cvmh < querypts.txt
