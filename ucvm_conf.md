@@ -1,3 +1,5 @@
+## UCVM Configuration File
+
 When ucvm_query commands typically require a path to a UCVM configuration file called ucvm.conf. (e.g. ucvm_query -f /home/ucvm/conf/ucvm.conf
 
 A reference to this file is required because the contents of this file control the behavior of certain models. This file contains a path to the installation directory, and also lists the models that are installed in the current ucvm.
