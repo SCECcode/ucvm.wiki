@@ -15,4 +15,4 @@
 8. [Utilities](https://github.com/SCECcode/ucvm/wiki/Utilities)
 9. [Tutorials](https://github.com/sceccode/ucvm/wiki/Tutorials)
 10. [Reference](https://github.com/sceccode/ucvm/wiki/Reference)
-11. [Previous Documentation](https://github.com/SCECcode/ucvm/wiki/Doc-links)
+11. [Earlier Documentation](https://github.com/SCECcode/ucvm/wiki/Doc-links)
