@@ -25,7 +25,7 @@ The ucvm distribution contains both c-language executable programs and bash and 
 * vs30_query
 * vs30_query_mpi
 
-# Utilities
+# Scripts
 The complete UCVM distribution contains the C language executables listed above, together with several utilities bash shell and python scripts. These utility scripts wrap UCVM C language executables, and they are designed to make it easier to perform certain specific UCVM-related processing steps. The following scripts are distributed as part of UCVM
 * make_mesh_model.py
 * makegrid.sh
