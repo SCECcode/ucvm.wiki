@@ -8,15 +8,14 @@ The input parameters to this query include:
 * The input data points in lon lat depth (or elevation), with lon and lat in decimal degrees, and depth or elevation in meters. Depth is given as positive meters below earth surface. Elevation is given as positive above sea level, and negative below sea level in meters.
  * The default query mode is query by depth. This is assumed if no query mode parameter is used. If the input data points are given in elevation, ucvm_query requires a command line parameter -c ge to indicate that the inputs are in elevation.
 
+## Example commmand line ucvm_query
 An example of a ucvm_query call in which the query point is included on the command line:
 <pre>
 ucvm_query -f /usr/local/opt/ucvm/conf/ucvm.conf -m cvmh -l 33.84007,-117.95683,0.0
 </pre>
 
-A more common usage is to create a text file with a series of lon lat depth points, then direct this input this file to ucvm_query as Linux stdin data.
-
-As an example, users can create this input data file, to perform a query by depth input:
-*  Review input file as:
+## Example command line ucvm_query with input file
+A more common usage is to create a text file with a series of lon lat depth points, then direct this input this file to ucvm_query as Linux stdin data. As an example, users can create this input data file, to perform a query by depth input:
 <pre>
 -bash-4.2$ cat ./tests/inputs/test_latlons.txt
 -118.0 34.0 0.0
@@ -26,14 +25,14 @@ As an example, users can create this input data file, to perform a query by dept
 -118.0 34.0 1000.0
 </pre>
 
-* Invoke basic ucvm_query, specifying CVM-S4.26.M01 (as cvmsi):
+The user can invoke basic ucvm_query, specifying CVM-S4.26.M01 (as cvmsi):
 <pre>
 -bash-4.2$ ucvm_query -f ./conf/ucvm.conf -m cvmsi < ./tests/inputs/test_latlons.txt 
 </pre>
 
 ucvm_query will print the results to sdtout in a column oriented format. Abbreviations are like this:
 <pre>
-tput format is:
+output format is:
    0   1  2  3    4     5       6     7     8     9   10      11    12       13     14      15     16
   lon lat Z surf vs30 crustal cr_vp cr_vs cr_rho gtl gtl_vp gtl_vs gtl_rho cmb_algo cmb_vp cmb_vs cmb_rho
 </pre>
