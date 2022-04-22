@@ -1,3 +1,8 @@
+## Defining a point in the earth
+There are alternative ways to define a specific point in the earth. Assuming the point is below ground level, the same point can be described by lat long and depth below the solid earth surface, or as lat long and elevation above or below sea level.
+
+
+
 ## Query By Elevation versus Query by Depth
 
 The basic ucvm_query gives user the option of query by depth (this is the default: -c gd) and query by elevation (-c ge).
