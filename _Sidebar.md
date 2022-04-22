@@ -17,5 +17,5 @@
    1. [Vs30 Info](https://github.com/SCECcode/ucvm/wiki/Vs30-Info)
 8. [Utilities](https://github.com/SCECcode/ucvm/wiki/Utilities)
 9. [Tutorials](https://github.com/sceccode/ucvm/wiki/Tutorials)
-10. [Reference](https://github.com/sceccode/ucvm/wiki/Reference)
+10. [Reference](https://github.com/sceccode/ucvm/wiki/References)
 11. [Earlier Documentation](https://github.com/SCECcode/ucvm/wiki/Doc-links)
