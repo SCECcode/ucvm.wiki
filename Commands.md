@@ -35,22 +35,7 @@ The ucvm distribution contains both c-language executable programs and bash and 
 * basin_query_mpi
 * basin_query_mpi_complete
 
-## Utility Scripts
-* plot_compare_plot.py
-* plot_cross_section.py
-* plot_density_plot.py
-* plot_depth_profile.py
-* plot_elevation_cross_section.py
-* plot_elevation_map.py
-* plot_elevation_profile.py
-* plot_horizontal_slice.py
-* plot_scatter_plot.py
-* plot_vs30_etree_map.py
-* plot_vs30_map.py
-* plot_z10_map.py
-* plot_z25_map.py
-
-## Examples scripts
+## Utility scripts
 * autoconf/basic_install.sh
 * autoconf/reconf.sh
 * autoconf/run_config.sh
