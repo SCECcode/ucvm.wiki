@@ -25,7 +25,7 @@ output format is:
 Based on the UCVM digital elevation model, we have determined this point has an elevation of xxx meters above sea level. To query the same point by elevation, we must determine the elevation of the query point. To determine the elevation of this point, we need to subtract the elevation from the depth value. Positive elevations are above sea level. Negative elevations are below sea level.
 * (Elev at Lat/Lon) - (Query Depth below earth surface) = query elevation
 
-We can determine the elevation of a point within UCVM's defined region by running a query at any depth. For example, if we query the above point by depth, we can obtain the elevation for the point from column 4 in the returned parameters, in this case 34.438m elevation.
+We can determine the elevation of a point within UCVM's defined region by running a query at any depth. For example, if we query the above point by depth, we can obtain the elevation for the point from the "surf" column (identified as column 3 above) in the returned parameters, in this case 34.438m elevation.
 <pre>
 [ucvm@c9392335cfb4 target]$ ucvm_query -f /app/ucvm/conf/ucvm.conf -m cvmh -l 33.84007,-117.95683,100.0
 Using Geo Depth coordinates as default mode.
