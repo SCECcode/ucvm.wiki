@@ -17,6 +17,7 @@
    1. [Vs30 Info](https://github.com/SCECcode/ucvm/wiki/Vs30-Info)
    2. [UCVM Plotting](https://github.com/SCECcode/ucvm/wiki/Plotting)
    2. [C-API](https://github.com/SCECcode/ucvm/wiki/C-API)
+8. [UCVM Tests](https://github.com/SCECcode/ucvm/wiki/Tests)
 9. [Tutorials](https://github.com/sceccode/ucvm/wiki/Tutorials)
 10. [Reference](https://github.com/sceccode/ucvm/wiki/References)
 11. [Earlier Documentation](https://github.com/SCECcode/ucvm/wiki/Doc-links)
