@@ -14,7 +14,7 @@ Based on the UCVM digital elevation model, we have determined this point has an 
 * (100m) - (xxxm) = xxx 
 
 Then we define our ucvm_query, and add the -c ge command line parameter to indicate this is a query by elevation:
-ucvm_query -f /usr/local/opt/ucvm/conf/ucvm.conf -m cvmh -c ge -l 33.84007,-117.95683,0.0
+* ucvm_query -f /usr/local/opt/ucvm/conf/ucvm.conf -m cvmh -c ge -l 33.84007,-117.95683,0.0
 
 ## Query By Elevation versus Query by Depth
 
