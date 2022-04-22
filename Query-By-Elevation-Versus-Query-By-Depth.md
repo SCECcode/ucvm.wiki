@@ -38,11 +38,16 @@ Then we input this elevation into our formula to determine the query value used 
 Then we define our ucvm_query, and add the -c ge command line parameter to indicate this is a query by elevation. This defines the same point in the earth in an alternative form, as elevation above or below sea level.
 * ucvm_query -f /usr/local/opt/ucvm/conf/ucvm.conf -m cvmh -c ge -l 33.84007,-117.95683,-65.562
 
-Since these to expression represent the same point in the earth, they return the same results:
+Since these three expressions represent the same point in the earth, they return the same results:
 <pre>
 [ucvm@c9392335cfb4 target]$ ucvm_query -f /app/ucvm/conf/ucvm.conf -m cvmh -l 33.84007,-117.95683,100.0
 Using Geo Depth coordinates as default mode.
  -117.9568    33.8401    100.000     34.438    293.500       cvmh   1361.703    120.690   1541.811       none      0.000      0.000      0.000      crust   1361.703    120.690   1541.811
+
+[ucvm@c9392335cfb4 target]$ ucvm_query -f /app/ucvm/conf/ucvm.conf -m cvmh -c gd -l 33.84007,-117.95683,100.0
+Using Geo Depth coordinates as z mode.
+ -117.9568    33.8401    100.000     34.438    293.500       cvmh   1361.703    120.690   1541.811       none      0.000      0.000      0.000      crust   1361.703    120.690   1541.81
+
 [ucvm@c9392335cfb4 target]$ ucvm_query -f /app/ucvm/conf/ucvm.conf -m cvmh -c ge -l 33.84007,-117.95683,-65.562
 Using Geo Elevation coordinates as z mode.
  -117.9568    33.8401    -65.562     34.438    293.500       cvmh   1361.703    120.690   1541.811       none      0.000      0.000      0.000      crust   1361.703    120.690   1541.81
