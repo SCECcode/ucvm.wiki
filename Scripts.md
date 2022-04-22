@@ -50,3 +50,31 @@ ucvm/examples/programs/ucvm
 * run_ucvm_query_ivlsu.sh
 * run_ucvm_query_ivlsu_c.sh
 * run_ucvm_query_wfcvm.sh
+
+ucvm/examples/scripts/basin
+* PlotZMapCVM.py
+* compare_basins.py
+* gen_grid.py
+
+ucvm/examples/scripts/mesh
+* dumpgrid.py
+* smooth_mesh_2d.py
+
+ucvm/examples/scripts/path
+* run_cs_patch.sh
+
+ucvm/examples/scripts/ucvm
+* DEM.py
+* ExtractUCVMDataSets.py
+* Interpolate.py
+* ParseConfig.py
+* ProjUCVM.py
+* Shell.py
+* Vs30.py
+
+ucvm/examples/scripts/vs30
+* ParseHeader.py
+* apply_yong_mapping.py
+* convert_wald.sh
+* int2float.py
+* txt2float.py
