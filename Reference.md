@@ -1,6 +1,4 @@
 1. [UCVM Executables](#executables)
-2. [Query Return Parameters](#parameters)
-3. [Manual Pages](#ManualPages)
 4. [C API](#api)
 5. [Tests](#tests)
 6. [Models](#models)
@@ -30,11 +28,11 @@
 * vs30_query
 * vs30_query_mpi
 
-
 # Utilities
-# Api
-# Tests
-# Models
+The complete UCVM distribution contains the C language executables listed above, together with several utilities bash shell and python scripts. These utility scripts wrap UCVM C language executables, and they are designed to make it easier to perform certain specific UCVM-related processing steps. The following scripts are distributed as part of UCVM
+
+
+## DEM and GTL Data Sources
 
 A state-wide California standard topography map is distribued with UCVM. This is a statewide
 topography map, that also includes statewide Vs30 values, combined into an etree structure.
