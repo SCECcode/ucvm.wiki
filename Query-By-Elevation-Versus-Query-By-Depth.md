@@ -25,7 +25,7 @@ Query by depth, the user specifies a numeric value (in meters) at or below the s
 
 Query by elevation, the user specifies a numerical value (in meters) of elevation above or below sea level. An elevation of 0 is sea level. an elevation of 250 is an elevation of 250 meters above sea level. An elevation of -100 is 100 meters below sea level.
 
-Please note that the user can query for elevations above the surface of the earth, which is "in the air".
+Please note that the user can query for elevations above the surface of the earth, which is "in the air". Also query by elevation in the ocean, above the ocean floor, will typically return Vs=0 indicating the point is in the water.
 
 ![Query by Elevation (example above sea level)](http://scec.usc.edu/scecwiki/images/3/36/Elevation_plus.png)
 
