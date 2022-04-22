@@ -14,7 +14,7 @@ The input parameters to this query include:
 -118.0 34.0 100.0
 -118.0 34.0 500.0
 -118.0 34.0 1000.0
-<pre>
+</pre>
 * The seismic velocity model name to be queried is passed into the ucvm_query as an abbreviation. The correct abbrevation for each model is not obvious, particulary to new users of ucvm. The table below provides a mapping from Scientific velocity model name to UCVM model abbreviation.
 
 ## Standard Models and Maps
