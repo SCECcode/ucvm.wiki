@@ -30,7 +30,11 @@
 
 # Utilities
 The complete UCVM distribution contains the C language executables listed above, together with several utilities bash shell and python scripts. These utility scripts wrap UCVM C language executables, and they are designed to make it easier to perform certain specific UCVM-related processing steps. The following scripts are distributed as part of UCVM
-
+* make_mesh_model.py
+* makegrid.sh
+* run_ucvm.sh
+* run_query_query.sh
+* time_mesh_generation.py
 
 ## DEM and GTL Data Sources
 
