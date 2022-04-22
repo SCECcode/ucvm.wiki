@@ -11,8 +11,11 @@ The input parameters to this query include:
 ## Example commmand line ucvm_query
 An example of a ucvm_query call in which the query point is included on the command line:
 <pre>
-ucvm_query -f /usr/local/opt/ucvm/conf/ucvm.conf -m cvmh -l 33.84007,-117.95683,0.0
+[ucvm@78ed8ac784b5 target]$ ucvm_query -f /app/ucvm/conf/ucvm.conf -m cvmh -l 33.84007,-117.95683,0.0
+Using Geo Depth coordinates as default mode.
+ -117.9568    33.8401      0.000     34.438    293.500       cvmh   1238.170    120.690   1450.659       none      0.000      0.000      0.000      crust   1238.170    120.690   1450.659
 </pre>
+
 
 ## Example command line ucvm_query with input file
 A more common usage is to create a text file with a series of lon lat depth points, then direct this input this file to ucvm_query as Linux stdin data. As an example, users can create this input data file, to perform a query by depth input:
