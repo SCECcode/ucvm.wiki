@@ -12,15 +12,20 @@ These two queries are equivalent. Both are query by depth, and will retrieve ear
 Based on the UCVM digital elevation model, we have determined this point has an elevation of xxx meters above sea level. To query the same point by elevation, we must determine the elevation of the query point. To determine the elevation of this point, we need to subtract the elevation from the depth value. Positive elevations are above sea level. Negative elevations are below sea level.
 * (Earth Surface Elev) - (Query Depth below earth surface) = query elevation
 
-We can determine the elevation of a point within UCVM's defined region by running a query at any depth. For example, if we query this point
+We can determine the elevation of a point within UCVM's defined region by running a query at any depth. For example, if we query the above point by depth, we can obtain the elevation for the point from column 5 in the returned parameters, in this case 293.5m elevation.
+<pre>
 [ucvm@c9392335cfb4 target]$ ucvm_query -f /app/ucvm/conf/ucvm.conf -m cvmh -l 33.84007,-117.95683,100.0
 Using Geo Depth coordinates as default mode.
  -117.9568    33.8401    100.000     34.438    293.500       cvmh   1361.703    120.690   1541.811       none      0.000      0.000      0.000      crust   1361.703    120.690   1541.811
+</pre>
 
-* (100m) - (xxxm) = xxx 
+Then we input this elevation into our formula to determine the query value used in query by elevation:
+* (293.5) - 100.0 = 193.5m
 
-Then we define our ucvm_query, and add the -c ge command line parameter to indicate this is a query by elevation:
-* ucvm_query -f /usr/local/opt/ucvm/conf/ucvm.conf -m cvmh -c ge -l 33.84007,-117.95683,0.0
+Then we define our ucvm_query, and add the -c ge command line parameter to indicate this is a query by elevation. This defines the same point in the earth in an alternative form, as elevation above or below sea level.
+* ucvm_query -f /usr/local/opt/ucvm/conf/ucvm.conf -m cvmh -c ge -l 33.84007,-117.95683,193.5
+
+
 
 ## Query by Depth:
 Query by depth, the user specifies a numeric value (in meters) at or below the surface. A depth of 0 is at the surface, a depth of 100 is interpreted at 100m below the surface. So depths are nearly always positive numbers.
