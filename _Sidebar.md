@@ -8,7 +8,7 @@
    2. [Adding GTL](https://github.com/SCECcode/ucvm/wiki/GTL)
    3. [Model Specific GTLs](https://github.com/SCECcode/ucvm/wiki/GTL-Model-Details)
    4. [CVM-H GTLs](https://github.com/SCECCode/ucvm/wiki/CVM-H-GTL)
-   5. [GTL-Testing)(https://github.com/SCECcode/ucvm/wiki/GTL-Testing)
+   5. [GTL-Testing](https://github.com/SCECcode/ucvm/wiki/GTL-Testing)
 6. [List of Commands](https://github.com/SCECcode/ucvm/wiki/Reference)
    1. [Manual Pages](https://github.com/SCECcode/ucvm/wiki/Manual-Pages)
 7. [Concepts](https://github.com/sceccode/ucvm/wiki/Concepts)
