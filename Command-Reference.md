@@ -16,7 +16,9 @@ ucvm_query -f /usr/local/opt/ucvm/conf/ucvm.conf -m cvmh -l 33.84007,-117.95683,
 A more common usage is to create a text file with a series of lon lat depth points, then direct this input this file to ucvm_query as Linux stdin data.
 
 As an example, users can create this input data file, to perform a query by depth input:
+*  Review input file as:
 <pre>
+-bash-4.2$ cat ./tests/inputs/test_latlons.txt
 -118.0 34.0 0.0
 -118.0 34.0 50.0
 -118.0 34.0 100.0
@@ -24,11 +26,31 @@ As an example, users can create this input data file, to perform a query by dept
 -118.0 34.0 1000.0
 </pre>
 
+* Invoke basic ucvm_query, specifying CVM-S4.26.M01 (as cvmsi):
+<pre>
+-bash-4.2$ ucvm_query -f ./conf/ucvm.conf -m cvmsi < ./tests/inputs/test_latlons.txt 
+</pre>
 
+ucvm_query will print the results to sdtout in a column oriented format. Abbreviations are like this:
+<pre>
+tput format is:
+   0   1  2  3    4     5       6     7     8     9   10      11    12       13     14      15     16
+  lon lat Z surf vs30 crustal cr_vp cr_vs cr_rho gtl gtl_vp gtl_vs gtl_rho cmb_algo cmb_vp cmb_vs cmb_rho
+</pre>
 
+The first three colums are input values, the remaining columns are information about the velocity model used provide the material properties. Crustal models, and Geotechnical Models can be stored and used seperately in UCVM. The contributions of each model are shown in columns 5-8 and 10-12, but the combined results returned in 14-16 are typically used by modelers.
+<pre>
+ -118.0000    34.0000      0.000    280.896    390.000      cvmsi    696.491    213.000   1974.976       none      0.000      0.000      0.000      crust    696.491    213.000   1974.976
+ -118.0000    34.0000     50.000    280.896    390.000      cvmsi   1669.540    548.000   2128.620       none      0.000      0.000      0.000      crust   1669.540    548.000   2128.620
+ -118.0000    34.0000    100.000    280.896    390.000      cvmsi   1683.174    603.470   2130.773       none      0.000      0.000      0.000      crust   1683.174    603.470   2130.773
+ -118.0000    34.0000    500.000    280.896    390.000      cvmsi   2701.217   1475.609   2354.105       none      0.000      0.000      0.000      crust   2701.217   1475.609   2354.105
+ -118.0000    34.0000   1000.000    280.896    390.000      cvmsi   3330.909   1945.594   2443.042       none      0.000      0.000      0.000      crust   3330.909   1945.594   2443.042
+</pre>
+
+## UCVM Abbreviations for seismic velocity models
 * The seismic velocity model name to be queried is passed into the ucvm_query as an abbreviation. The correct abbrevation for each model is not obvious, particulary to new users of ucvm. The table below provides a mapping from Scientific velocity model name to UCVM model abbreviation.
 
-## Standard Models and Maps
+## UCVM Standard Models and Maps
 The following California velocity models packages are included as part of a standard UCVM installation.  Each model is assigned an abbreviation, and these abbreviations are used to specify the models when making UCVM queries. The model abbreviations used by UCVM are defined in following tables:
 
 Model Name | Description | UCVM Abbreviation | Size
@@ -47,15 +69,3 @@ CVLSU | SSIP Coachella Valley Velocity Model developed by LSU | ivlsu | 1M
 WFCVM | Wasatch Front Community Velocity Model | wfcvm | 50M
 Southern California 1D  | Modified Hadley Kanamori 1D model based on Hadley-Kanamori model | 1d | 8k
 Northridge Region 1D | Los Angeles Region 1D model used in SCEC Broadband Platform | bbp1d | -
-
-
-### ucvm_query
-This is the basic UCVM interface that queries velocity model of interest.
-
-*A command line query
-<pre>
-ucvm_query -f /usr/local/opt/ucvm/conf/ucvm.conf -m cvmh -l 33.84007,-117.95683,0.0
-Using Geo Depth coordinates as default mode.
- -117.9568    33.8401      0.000     34.438    293.500       cvmh   1238.170    120.690   1450.659       none      0.000      0.000      0.000      crust   1238.170    120.690   1450.65
-</pre>
-
