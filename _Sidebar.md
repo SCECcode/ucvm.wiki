@@ -8,12 +8,11 @@
    2. [Query by Elevation or Depth](https://github.com/SCECcode/ucvm/wiki/Query-By-Elevation-Versus-Query-By-Depth)
    3. [Adding GTL](https://github.com/SCECcode/ucvm/wiki/GTL)
    4. [Model Specific GTLs](https://github.com/SCECcode/ucvm/wiki/GTL-Model-Details)
-   2. [CVM-H GTLs](https://github.com/SCECCode/ucvm/wiki/CVM-H-GTL)
+   5. [CVM-H GTLs](https://github.com/SCECCode/ucvm/wiki/CVM-H-GTL)
 6. [List of Commands](https://github.com/SCECcode/ucvm/wiki/Reference)
    1. [Manual Pages](https://github.com/SCECcode/ucvm/wiki/Manual-Pages)
 7. [Concepts](https://github.com/sceccode/ucvm/wiki/Concepts)
    1. [Vs30 Info](https://github.com/SCECcode/ucvm/wiki/Vs30-Info)
-
 8. [Utilities](https://github.com/SCECcode/ucvm/wiki/Utilities)
 9. [Tutorials](https://github.com/sceccode/ucvm/wiki/Tutorials)
 10. [Reference](https://github.com/sceccode/ucvm/wiki/Reference)
