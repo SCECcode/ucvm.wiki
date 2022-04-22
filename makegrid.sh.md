@@ -32,6 +32,7 @@ MIN_LAT=34.5
 MAX_LAT=35.5
 
 ## makegrid.sh 
+<pre>
 [ucvm@91e02b10e48d utilities]$ more makegrid.sh
 #!/bin/sh
 #
@@ -61,3 +62,4 @@ for z in `seq ${MIN_DEPTH} ${VERT_SPACING} ${MAX_DEPTH}`; do \
 done;
 
 echo "Done"
+</pre>
