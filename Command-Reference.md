@@ -6,7 +6,7 @@ The input parameters to this query include:
 * Path to the location of UCVM configuraiton file (called ucvm.conf)
 * The model name of the seismic velocity model the user wants to query
 * The input data points in lon lat depth (or elevation), with lon and lat in decimal degrees, and depth or elevation in meters. Depth is given as positive meters below earth surface. Elevation is given as positive above sea level, and negative below sea level in meters.
- * The default query mode is query by depth. This is assumed if no query mode parameter is used. If the input data points are given in elevation, ucvm_query requires a command line parameter -p ge to indicate that the inputs are in elevation.
+ * The default query mode is query by depth. This is assumed if no query mode parameter is used. If the input data points are given in elevation, ucvm_query requires a command line parameter -c ge to indicate that the inputs are in elevation.
 * An example query by depth input file:
 <pre>
 -118.0 34.0 0.0
