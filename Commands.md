@@ -1,7 +1,4 @@
-1. [UCVM Executables](#executables)
-4. [C API](#api)
-5. [Tests](#tests)
-6. [Models](#models)
+The ucvm distribution contains both c-language executable programs and bash and python scripts.
 
 ## Executables
 * basin_query
