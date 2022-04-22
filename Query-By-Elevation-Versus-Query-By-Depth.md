@@ -46,11 +46,11 @@ Using Geo Depth coordinates as default mode.
 
 [ucvm@c9392335cfb4 target]$ ucvm_query -f /app/ucvm/conf/ucvm.conf -m cvmh -c gd -l 33.84007,-117.95683,100.0
 Using Geo Depth coordinates as z mode.
- -117.9568    33.8401    100.000     34.438    293.500       cvmh   1361.703    120.690   1541.811       none      0.000      0.000      0.000      crust   1361.703    120.690   1541.81
+ -117.9568    33.8401    100.000     34.438    293.500       cvmh   1361.703    120.690   1541.811       none      0.000      0.000      0.000      crust   1361.703    120.690   1541.811
 
 [ucvm@c9392335cfb4 target]$ ucvm_query -f /app/ucvm/conf/ucvm.conf -m cvmh -c ge -l 33.84007,-117.95683,-65.562
 Using Geo Elevation coordinates as z mode.
- -117.9568    33.8401    -65.562     34.438    293.500       cvmh   1361.703    120.690   1541.811       none      0.000      0.000      0.000      crust   1361.703    120.690   1541.81
+ -117.9568    33.8401    -65.562     34.438    293.500       cvmh   1361.703    120.690   1541.811       none      0.000      0.000      0.000      crust   1361.703    120.690   1541.811
 </pre>
 
 ## Query by Depth:
