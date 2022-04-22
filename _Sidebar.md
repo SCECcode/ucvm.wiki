@@ -9,7 +9,9 @@
    3. [Model Specific GTLs](https://github.com/SCECcode/ucvm/wiki/GTL-Model-Details)
    4. [CVM-H GTLs](https://github.com/SCECCode/ucvm/wiki/CVM-H-GTL)
    5. [GTL-Testing](https://github.com/SCECcode/ucvm/wiki/GTL-Testing)
-6. [List of Commands](https://github.com/SCECcode/ucvm/wiki/Reference)
+6. [List of Commands](https://github.com/SCECcode/ucvm/wiki/Commands)
+   1. [Executable]
+   2. [Scripts]
    1. [Manual Pages](https://github.com/SCECcode/ucvm/wiki/Manual-Pages)
 7. [Concepts](https://github.com/sceccode/ucvm/wiki/Concepts)
    1. [Vs30 Info](https://github.com/SCECcode/ucvm/wiki/Vs30-Info)
