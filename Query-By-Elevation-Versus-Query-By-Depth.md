@@ -1,7 +1,20 @@
 ## Defining a point in the earth
 There are alternative ways to define a specific point in the earth. Assuming the point is below ground level, the same point can be described by lat long and depth below the solid earth surface, or as lat long and elevation above or below sea level.
 
+The basic ucvm_query command support either mode. The query by depth below earth surface is the default.
 
+## Query by depth
+These two queries are equivalent. Both are query by depth, and will retrieve earth properties at 100m depth:
+ucvm_query -f /usr/local/opt/ucvm/conf/ucvm.conf -m cvmh -l 33.84007,-117.95683,100.0
+ucvm_query -f /usr/local/opt/ucvm/conf/ucvm.conf -m cvmh -c gd -l 33.84007,-117.95683,1000.0
+
+## Query by elevation
+Based on the UCVM digital elevation model, we have determined this point has an elevation of xxx meters above sea level. To query the e
+ucvm_query -f /usr/local/opt/ucvm/conf/ucvm.conf -m cvmh -c ge -l 33.84007,-117.95683,0.0
+
+To determine the elevation of this point, we need to subtract the elevation from the depth value:
+* (Query Depth below earth surface) - (Earth Surface Elev) = query elevation
+* (100m) - (xxxm) = xxx 
 
 ## Query By Elevation versus Query by Depth
 
