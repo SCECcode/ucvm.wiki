@@ -91,8 +91,14 @@ We interpret these results this way. For both seismic velocity models (cvms and 
 We see that the Vs30 for all the input points returned from the Map-based Vs30 dataset is less than 800m/s. These Vs30 values are based on the Wills map. However, the model based Vs30 values returned from CVM-S4 and CVM-H models are quite high for several points, in several cases they approach 1500m/s. This high model-based Vs30 values reflects the high near surface Vs values defined for background regions (non-basin regions) by these models.
 
 ## References
-* DEM Reference
-* Bathmetry Reference
+* DEM and Bathmetry Reference
+* The DEM is synthesized from the U.S. Geological Survey (USGS) National Elevation Dataset (Gesch et al., 2002; Gesch, 2007) and the ETOPO1 Global Relief Model (Amante and Eakins, 2009).
+#Gesch, D., Oimoen, M., Greenlee, S., Nelson, C., Steuck, M., Tyler, D., 2002.The national elevation dataset. Photogrammetric Engineering and Remote Sensing 68, 5–11.
+#Gesch, D.B., 2007. The national elevation dataset, in: Maune, D. (Ed.), Digital Elevation Model Technologies and Applications: The DEM Users Manual, 2nd Edition. American Society for Photogrammetry and Remote Sensing, Bethesda, Maryland, pp. 99–118.
+#Amante, C., Eakins, B., 2009. ETOPO1 1 Arc-Minute Global Relief Model: Procedures, Data Sources and Analysis. noaa technical memorandum nesdis ngdc-24 ed. National Geophysical Data Center, NOAA. doi:10.7289/V5C8276M. [last accessed, November 2014].
 * Ely Jordan GTL Reference
+#Ely, G.P., Jordan, T.H., Small, P., Maechling, P.J., 2010. A Vs30-derived near-surface seismic velocity model, in: Abstr. AGU Fall Meet., San Francisco, California, December 13–17.
 * Wills Map Reference
+#Wills, C.J., Clahan, K.B., 2006. Developing a map of geologically deﬁned site-condition categories for California. Bull. Seismol. Soc. Am. 96, 1483–1501. doi:10.1785/0120050179.
 * Wald Topography Relation Reference
+#Wald, D.J., Allen, T.I., 2007. Topographic slope as a proxy for seismic site conditions and ampliﬁcation. Bull. Seismol. Soc. Am. 97, 1379–1395. doi:10.1785/0120060267.
