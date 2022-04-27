@@ -99,5 +99,6 @@ We see that the Vs30 for all the input points returned from the Map-based Vs30 d
 1. Ely, G.P., Jordan, T.H., Small, P., Maechling, P.J., 2010. A Vs30-derived near-surface seismic velocity model, in: Abstr. AGU Fall Meet., San Francisco, California, December 13–17.
 * Wills Map Reference
 1. Wills, C.J., Clahan, K.B., 2006. Developing a map of geologically deﬁned site-condition categories for California. Bull. Seismol. Soc. Am. 96, 1483–1501. doi:10.1785/0120050179.
+2. https://www.conservation.ca.gov/cgs/Documents/Program-SMIP/Reports/Petralogix 2017 - CSMIP Report.pdf
 * Wald Topography Relation Reference
 1. Wald, D.J., Allen, T.I., 2007. Topographic slope as a proxy for seismic site conditions and ampliﬁcation. Bull. Seismol. Soc. Am. 97, 1379–1395. doi:10.1785/0120060267.
