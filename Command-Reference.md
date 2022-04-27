@@ -1,7 +1,7 @@
 ## Information required in Basic UCVM Query
 The basic UCVM interface is an command line executable called 
 * ucvm_query  
-*e.g. $ ucvm_query -f /app/ucvm/conf/ucvm.conf -m cvmh -l 33.84007,-117.95683,0.0
+* e.g. $ ucvm_query -f /app/ucvm/conf/ucvm.conf -m cvmh -l 33.84007,-117.95683,0.0
 
 The input parameters to this query include:
 * Path to the location of UCVM configuraiton file (called ucvm.conf)
