@@ -21,22 +21,19 @@ UCVM uses a custom script accept_test.py. Contains two tests:
 * def test_vs30_query(dir)
 * def test_ssh_generate(dir):
 
-## Test Cases
-*[[Planned_UCVM_Test_Cases]]
-
 ## UCVM Test Scripts
-##make check - defined in ucvm_bin/tests
-** runs unittest
-** runs accepttest
-** runs accept_test.py
+make check - defined in ucvm_bin/tests
+* runs unittest
+* runs accepttest
+* runs accept_test.py
 
 ## Makefile.am creates script > run-testing
-** unittest
-** accepttest
-** accept_test.py
-** cd api; ./run_query_1d_gtl.sh
-** cd basin; ./run_basin_query_mpi_cvms5.sh
-** cd mesh; ./run_ucvm2mesh_mpi_layer_cvms.sh
+* unittest
+* accepttest
+* accept_test.py
+* cd api; ./run_query_1d_gtl.sh
+* cd basin; ./run_basin_query_mpi_cvms5.sh
+* cd mesh; ./run_ucvm2mesh_mpi_layer_cvms.sh
 
 ## Manifest of UCVM Programs and Scripts Requiring Tests
 * Programs in UCVM bin directory:
@@ -72,7 +69,7 @@ UCVM uses a custom script accept_test.py. Contains two tests:
 * time_mesh_generation.py
 * view_png.py
 
-##Test programs:
+## Test programs:
 * unittest
 * accepttest
 * accept_test.py
@@ -130,7 +127,7 @@ These tests need to be migrated to standard python test framework
 ## Planned UCVM Test cases
 This entry defines test cases used to document performance of the UCVMC v17.1 release.
 
-##Test Case ucvm2mesh and ucvm2mesh-mpi tests
+## Test Case ucvm2mesh and ucvm2mesh-mpi tests
 The goal of this test is to construct AWP test meshes using both ucvm2mesh and ucvm2mesh-mpi. 
 *Test that shows equivalent input files for ucvm2mesh and ucvm2mesh-mpi. Also includes the job submit script for mpi job, and defines the restrictions on number of nodes.
 *Test that shows the mesh values returned by these methods are identical.
