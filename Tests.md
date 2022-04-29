@@ -1,11 +1,9 @@
-## Types of UCVM Testing
+## Overview of UCVM Testing
 Several variety of tests have been implemented to ensure proper operation of UCVM.
 * Unit Tests
 * Acceptance Tests
 * CI Tests
 * Model specific Tests
-
-## Overview of UCVM Tests
 
 ## UCVM C-Language Testing Fixtures
 * C-Language - unittest - C executable
