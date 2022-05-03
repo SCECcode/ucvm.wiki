@@ -17,7 +17,7 @@
    2. [UCVM Plotting](https://github.com/SCECcode/ucvm/wiki/Plotting)
    3. [C-API](https://github.com/SCECcode/ucvm/wiki/C-API)
    4. [Projections](https://github.com/SCECcode/ucvm/wiki/Projections)
-8. [UCVM Tests](https://github.com/SCECcode/ucvm/wiki/Tests)
+8. [Testing](https://github.com/SCECcode/ucvm/wiki/Testing)
    1. [GTL-Testing](https://github.com/SCECcode/ucvm/wiki/GTL-Testing)
 9. [Tutorials](https://github.com/sceccode/ucvm/wiki/Tutorials)
    1. [makegrid.sh](https://github.com/SCECcode/ucvm/wiki/makegrid.sh)
