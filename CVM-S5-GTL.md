@@ -11,17 +11,17 @@ The vertical profile plotted below is at location USC:
 ## CVM-S5, GTL off
 [[images/gtl_plots/cvms5_gtl_false_no_z.png]]
 
-## CVM-S5 GTL off elygtl:ely -z 0,350
-[[images/gtl_plots/cvms5_gtl_false_elygtl_ely_z.png]]
-
-## CVM-S5 GTL off elygtl:linear -z 0,350
-[[images/gtl_plots/cvms5_gtl_false_elygtl_linear_z.png]]
-
 ## CVM-S5 CVM-H GTL on
 [[images/gtl_plots/cvms5_gtl_true_no_z.png]]
 
+## CVM-S5 GTL off elygtl:ely -z 0,350
+[[images/gtl_plots/cvms5_gtl_false_elygtl_ely_z.png]]
+
 ## CVM-S5 GTL on elygtl:ely -z 0,350
 [[images/gtl_plots/cvms5_gtl_true_elygtl_ely_z.png]]
+
+## CVM-S5 GTL off elygtl:linear -z 0,350
+[[images/gtl_plots/cvms5_gtl_false_elygtl_linear_z.png]]
 
 ## CVM-S5 GTL on elygtl:linear -z 0,350
 [[images/gtl_plots/cvms5_gtl_true_elygtl_linear_z.png]]
