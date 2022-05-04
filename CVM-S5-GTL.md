@@ -1,5 +1,5 @@
 ## CVM-S5 GTL
-CVM-S5 is a cell-based velocity model with an option GTL that is set off by default. The GTL is enabled in the model/config file. The elygtl can also be added to this model.
+CVM-S5 (scientific name is CVM-S4.26) is a tomopgraphy improved version of CVM-S4. The tomography produced a cell-based velocity model with an option GTL that is set off by default. The GTL is enabled in the model/config file. The elygtl can also be added to this model.
 
 The vertical profile plotted below is at location USC:
 * LAT=34.0224
