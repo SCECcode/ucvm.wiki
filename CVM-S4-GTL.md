@@ -14,11 +14,11 @@ The vertical profile plotted below is at location USC:
 ## CVM-S4 elygtl:ely -z 0,350
 [[images/gtl_plots/cvms_elygtl_ely_z.png]]
 
+## CVM-S4 elygtl:ely no z parameter
+[[images/gtl_plots/cvms_elygtl_ely_no_z.png]]
+
 ## CVM-S4 elygtl:linear -z 0,350
 [[images/gtl_plots/cvms_elygtl_linear_z.png]]
-
-## CVM-S5 elygtl:ely no z parameter
-[[images/gtl_plots/cvms_elygtl_ely_no_z.png]]
 
 ## CVM-S4 elygtl:linear no z parameter
 [[images/gtl_plots/cvms_elygtl_linear_no_z.png]]
