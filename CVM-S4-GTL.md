@@ -1,0 +1,28 @@
+## CVM-S5 GTL
+CVM-S5 is a cell-based velocity model with an option GTL that is set off by default. The GTL is enabled in the model/config file. The elygtl can also be added to this model.
+
+The vertical profile plotted below is at location USC
+
+*LAT=34.0224
+*LON=-118.2851
+*STEP=1
+*START_depth=0
+*END_depth=1000
+
+## CVM-S5, GTL off
+[[images/gtl_plots/cvms5_gtl_false_no_z.png]]
+
+## CVM-S5 GTL off elygtl:ely -z 0,350
+[[images/gtl_plots/cvms5_gtl_false_elygtl_ely_z.png]]
+
+## CVM-S5 GTL off elygtl:linear -z 0,350
+[[images/gtl_plots/cvms5_gtl_false_elygtl_linear_z.png]]
+
+## CVM-S5 CVM-H GTL on
+[[images/gtl_plots/cvms5_gtl_true_no_z.png]]
+
+## CVM-S5 GTL on elygtl:ely -z 0,350
+[[images/gtl_plots/cvms5_gtl_true_elygtl_ely_z.png]]
+
+## CVM-S5 GTL on elygtl:linear -z 0,350
+[[images/gtl_plots/cvms5_gtl_true_elygtl_linear_z.png]]
