@@ -9,7 +9,7 @@ There are multiple GTL settings within ucvm, and the behavior of various combina
 UCVM queries use a model abbrevation to select the model being queried. A summary of the available models and their UCVM abbreviations is listed on the registered model page:
 * [[Registered CVMs]]
 
-## Test Commands
+## Test Script Showing Profile Commands Used in Plots
 <pre>
 #
 # Script for running depth profile plots
