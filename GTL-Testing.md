@@ -6,4 +6,4 @@ There are multiple GTL settings within ucvm, and the behavior of various combina
 
 ## List of Models and their UCVM abbreviations
 UCVM queries use a model abbrevation to select the model being queried. A summary of the available models and their UCVM abbreviations is listed on the registered model page:
-*[Registered Models]
+* [[Registered CVMs]]
