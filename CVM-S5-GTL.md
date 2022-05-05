@@ -12,26 +12,43 @@ The second plot is for point near Ridgecrest
 * LAT=35.5
 * LON=-117.5
 
-## CVM-S5, GTL off
-[[images/gtl_plots/cvms5_gtl_false_no_z.png]]
-[[images/gtl_plots/cvms5_gtl_false_no_z(1).png]]
+## CVM-S5 GTL off
+[[images/gtl_plots/cvms5_gtl_false_no_z_1.png]]
+[[images/gtl_plots/cvms5_gtl_false_no_z_2.png]]
 
 ## CVM-S5 GTL on
-[[images/gtl_plots/cvms5_gtl_true_no_z.png]]
-[[images/gtl_plots/cvms5_gtl_true_no_z(1).png]]
+[[images/gtl_plots/cvms5_gtl_true_no_z_1.png]]
+[[images/gtl_plots/cvms5_gtl_true_no_z_2.png]]
+
+## CVM-S5 GTL off elygtl:ely - default z
+[[images/gtl_plots/cvms5_gtl_false_elygtl_ely_no_z_1.png]]
+[[images/gtl_plots/cvms5_gtl_false_elygtl_ely_no_z_2.png]]
 
 ## CVM-S5 GTL off elygtl:ely -z 0,350
-[[images/gtl_plots/cvms5_gtl_false_elygtl_ely_z.png]]
-[[images/gtl_plots/cvms5_gtl_false_elygtl_ely_z(1).png]]
+[[images/gtl_plots/cvms5_gtl_false_elygtl_ely_z_1.png]]
+[[images/gtl_plots/cvms5_gtl_false_elygtl_ely_z_2.png]]
+
+## CVM-S5 GTL on elygtl:ely - default z
+[[images/gtl_plots/cvms5_gtl_true_elygtl_ely_no_z_1.png]]
+[[images/gtl_plots/cvms5_gtl_true_elygtl_ely_no_z_2.png]]
 
 ## CVM-S5 GTL on elygtl:ely -z 0,350
-[[images/gtl_plots/cvms5_gtl_true_elygtl_ely_z.png]]
-[[images/gtl_plots/cvms5_gtl_true_elygtl_ely_z(1).png]]
+[[images/gtl_plots/cvms5_gtl_true_elygtl_ely_z_1.png]]
+[[images/gtl_plots/cvms5_gtl_true_elygtl_ely_z_2.png]]
+
+
+## CVM-S5 GTL off elygtl:linear - default z
+[[images/gtl_plots/cvms5_gtl_false_elygtl_linear_no_z_1.png]]
+[[images/gtl_plots/cvms5_gtl_false_elygtl_linear_no_z_2.png]]
 
 ## CVM-S5 GTL off elygtl:linear -z 0,350
-[[images/gtl_plots/cvms5_gtl_false_elygtl_linear_z.png]]
-[[images/gtl_plots/cvms5_gtl_false_elygtl_linear_z(1).png]]
+[[images/gtl_plots/cvms5_gtl_false_elygtl_linear_z_1.png]]
+[[images/gtl_plots/cvms5_gtl_false_elygtl_linear_z_2.png]]
+
+## CVM-S5 GTL on elygtl:linear - default z
+[[images/gtl_plots/cvms5_gtl_true_elygtl_linear_no_z_1.png]]
+[[images/gtl_plots/cvms5_gtl_true_elygtl_linear_no_z_2.png]]
 
 ## CVM-S5 GTL on elygtl:linear -z 0,350
-[[images/gtl_plots/cvms5_gtl_true_elygtl_linear_z.png]]
-[[images/gtl_plots/cvms5_gtl_true_elygtl_linear_z(1).png]]
+[[images/gtl_plots/cvms5_gtl_true_elygtl_linear_z_1.png]]
+[[images/gtl_plots/cvms5_gtl_true_elygtl_linear_z_2.png]]

@@ -36,39 +36,59 @@ The are three CVM-H GTL modes, which include:
 The following vertical profile plots show Vp, Vs, and density changes in the top 1000m using different CVM-H GTL settings.
 First plot is for a point at USC near downtown Los Angeles within the CVM-H high-resolution model. The second Plot is for a point in the desert area, outside the CVM-H GTL zone
 
-*Latlong for USC
-*LAT=34.0224
-*LON=-118.2851
-*Latlong for Ridgecrest Area
-*LAT=35.5
-*LON=-117.5
-*STEP=1
-*START_depth=0
-*END_depth=1000
+* Latlong for USC
+* LAT=34.0224
+* LON=-118.2851
+* Latlong for Ridgecrest Area
+* LAT=35.5
+* LON=-117.5
+* STEP=1
+* START_depth=0
+* END_depth=1000
 
-## CVM-H UCVM.conf CVM-H GTL,false
-[[images/gtl_plots/cvmh_gtl_false_no_z.png]]
-[[images/gtl_plots/cvmh_gtl_false_no_z(1).png]]
+## Config file GTL off/on no z paremeter given
+## CVM-H GTL,false
+[[images/gtl_plots/cvmh_gtl_false_no_z_1.png]]
+[[images/gtl_plots/cvmh_gtl_false_no_z_2.png]]
 
-## CVM-H UCVM.conf CVM-H GTL,true
-[[images/gtl_plots/cvmh_gtl_true_no_z.png]]
-[[images/gtl_plots/cvmh_gtl_true_no_z(1).png]]
+## CVM-H GTL,true
+[[images/gtl_plots/cvmh_gtl_true_no_z_1.png]]
+[[images/gtl_plots/cvmh_gtl_true_no_z_2.png]]
 
-## CVM-H UCVM.conf CVM-H GTL,false, elygtl:ely -z 0,350
-[[images/gtl_plots/cvmh_gtl_false_elygtl_ely_z.png]]
-[[images/gtl_plots/cvmh_gtl_false_elygtl_ely_z(1).png]]
+## Ely GTL:ely with config GTL off with and without z parameter used
+## CVM-H GTL,false, elygtl:ely - default z
+[[images/gtl_plots/cvmh_gtl_false_elygtl_ely_no_z_1.png]]
+[[images/gtl_plots/cvmh_gtl_false_elygtl_ely_no_z_2.png]]
 
-## CVM-H UCVM.conf CVM-H GTL,true elygtl:ely -z 0,350
-[[images/gtl_plots/cvmh_gtl_true_elygtl_ely_z.png]]
-[[images/gtl_plots/cvmh_gtl_true_elygtl_ely_z(1).png]]
+## CVM-H GTL,false, elygtl:ely -z 0,350
+[[images/gtl_plots/cvmh_gtl_false_elygtl_ely_z_1.png]]
+[[images/gtl_plots/cvmh_gtl_false_elygtl_ely_z_2.png]]
 
-## CVM-H UCVM.conf CVM-H GTL,false, elygtl:linear -z 0,350
-[[images/gtl_plots/cvmh_gtl_false_elygtl_linear_z.png]]
-[[images/gtl_plots/cvmh_gtl_false_elygtl_linear_z(1).png]]
+## Ely GTL:ely with config GTL on
+## CVM-H GTL,true elygtl:ely - default z
+[[images/gtl_plots/cvmh_gtl_true_elygtl_ely_no_z_1.png]]
+[[images/gtl_plots/cvmh_gtl_true_elygtl_ely_no_z_2.png]]
 
-## CVM-H UCVM.conf CVM-H GTL,true elygtl:linear -z 0,350
-[[images/gtl_plots/cvmh_gtl_true_elygtl_linear_z.png]]
-[[images/gtl_plots/cvmh_gtl_true_elygtl_linear_z(1).png]]
+## CVM-H GTL,true elygtl:ely -z 0,350
+[[images/gtl_plots/cvmh_gtl_true_elygtl_ely_z_1.png]]
+[[images/gtl_plots/cvmh_gtl_true_elygtl_ely_z_2.png]]
+
+## Ely gtl linear function
+## CVM-H GTL,false, elygtl:linear - default z
+[[images/gtl_plots/cvmh_gtl_false_elygtl_linear_no_z_1.png]]
+[[images/gtl_plots/cvmh_gtl_false_elygtl_linear_no_z_2.png]]
+
+## CVM-H GTL,false, elygtl:linear -z 0,350
+[[images/gtl_plots/cvmh_gtl_false_elygtl_linear_z_1.png]]
+[[images/gtl_plots/cvmh_gtl_false_elygtl_linear_z_2.png]]
+
+## CVM-H GTL,true elygtl:linear - default z
+[[images/gtl_plots/cvmh_gtl_true_elygtl_linear_no_z_1.png]]
+[[images/gtl_plots/cvmh_gtl_true_elygtl_linear_no_z_2.png]]
+
+## CVM-H GTL,true elygtl:linear -z 0,350
+[[images/gtl_plots/cvmh_gtl_true_elygtl_linear_z_1.png]]
+[[images/gtl_plots/cvmh_gtl_true_elygtl_linear_z_2.png]]
 
 
 ## Examples Effect of Ely/Jordan GTL in vs30queries

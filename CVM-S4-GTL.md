@@ -13,21 +13,22 @@ The second plot is for a point near Ridgecrest, outside the CVM-S4 GTL region.
 * LON=-117.5
 
 ## CVM-S4
-[[images/gtl_plots/cvms_no_z.png]]
-[[images/gtl_plots/cvms_no_z(1).png]]
+[[images/gtl_plots/cvms_no_z_1.png]]
+[[images/gtl_plots/cvms_no_z_2.png]]
+
+## CVM-S4 elygtl:ely - default z
+[[images/gtl_plots/cvms_elygtl_ely_no_z_1.png]]
+[[images/gtl_plots/cvms_elygtl_ely_no_z_2.png]]
 
 ## CVM-S4 elygtl:ely -z 0,350
-[[images/gtl_plots/cvms_elygtl_ely_z.png]]
-[[images/gtl_plots/cvms_elygtl_ely_z(1).png]]
+[[images/gtl_plots/cvms_elygtl_ely_z_1.png]]
+[[images/gtl_plots/cvms_elygtl_ely_z_2.png]]
 
-## CVM-S4 elygtl:ely no z parameter
-[[images/gtl_plots/cvms_elygtl_ely_no_z.png]]
-[[images/gtl_plots/cvms_elygtl_ely_no_z(1).png]]
+## CVM-S4 elygtl:linear - default z
+[[images/gtl_plots/cvms_elygtl_linear_no_z_1.png]]
+[[images/gtl_plots/cvms_elygtl_linear_no_z_2.png]]
 
 ## CVM-S4 elygtl:linear -z 0,350
-[[images/gtl_plots/cvms_elygtl_linear_z.png]]
-[[images/gtl_plots/cvms_elygtl_linear_z(1).png]]
+[[images/gtl_plots/cvms_elygtl_linear_z_1.png]]
+[[images/gtl_plots/cvms_elygtl_linear_z_2.png]]
 
-## CVM-S4 elygtl:linear no z parameter
-[[images/gtl_plots/cvms_elygtl_linear_no_z.png]]
-[[images/gtl_plots/cvms_elygtl_linear_no_z(1).png]]
