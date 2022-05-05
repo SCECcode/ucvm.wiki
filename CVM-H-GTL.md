@@ -46,7 +46,7 @@ First plot is for a point at USC near downtown Los Angeles within the CVM-H high
 * START_depth=0
 * END_depth=1000
 
-## Config file GTL off/on
+## Config file GTL off/on no z paremeter given
 ## CVM-H GTL,false
 [[images/gtl_plots/cvmh_gtl_false_no_z_1.png]]
 [[images/gtl_plots/cvmh_gtl_false_no_z_2.png]]
@@ -55,7 +55,7 @@ First plot is for a point at USC near downtown Los Angeles within the CVM-H high
 [[images/gtl_plots/cvmh_gtl_true_no_z_1.png]]
 [[images/gtl_plots/cvmh_gtl_true_no_z_2.png]]
 
-## Ely GTL with config GTL off
+## Ely GTL:ely with config GTL off with and without z parameter used
 ## CVM-H GTL,false, elygtl:ely - default z
 [[images/gtl_plots/cvmh_gtl_false_elygtl_ely_no_z_1.png]]
 [[images/gtl_plots/cvmh_gtl_false_elygtl_ely_no_z_2.png]]
@@ -64,7 +64,7 @@ First plot is for a point at USC near downtown Los Angeles within the CVM-H high
 [[images/gtl_plots/cvmh_gtl_false_elygtl_ely_z_1.png]]
 [[images/gtl_plots/cvmh_gtl_false_elygtl_ely_z_2.png]]
 
-## Ely GTL with config GTL on
+## Ely GTL:ely with config GTL on
 ## CVM-H GTL,true elygtl:ely - default z
 [[images/gtl_plots/cvmh_gtl_true_elygtl_ely_no_z_1.png]]
 [[images/gtl_plots/cvmh_gtl_true_elygtl_ely_no_z_2.png]]
