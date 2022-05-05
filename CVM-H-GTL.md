@@ -46,29 +46,41 @@ First plot is for a point at USC near downtown Los Angeles within the CVM-H high
 *START_depth=0
 *END_depth=1000
 
-## CVM-H UCVM.conf CVM-H GTL,false
-[[images/gtl_plots/cvmh_gtl_false_no_z.png]]
-[[images/gtl_plots/cvmh_gtl_false_no_z(1).png]]
+## CVM-H CVM-H GTL,false
+[[images/gtl_plots/cvmh_gtl_false_no_z_1.png]]
+[[images/gtl_plots/cvmh_gtl_false_no_z_2.png]]
 
-## CVM-H UCVM.conf CVM-H GTL,true
-[[images/gtl_plots/cvmh_gtl_true_no_z.png]]
-[[images/gtl_plots/cvmh_gtl_true_no_z(1).png]]
+## CVM-H CVM-H GTL,true
+[[images/gtl_plots/cvmh_gtl_true_no_z_1.png]]
+[[images/gtl_plots/cvmh_gtl_true_no_z_2.png]]
 
-## CVM-H UCVM.conf CVM-H GTL,false, elygtl:ely -z 0,350
-[[images/gtl_plots/cvmh_gtl_false_elygtl_ely_z.png]]
-[[images/gtl_plots/cvmh_gtl_false_elygtl_ely_z(1).png]]
+## CVM-H CVM-H GTL,false, elygtl:ely - default z
+[[images/gtl_plots/cvmh_gtl_false_elygtl_ely_no_z_1.png]]
+[[images/gtl_plots/cvmh_gtl_false_elygtl_ely_no_z_2.png]]
 
-## CVM-H UCVM.conf CVM-H GTL,true elygtl:ely -z 0,350
-[[images/gtl_plots/cvmh_gtl_true_elygtl_ely_z.png]]
-[[images/gtl_plots/cvmh_gtl_true_elygtl_ely_z(1).png]]
+## CVM-H CVM-H GTL,false, elygtl:ely -z 0,350
+[[images/gtl_plots/cvmh_gtl_false_elygtl_ely_z_1.png]]
+[[images/gtl_plots/cvmh_gtl_false_elygtl_ely_z_2.png]]
 
-## CVM-H UCVM.conf CVM-H GTL,false, elygtl:linear -z 0,350
-[[images/gtl_plots/cvmh_gtl_false_elygtl_linear_z.png]]
-[[images/gtl_plots/cvmh_gtl_false_elygtl_linear_z(1).png]]
+## CVM-H CVM-H GTL,true elygtl:ely - default z
+[[images/gtl_plots/cvmh_gtl_true_elygtl_ely_no_z_1.png]]
+[[images/gtl_plots/cvmh_gtl_true_elygtl_ely_no_z_2.png]]
 
-## CVM-H UCVM.conf CVM-H GTL,true elygtl:linear -z 0,350
-[[images/gtl_plots/cvmh_gtl_true_elygtl_linear_z.png]]
-[[images/gtl_plots/cvmh_gtl_true_elygtl_linear_z(1).png]]
+## CVM-H CVM-H GTL,true elygtl:ely -z 0,350
+[[images/gtl_plots/cvmh_gtl_true_elygtl_ely_z_1.png]]
+[[images/gtl_plots/cvmh_gtl_true_elygtl_ely_z_2.png]]
+
+## CVM-H CVM-H GTL,false, elygtl:linear - default z
+[[images/gtl_plots/cvmh_gtl_false_elygtl_linear_no_z_1.png]]
+[[images/gtl_plots/cvmh_gtl_false_elygtl_linear_no_z_2.png]]
+
+## CVM-H CVM-H GTL,false, elygtl:linear -z 0,350
+[[images/gtl_plots/cvmh_gtl_false_elygtl_linear_z_1.png]]
+[[images/gtl_plots/cvmh_gtl_false_elygtl_linear_z_2.png]]
+
+## CVM-H CVM-H GTL,true elygtl:linear -z 0,350
+[[images/gtl_plots/cvmh_gtl_true_elygtl_linear_z_1.png]]
+[[images/gtl_plots/cvmh_gtl_true_elygtl_linear_z_2.png]]
 
 
 ## Examples Effect of Ely/Jordan GTL in vs30queries
