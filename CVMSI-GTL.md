@@ -13,21 +13,21 @@ The second plot is for a point near Ridgecrest, outside the CVM-S4 GTL region.
 * LON=-117.5
 
 ## CVMSI
-[[images/gtl_plots/cvmsi_no_z.png]]
-[[images/gtl_plots/cvmsi_no_z(1).png]]
+[[images/gtl_plots/cvmsi_no_z_1.png]]
+[[images/gtl_plots/cvmsi_no_z_2.png]]
+
+## CVMSI elygtl:ely - default z
+[[images/gtl_plots/cvmsi_elygtl_ely_no_z_1.png]]
+[[images/gtl_plots/cvmsi_elygtl_ely_no_z_2.png]]
 
 ## CVMSI elygtl:ely -z 0,350
-[[images/gtl_plots/cvmsi_elygtl_ely_z.png]]
-[[images/gtl_plots/cvmsi_elygtl_ely_z(1).png]]
+[[images/gtl_plots/cvmsi_elygtl_ely_z_1.png]]
+[[images/gtl_plots/cvmsi_elygtl_ely_z_2.png]]
 
-## CVMSI elygtl:ely no z parameter
-[[images/gtl_plots/cvmsi_elygtl_ely_no_z.png]]
-[[images/gtl_plots/cvmsi_elygtl_ely_no_z(1).png]]
+## CVMSI elygtl:linear - default z
+[[images/gtl_plots/cvmsi_elygtl_linear_no_z_1.png]]
+[[images/gtl_plots/cvmsi_elygtl_linear_no_z_2.png]]
 
 ## CVMSI elygtl:linear -z 0,350
-[[images/gtl_plots/cvmsi_elygtl_linear_z.png]]
-[[images/gtl_plots/cvmsi_elygtl_linear_z(1).png]]
-
-## CVMSI elygtl:linear no z parameter
-[[images/gtl_plots/cvmsi_elygtl_linear_no_z.png]]
-[[images/gtl_plots/cvmsi_elygtl_linear_no_z(1).png]]
+[[images/gtl_plots/cvmsi_elygtl_linear_z_1.png]]
+[[images/gtl_plots/cvmsi_elygtl_linear_z_2.png]]
