@@ -11,5 +11,5 @@ UCVM queries use a model abbrevation to select the model being queried. A summar
 * [[Registered CVMs]]
 
 
-## Test Script Used to create GTL test plots
-[UCVM GTL Query test scripts](images
+## Bash Test Script Used to create GTL test plots
+[Bash Vertical Profile Test Script](https://github.com/SCECcode/ucvm/wiki/images/gtl_plots/run_profiles.sh)
