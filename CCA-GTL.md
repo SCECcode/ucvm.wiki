@@ -9,23 +9,29 @@ The first vertical profile plotted below is at location USC:
 * END_depth=1000
 
 The second vertical profile plotted below is location near Ridgecrest at:
-LAT=35.5
-LON=-117.5
+* LAT=35.5
+* LON=-117.5
 
 ## CCA, GTL off
 [[images/gtl_plots/cca_gtl_false_no_z.png]]
+[[images/gtl_plots/cca_gtl_false_no_z(1).png]]
 
 ## CCA GTL on
 [[images/gtl_plots/cca_gtl_true_no_z.png]]
+[[images/gtl_plots/cca_gtl_true_no_z(1).png]]
 
 ## CCA GTL off elygtl:ely -z 0,350
 [[images/gtl_plots/cca_gtl_false_elygtl_ely_z.png]]
+[[images/gtl_plots/cca_gtl_false_elygtl_ely_z(1).png]]
 
 ## CCA GTL on elygtl:ely -z 0,350
 [[images/gtl_plots/cvms5_gtl_true_elygtl_ely_z.png]]
+[[images/gtl_plots/cvms5_gtl_true_elygtl_ely_z(1).png]]
 
 ## CCA GTL off elygtl:linear -z 0,350
 [[images/gtl_plots/cca_gtl_false_elygtl_linear_z.png]]
+[[images/gtl_plots/cca_gtl_false_elygtl_linear_z(1).png]]
 
 ## CCA GTL on elygtl:linear -z 0,350
 [[images/gtl_plots/cca_gtl_true_elygtl_linear_z.png]]
+[[images/gtl_plots/cca_gtl_true_elygtl_linear_z(1).png]]
