@@ -41,8 +41,8 @@ The second vertical profile plotted below is location near Ridgecrest at:
 [[images/gtl_plots/cca_gtl_false_elygtl_linear_no_z_2.png]]
 
 ## CCA GTL off elygtl:linear -z 0,350
-[[images/gtl_plots/cca_gtl_false_elygtl_linear_z.png]]
-[[images/gtl_plots/cca_gtl_false_elygtl_linear_z(1).png]]
+[[images/gtl_plots/cca_gtl_false_elygtl_linear_z_1.png]]
+[[images/gtl_plots/cca_gtl_false_elygtl_linear_z_2.png]]
 
 ## CCA GTL on elygtl:linear - default z
 [[images/gtl_plots/cca_gtl_true_elygtl_linear_no_z_1.png]]
