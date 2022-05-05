@@ -46,39 +46,44 @@ First plot is for a point at USC near downtown Los Angeles within the CVM-H high
 * START_depth=0
 * END_depth=1000
 
-## CVM-H CVM-H GTL,false
+## Config file GTL off/on
+## CVM-H GTL,false
 [[images/gtl_plots/cvmh_gtl_false_no_z_1.png]]
 [[images/gtl_plots/cvmh_gtl_false_no_z_2.png]]
 
-## CVM-H CVM-H GTL,true
+## CVM-H GTL,true
 [[images/gtl_plots/cvmh_gtl_true_no_z_1.png]]
 [[images/gtl_plots/cvmh_gtl_true_no_z_2.png]]
 
-## CVM-H CVM-H GTL,false, elygtl:ely - default z
+## Ely GTL with config GTL off
+## CVM-H GTL,false, elygtl:ely - default z
 [[images/gtl_plots/cvmh_gtl_false_elygtl_ely_no_z_1.png]]
 [[images/gtl_plots/cvmh_gtl_false_elygtl_ely_no_z_2.png]]
 
-## CVM-H CVM-H GTL,false, elygtl:ely -z 0,350
+
+## CVM-H GTL,false, elygtl:ely -z 0,350
 [[images/gtl_plots/cvmh_gtl_false_elygtl_ely_z_1.png]]
 [[images/gtl_plots/cvmh_gtl_false_elygtl_ely_z_2.png]]
-
-## CVM-H CVM-H GTL,true elygtl:ely - default z
+## CVM-H GTL,true elygtl:ely - default z
 [[images/gtl_plots/cvmh_gtl_true_elygtl_ely_no_z_1.png]]
 [[images/gtl_plots/cvmh_gtl_true_elygtl_ely_no_z_2.png]]
 
-## CVM-H CVM-H GTL,true elygtl:ely -z 0,350
+
+
+
+## CVM-H GTL,true elygtl:ely -z 0,350
 [[images/gtl_plots/cvmh_gtl_true_elygtl_ely_z_1.png]]
 [[images/gtl_plots/cvmh_gtl_true_elygtl_ely_z_2.png]]
 
-## CVM-H CVM-H GTL,false, elygtl:linear - default z
+## CVM-H GTL,false, elygtl:linear - default z
 [[images/gtl_plots/cvmh_gtl_false_elygtl_linear_no_z_1.png]]
 [[images/gtl_plots/cvmh_gtl_false_elygtl_linear_no_z_2.png]]
 
-## CVM-H CVM-H GTL,false, elygtl:linear -z 0,350
+## CVM-H GTL,false, elygtl:linear -z 0,350
 [[images/gtl_plots/cvmh_gtl_false_elygtl_linear_z_1.png]]
 [[images/gtl_plots/cvmh_gtl_false_elygtl_linear_z_2.png]]
 
-## CVM-H CVM-H GTL,true elygtl:linear -z 0,350
+## CVM-H GTL,true elygtl:linear -z 0,350
 [[images/gtl_plots/cvmh_gtl_true_elygtl_linear_z_1.png]]
 [[images/gtl_plots/cvmh_gtl_true_elygtl_linear_z_2.png]]
 
