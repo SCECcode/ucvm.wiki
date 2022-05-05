@@ -23,6 +23,7 @@
        1. [CVM-H GTLs](https://github.com/SCECCode/ucvm/wiki/CVM-H-GTL)
        2. [CVM-S5 GTLs](https://github.com/SCECCode/ucvm/wiki/CVM-S5-GTL)
        3. [CVM-S4 GTLs](https://github.com/SCECCode/ucvm/wiki/CVM-S4-GTL)
+       4. [CVMSI GTLs](https://github.com/SCECcode/ucvm/wiki/CVMSI-GTL)
     5. [Other CVM-H-Tests](https://github.com/SCECcode/ucvm/wiki/CVM-H-Tests)
 11. [Concepts](https://github.com/sceccode/ucvm/wiki/Concepts)
     1. [Vs30 Info](https://github.com/SCECcode/ucvm/wiki/Vs30-Info)
