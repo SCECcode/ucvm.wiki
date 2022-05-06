@@ -171,7 +171,7 @@ plot_depth_profile.py -s ${LAT},${LON} -b ${START_depth} -e ${END_depth} -d vs,v
 MODEL=cvms5,elygtl:ely
 LABEL=cvms5_gtl_false_elygtl_ely_z_${SITE_NUM}
 
-plot_depth_profile.py -s ${LAT},${LON} -b ${START_depth} -e ${END_depth} -d vs,vp,density -v ${STEP} -c ${MODEL} -z 0,350 -t ${LABEL} -o ~/test_ucvm_plotting/${LABEL}.png
+plot_depth_profile.py -s ${LAT},${LON} -b ${START_depth} -e ${END_depth} -d vs,vp,density -v ${STEP} -c ${MODEL} -z 0,500 -t ${LABEL} -o ~/test_ucvm_plotting/${LABEL}.png
 
 MODEL=cvms5,elygtl:linear
 LABEL=cvms5_gtl_false_elygtl_linear_z_${SITE_NUM}
