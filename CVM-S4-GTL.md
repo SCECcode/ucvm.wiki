@@ -24,11 +24,4 @@ The second plot is for a point near Ridgecrest, outside the CVM-S4 GTL region.
 [[images/gtl_plots/cvms_elygtl_ely_z_1.png]]
 [[images/gtl_plots/cvms_elygtl_ely_z_2.png]]
 
-## CVM-S4 elygtl:linear - default z
-[[images/gtl_plots/cvms_elygtl_linear_no_z_1.png]]
-[[images/gtl_plots/cvms_elygtl_linear_no_z_2.png]]
-
-## CVM-S4 elygtl:linear -z 0,350
-[[images/gtl_plots/cvms_elygtl_linear_z_1.png]]
-[[images/gtl_plots/cvms_elygtl_linear_z_2.png]]
 

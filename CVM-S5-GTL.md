@@ -35,20 +35,3 @@ The second plot is for point near Ridgecrest
 ## CVM-S5 GTL on elygtl:ely -z 0,350
 [[images/gtl_plots/cvms5_gtl_true_elygtl_ely_z_1.png]]
 [[images/gtl_plots/cvms5_gtl_true_elygtl_ely_z_2.png]]
-
-
-## CVM-S5 GTL off elygtl:linear - default z
-[[images/gtl_plots/cvms5_gtl_false_elygtl_linear_no_z_1.png]]
-[[images/gtl_plots/cvms5_gtl_false_elygtl_linear_no_z_2.png]]
-
-## CVM-S5 GTL off elygtl:linear -z 0,350
-[[images/gtl_plots/cvms5_gtl_false_elygtl_linear_z_1.png]]
-[[images/gtl_plots/cvms5_gtl_false_elygtl_linear_z_2.png]]
-
-## CVM-S5 GTL on elygtl:linear - default z
-[[images/gtl_plots/cvms5_gtl_true_elygtl_linear_no_z_1.png]]
-[[images/gtl_plots/cvms5_gtl_true_elygtl_linear_no_z_2.png]]
-
-## CVM-S5 GTL on elygtl:linear -z 0,350
-[[images/gtl_plots/cvms5_gtl_true_elygtl_linear_z_1.png]]
-[[images/gtl_plots/cvms5_gtl_true_elygtl_linear_z_2.png]]
