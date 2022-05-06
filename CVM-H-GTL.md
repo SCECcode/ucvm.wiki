@@ -73,24 +73,6 @@ First plot is for a point at USC near downtown Los Angeles within the CVM-H high
 [[images/gtl_plots/cvmh_gtl_true_elygtl_ely_z_1.png]]
 [[images/gtl_plots/cvmh_gtl_true_elygtl_ely_z_2.png]]
 
-## Ely gtl linear function
-## CVM-H GTL,false, elygtl:linear - default z
-[[images/gtl_plots/cvmh_gtl_false_elygtl_linear_no_z_1.png]]
-[[images/gtl_plots/cvmh_gtl_false_elygtl_linear_no_z_2.png]]
-
-## CVM-H GTL,false, elygtl:linear -z 0,350
-[[images/gtl_plots/cvmh_gtl_false_elygtl_linear_z_1.png]]
-[[images/gtl_plots/cvmh_gtl_false_elygtl_linear_z_2.png]]
-
-## CVM-H GTL,true elygtl:linear - default z
-[[images/gtl_plots/cvmh_gtl_true_elygtl_linear_no_z_1.png]]
-[[images/gtl_plots/cvmh_gtl_true_elygtl_linear_no_z_2.png]]
-
-## CVM-H GTL,true elygtl:linear -z 0,350
-[[images/gtl_plots/cvmh_gtl_true_elygtl_linear_z_1.png]]
-[[images/gtl_plots/cvmh_gtl_true_elygtl_linear_z_2.png]]
-
-
 ## Examples Effect of Ely/Jordan GTL in vs30queries
 <pre>
 [ucvm@28d7188735e6 target]$ vs30_query -f /app/ucvm/conf/ucvm.conf -m cvms5 < vs30pts.txt
