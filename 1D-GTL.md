@@ -13,14 +13,13 @@ The second plot is for a point near Ridgecrest, outside the CVM-S4 GTL region.
 * LON=-117.5
 
 ## 1D
-[[images/gtl_plots/1D_no_z_1.png]]
-[[images/gtl_plots/1D_no_z_2.png]]
+[[images/gtl_plots/1d_no_z_1.png]]
+[[images/gtl_plots/1d_no_z_2.png]]
 
 ## 1D elygtl:ely - default z
-[[images/gtl_plots/1D_elygtl_ely_no_z_1.png]]
-[[images/gtl_plots/1D_elygtl_ely_no_z_2.png]]
+[[images/gtl_plots/1d_elygtl_ely_no_z_1.png]]
+[[images/gtl_plots/1d_elygtl_ely_no_z_2.png]]
 
 ## 1D elygtl:ely -z 0,350
-[[images/gtl_plots/1D_elygtl_ely_z_1.png]]
-[[images/gtl_plots/1D_elygtl_ely_z_2.png]]
-
+[[images/gtl_plots/1d_elygtl_ely_z_1.png]]
+[[images/gtl_plots/1d_elygtl_ely_z_2.png]]
