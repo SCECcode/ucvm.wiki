@@ -21,7 +21,7 @@ The first three colums are input values, the remaining columns are information a
 ## Description of UCVM Query Return Parameters 
 Detailed descriptions of the UCVM return parameters are listed in this UCVM parameter summary provided in the image below:
 
-<a href="https://github.com/sceccode/ucvm/wiki/reference"><img src="https://github.com/sceccode/ucvm/wiki/images/UCVM_Query_Params.png" width="300"></a>
+<img src="https://github.com/sceccode/ucvm/wiki/images/UCVM_Query_Params.png" width="300"></a>
 
 ## Example commmand line ucvm_query
 An example of a ucvm_query call in which the query point is included on the command line. For command line queries, the order of the coordinates is lat, long, depth separated by commas.
