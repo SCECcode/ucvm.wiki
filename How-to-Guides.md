@@ -30,6 +30,15 @@ External Libraries Installed by UCVM:
 Optional Software for building MPI binaries:
 * openmpi 4.0.2
 
+## Required Software Stack
+USC Discovery system, where UCVM is developed, uses a module load system. We have tested the UCVM distribution using the following modules. This is a known working configuration. Other combinations may work, also, but they have not been systematically tested.
+$ module -t list
+<pre>
+
+</pre>
+
+## Velocity Models Registered in UCVM v22.7
+
 The following California velocity models packages are included as part of a standard UCVM installation. Each of these models can be downloaded during the installation process:
 * SCEC CVM-S4.26: 'cvms5':'1.2G'
 * SCEC CCA06: 'cca':'9.2G':[Tomography improved Central California model from CVM-S4 and USGS Cencal starting models.]
