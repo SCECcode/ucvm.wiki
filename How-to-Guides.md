@@ -413,7 +413,7 @@ This will set the required UCVM environment variables.
 Then log out, and log in, move to tests directory, and run the tests
 
    $ cd /project/scec_608/maechlin/ucvm227/tests 
-   $ ./run-tests 
+   $ ./run-testing 
 
 This will run the UCVM unit and acceptance tests. If all tests pass, 
 UCVM is correctly installed and ready to use on your computer.
