@@ -34,7 +34,10 @@ Optional Software for building MPI binaries:
 USC Discovery system, where UCVM is developed, uses a module load system. We have tested the UCVM distribution using the following modules. This is a known working configuration. Other combinations may work, also, but they have not been systematically tested.
 $ module -t list
 <pre>
-
+(base) [maechlin@discovery1 ucvm]$ module -t list
+gcc/8.3.0
+openmpi/4.0.2
+pmix/3.1.3
 </pre>
 
 ## Velocity Models Registered in UCVM v22.7
