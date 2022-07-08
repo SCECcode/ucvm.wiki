@@ -42,20 +42,31 @@ The following California velocity models packages are included as part of a stan
 * Imperial Valley: 'ivlsu':'1M'
 * Wasatch Front Utah: 'wfcvm':'50M'
 
-These two models represent "tiled" models created and used for CyberShake simulations. We preserve these models to support analysis and reproducibility of SCEC CyberShake results. Unless you are analyzing CyberShake results, it is unlikely you will want to install these.
-* SCEC CS17.3: 'cs173':'72G' [CyberShake Central California - 2017](https://strike.scec.org/scecpedia/CyberShake_Study_17.3#Velocity_Models)
-* SCEC CS17.3H: 'cs173h':'72G'[CyberShake Central Califorina w/ Harvard San Joaquin and Santa Maria Basins](https://strike.scec.org/scecpedia/UCVMC_CS17.3-H_plots)
+CVM-H v22.7 release introduces a new approach in which basin models are release individually. In the past, most UCVM velocity models were regional models that included both basin structures, and deeper properties. The release of CVM-H basins individually is a step towards the development of component-based regional velocity models that are constructured from components such as basin and background models. These CVM-H basin models are identifical material properties, in their values and resolution, as the basin models in CVM-H v15.2, but the basins are provided as standalone models. UCVM currently support combining these basin models with other UCVM models through a tiling process. In this process, the models are combined, but no smoothing is done between the models.
+* CVM-H Santa Maria Basin : 'cvmhsmbn': '50M'
+* CVM-H Santa Barbara Channel Basin : 'cvmhsbcbn': '50M'
+* CVM-H Santa Bernardino Basin : 'cvmhsbbn': '50M'
+* CVM-H Salton Trough Basin : 'cvmhstbn': '50M'
+* CVM-H Ridge Basin : 'cvmhrbn': '50M'
+* CVM-H Inner Borderland Basin : 'cvmhibbn': '50M'
+* CVM-H Ventura Basin : 'cvmhvbn': '50M'
+* CVM-H San Gabriel Basin : 'cvmhsgbn': '50M'
+* CVM-H LA Basin : 'cvmhlabn': '50M'
 
 Two 1D models are defined in the ucvm codebase:
-* Southern California 1D Velocity Model
-* Southern California Northridge Region 1D Velocity Model
+* Southern California 1D Velocity Model - A modified Hadley-Kanamori 1D model
+* Southern California Northridge Region 1D Velocity Model - Developed by R. Graves and used in the SCEC BBP Platform
+
+Previous releases of UCVM provided two "tiled" models that were created and used for CyberShake simulations. These models are no longer included in the standard UCVM distribution and are available only on request. These are very large models that have been preserved to support analysis and reproducibility of previous SCEC CyberShake results. Unless you are analyzing CyberShake results, it is unlikely you will want to use these models.
+* SCEC CS17.3: 'cs173':'72G' [CyberShake Central California - 2017](https://strike.scec.org/scecpedia/CyberShake_Study_17.3#Velocity_Models)
+* SCEC CS17.3H: 'cs173h':'72G'[CyberShake Central Califorina w/ Harvard San Joaquin and Santa Maria Basins](https://strike.scec.org/scecpedia/UCVMC_CS17.3-H_plots)
 
 ## Standard UCVM installation requires the following considerations:
 UCVM installation from source code on a Linux computer requires two directories: 
 
-1. The source directory. The source directory requires at least 23Gb of storage (231Gb with both CS17.3 and CS17.3H). 
+1. The source directory. The source directory requires at least 23Gb of storage. 
 
-2. The installation directory. The installation directory requires at least 21Gb of storage (165G with both CS17.3 and CS17.3H). 
+2. The installation directory. The installation directory requires at least 21Gb of storage. 
 
 While preparing to install UCVM, users should identify filesystems on their computer that have these amounts of free disk space.
 
