@@ -55,7 +55,7 @@ CVM-H v22.7 release introduces a new approach in which basin models are release 
 
 Two 1D models are defined in the ucvm codebase:
 * Southern California 1D Velocity Model - A modified Hadley-Kanamori 1D model
-* Southern California Northridge Region 1D Velocity Model - Developed by R. Graves and used in the SCEC BBP Platform
+* Southern California Northridge Region 1D Velocity Model - A 1D model developed by R. Graves for use in LA region simulations
 
 Previous releases of UCVM provided two "tiled" models that were created and used for CyberShake simulations. These models are no longer included in the standard UCVM distribution and are available only on request. These are very large models that have been preserved to support analysis and reproducibility of previous SCEC CyberShake results. Unless you are analyzing CyberShake results, it is unlikely you will want to use these models.
 * SCEC CS17.3: 'cs173':'72G' [CyberShake Central California - 2017](https://strike.scec.org/scecpedia/CyberShake_Study_17.3#Velocity_Models)
