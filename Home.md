@@ -1,5 +1,5 @@
 ## Overview of SCEC UCVM
-This wiki documents SCEC's UCVM source code repository for UCVM v21.10. This version of UCVM integrates new velocity models, improves the installation proces, and simplifies the codebase by moving the UCVM plotting utilities into their own repository.
+This wiki documents SCEC's UCVM source code repository for UCVM v22.7. This version of UCVM integrates new velocity models, improves the installation proces, and simplifies the codebase by moving the UCVM plotting utilities into their own repository.
 
 The SCEC Unified Community Velocity Model (UCVM) software is used to access information, including estimated Vp and Vs seismic wave velocities and density, about the earth's crust. 
 
@@ -10,7 +10,8 @@ The Unified Community Velocity Model (UCVM) software framework is a collection o
 ## Changes in UCVM v22.7
 To simplify UCVM software development, we have separated the previous version of the UCVM software (called UCVM v21.10) into a collection of compatible software packages. The following collection of repositories are now used to manage UCVM software.
 1. This UCVM github repository is for the [UCVM core package](https://github.com/SCECcode/ucvm.git) that provides the UCVM query interface.
-2. The velocity models are managed in their own github repositories (e.g. [CVM-S4](https://github.com/SCECcode/cvms), [CVM-H v15.1](https://github.com/SCECcode/cvmh), [CVM-S4.26](https://github.com/SCECcode/cvms5), [CVM-S4.26.M01](https://github.com/SCECcode/cvmsi)).
+2. The velocity models are managed in their own github repositories (e.g. [CVM-S4](https://github.com/SCECcode/cvms), [CVM-H v15.1](https://github.com/SCECcode/cvmh), [CVM-S4.26](https://github.com/SCECcode/cvms5), [CVM-S4.26.M01](https://github.com/SCECcode/cvmsi),
+[CVM-H v15.1 Basins](https://github.com/SCECcode/cvmhbn)).
 3. UCVM plotting scripts are now located in the [UCVM plotting package](https://github.com/SCECcode/ucvm_plotting) github repository.
 4. Scripts for retrieving and running UCVM Docker images are located in the [UCVM Docker repository](https://github.com/SCECcode/ucvm_docker) github repository.
 
