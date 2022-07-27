@@ -68,6 +68,13 @@ Please note that the user can query for elevations above the surface of the eart
 
 ![Query By Elevation (example below sea level)](http://scec.usc.edu/scecwiki/images/0/05/Elevation_below_sealevel.png)
 
+### Comparision of UCVM Query Types
+
+![Compare Queries for Same Point (point above sea level)](images/query_1.png)
+![Compare Queries for Same Point (point below sea level)](images/query_2.png)
+![Query by Elevation ](images/query_3.png)
+![Query by Depth](images/query_4.png)
+
 ### UCVM Digital Elevation Model:
 
 To support query by elevation, UCVM contains a digital elevation model for California. The elevation of a given point is returned in column 4 of the return parameters. User can query a model, using any elevation or depth, and UCVM return the elevation of that point in column 4. The user use this information to determine whether the elevation is at the point, and then can query at that elevation to get material properties at the surface for that point.
