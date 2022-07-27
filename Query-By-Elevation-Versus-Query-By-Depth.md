@@ -70,10 +70,10 @@ Please note that the user can query for elevations above the surface of the eart
 
 ### Comparision of UCVM Query Types
 
-![Compare Queries for Same Point (point above sea level)](images/query_1.png)
-![Compare Queries for Same Point (point below sea level)](images/query_2.png)
-![Query by Elevation ](images/query_3.png)
-![Query by Depth](images/query_4.png)
+![Compare Queries for Same Point (point above sea level)](images/query_3.png)
+![Compare Queries for Same Point (point below sea level)](images/query_1.png)
+![Query by Elevation ](images/query_4.png)
+![Query by Depth](images/query_2.png)
 
 ### UCVM Digital Elevation Model:
 
