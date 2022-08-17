@@ -33,16 +33,16 @@ This table shows the standard scientific name for each model (on the left), and 
 
 ### Map Regions
 
-[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/coverage.png"  width="500" height="500" />](https://github.com/SCECcode/UCVMC/blob/master/documentation/coverage.png)
+[<img src="https://github.com/SCECcode/UCVM/blob/master/documentation/coverage.png"  width="500" height="500" />](https://github.com/SCECcode/UCVM/blob/master/documentation/coverage.png)
 
-Map shows coverage region for California CVMs registered into UCVMC.
+Map shows coverage region for California CVMs registered into UCVM.
 Coverage region for UCVM 2D maps (yellow) overlayed upon regions of various California 3D velocity models (CVM-S4: red, CVM-S4 geotechnical regions: red polygons, CVM-H high resolution: small light blue square, CVM-H low resolution: larger light blue square, USGS High Resolution Bay Area: small white rectangle, USGS Low Resolution Bay Area: large white rectangle, CVM-S4.26, CVM-S4.26M01: green, CCA 06: small yellow, CS17.3, CS17.3-H: large orange rectangle, Havard San Joaquin Basin Model: small orange rectangle, Havard Santa Maria Basin Model: orange square, CS18.5 Cypershake Study's Tiled Velocity Model: blue) 
 
 ### CVM registration
 We call the process of adding a CVM model (or other models, like topography models) registering a model in UCVM. Certain model information is required in order to register a model into UCVM. This includes, the geographical coverage region, the native projection, the material properties the model returns, and whether topography is supported in the model. In some cases, other information such as interpolation method is specified.
 
 ### Model Configuration
-UCVMC defines a configuration file for each registered model. The model configuration files are collected in the installation directory in UCVMC/model/model_abbreviation/model_name.conf (e.g. UCVMC/model/1d/1d.conf)
+UCVM defines a configuration file for each registered model. The model configuration files are collected in the installation directory in UCVM/model/model_abbreviation/model_name.conf (e.g. UCVM/model/1d/1d.conf)
 
 Users can examine these .conf files to determine basic information about a model. In most cases, these model configuration files are static, and should not be modified by the user. In a few cases, such as bbp1d.conf file, there are user configuration options in the bbp1d.conf file (specifically a flag to specify whether the model should be delivered with interpolation).
 
@@ -64,7 +64,7 @@ The UCVM default background model is a modified Hadley-Kanamori 1d model. This m
    vp_vals=5.0, 5.5, 6.3, 6.3, 6.4, 6.7, 6.75, 6.8, 7.8
 </pre>
 
-This model definition only gives Vp values. Vs and rho are scaled from this Vp. The rules UCVMC uses to produce the Vs, and rho values are giving in the ../src/ucvm/ucvm_model_1d.c files mentioned in this configuration file.
+This model definition only gives Vp values. Vs and rho are scaled from this Vp. The rules UCVM uses to produce the Vs, and rho values are giving in the ../src/ucvm/ucvm_model_1d.c files mentioned in this configuration file.
 
 An table from the original Hadley Kanamori paper, giving the original HK 1D model definition is posted on a SCEC website:
 [Hadley Kanamori 1D model description](http://scec.usc.edu/scecpedia/Hadley-Kanamori)
@@ -129,7 +129,7 @@ More information about the CVM-H velocity model is available on a SCEC Website:
 [SCEC Community Velocity Model - Harvard Website](https://scec.usc.edu/scecpedia/CVM-H)
 
 ### CVM-S4
-This is the best available version of the rule-based SCEC southern California velocity model. SCEC produced several iteration of this model from about 1995-2004. The later version are considered improvements on previous versions of the SCEC CVM models, so this replaces earlier version. The version available through UCVMC contains all available code fixes that have been added to the model since its release in 2004.
+This is the best available version of the rule-based SCEC southern California velocity model. SCEC produced several iteration of this model from about 1995-2004. The later version are considered improvements on previous versions of the SCEC CVM models, so this replaces earlier version. The version available through UCVM contains all available code fixes that have been added to the model since its release in 2004.
 
 This models provides two regions that define a geotechnical layer (GTL), the return low Vs values, in the top 350m. These are polygon regions, as shown in the coverage maps, that provide GTL information Los Angeles region and in the Salton Sea area.
 
