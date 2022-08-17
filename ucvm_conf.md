@@ -10,7 +10,7 @@ This file also contains flags for selected UCVM velocity models including CVM-H.
 <pre>
 #
 # UCVM Config file 
-# Updated Jan 2017
+# Updated July 2022
 #
 # UCVM install path. Updated by install script to point to
 # installation directory
@@ -32,15 +32,6 @@ ucvm_utah_mappath=PREFIX/model/ucvm/ucvm_utah.e
 # SCEC CVM-H v15.1 (aka CVM-H) 
 #cvmh_modelpath=CVMH_MODEL
 #
-# SCEC CVM-S4 (aka CVM-S)
-#cvms_modelpath=CVMS_MODEL
-#
-# SCEC CVM-S4.26.M01 (aka CVM-SI)
-#cvmsi_modelpath=CVMSI_MODEL
-#
-# SCEC WFCVM 
-#wfcvm_modelpath=WFCVM_MODEL
-#
 # USGS Bay Area high-rez and extended etrees v08.3.0 (aka Cencal)
 #cencal_modelpath=CENCAL_MODEL
 #cencal_extmodelpath=CENCAL_EXTMODEL
@@ -54,11 +45,19 @@ bbp1d_modelpath=PREFIX/model/1d/bbp1d.conf
 # The entries above are updated by the install script.
 # The entries below are manually updated by the user, as needed.
 #
-# CVM-H model flags. The model defaults are:
+# CVM-H model flags
+# The model defaults are:
 # No 1D background model
 # No GTL added
+#
+# CVM_H Param Syntax examples:
+# cvmh_param=USE_1D_BKG,False
+# cvmh_param=USE_GTL,False
+# cvmh_param=USE_1D_BKG,True
+# cvmh_param=USE_GTL,True
 #
 cvmh_param=USE_1D_BKG,False
 cvmh_param=USE_GTL,False
 #
+
 </pre>
