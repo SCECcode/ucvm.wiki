@@ -15,8 +15,18 @@ CS17.3 | CyberShake Study 17.3 Central California Velocity Model with an optiona
 CS17.3-H | CyberShake Study 17.3 Central California Velocity Model integrated with Harvard group's Santa Maria and San Joaquin Basin Models with an optional Ely-Jordan GTL | cs173h | 72G
 Albacore | Albacore Southern California off-shore Velocity Model | albacore | 2.3M
 IVLSU | SSIP Imperial Valley Velocity Model developed by LSU | ivlsu | 1M
-CVLSU | SSIP Coachella Valley Velocity Model developed by LSU | ivlsu | 1M
+CVLSU | SSIP Coachella Valley Velocity Model developed by LSU | cvlsu | 1M
 WFCVM | Wasatch Front Community Velocity Model(UTAH) | wfcvm | 50M
+CVMHLABN | CVMH Los Angeles Basin Velocity Model | cvmhlabn | 1.6G
+CVMHSGBN | CVMH San Gabriel Valley Basin Velocity Model | cvmhsgbn | 1.4G
+CVMHVBN | CVMH Ventura Basin Velocity Model | cvmhvbn | 1.5G
+CVMHIBBN | CVMH Inner Borderland Basin Velocity Model | cvmhibbn | 2.1G
+CVMHRBN | CVMH Ridge Basin Velocity Model | 1.4G
+CVMHSBBN | CVMH San Bernardino Basin Velocity Model | | 1.3G
+CVMHSBCBN | CVMH Santa Barbara Channel Basin Velocity Model | 1.6G
+CVMHSMBN | CVMH Santa Maria Basin Velocity Model | cvmhsmbn | 1.6G
+CVMHSTBN | CVMH Salton Trough Basin Velocity Model | cvmhstbn | 2.5G
+
 Modified Hadley Kanamori 1D  | Southern California regional 1D model based on Hadley-Kanamori model | 1d | 8K
 Northridge Region 1D | Los Angeles Region 1D model used in SCEC Broadband Platform | bbp1d | -
 
