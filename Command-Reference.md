@@ -56,22 +56,6 @@ Using Geo Depth coordinates as default mode.
 </pre>
 
 ## UCVM Abbreviations for seismic velocity models
-* The seismic velocity model name to be queried is passed into the ucvm_query as an abbreviation. The correct abbrevation for each model is not obvious, particulary to new users of ucvm. The table below provides a mapping from Scientific velocity model name to UCVM model abbreviation.
-
-## UCVM Standard Models and Maps
-The following California velocity models packages are included as part of a standard UCVM installation.  Each model is assigned an abbreviation, and these abbreviations are used to specify the models when making UCVM queries. The model abbreviations used by UCVM are defined in following tables:
-
-Model Name | Description | UCVM Abbreviation | Size
------------|-------------|-------------------|------
-CVM-H v15.1     | Southern California Velocity Model developed by Harvard Structural Geology Group with optional geotechnical layer | cvmh | 1.6G 
-CVM-S4     | Southern California Velocity Model developed by SCEC, Caltech, USGS Group with geotechnical layer | cvms | 326M
-CVM-S4.26  | Tomography improved version of CVM-S4 with optional geotechnical layer(Ely-Jordan GTL, default is off)| cvms5 | 1.2G
-CVM-S4.26.M01 | CVM-S4.26 with added geotechnical layer | cvmsi | 1.6G
-CCA06 | Central California Velocity Model with optional geotechnical layer (Ely-Jordan GTL, default is off) | cca | 9.2G
-USGS Bay Area Velocity Model 0.8.3| USGS developed San Francisco and Central California velocity model | cencal | 17G
-Albacore | Albacore California off-shore Velocity Model | albacore | 2.3M
-IVLSU | SSIP Imperial Valley Velocity Model developed by LSU | ivlsu | 1M
-CVLSU | SSIP Coachella Valley Velocity Model developed by LSU | ivlsu | 1M
-WFCVM | Wasatch Front Community Velocity Model | wfcvm | 50M
-Southern California 1D  | Modified Hadley Kanamori 1D model based on Hadley-Kanamori model | 1d | 8k
-Northridge Region 1D | Los Angeles Region 1D model used in SCEC Broadband Platform | bbp1d | -
+* The seismic velocity model name to be queried is passed into the ucvm_query as an abbreviation. The correct abbrevation for each model is not obvious, particulary to new users of ucvm. Please refer to
+[[table|]] for mapping.
+ 
