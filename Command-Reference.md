@@ -57,5 +57,5 @@ Using Geo Depth coordinates as default mode.
 
 ## UCVM Abbreviations for seismic velocity models
 * The seismic velocity model name to be queried is passed into the ucvm_query as an abbreviation. The correct abbrevation for each model is not obvious, particulary to new users of ucvm. Please refer to
-cvm [[table|Registered CVMs]] for mapping.
+[[cvm table|Registered CVMs]] for mapping.
  
