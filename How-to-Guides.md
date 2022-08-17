@@ -55,15 +55,15 @@ The following California velocity models packages are included as part of a stan
 * Wasatch Front Utah: 'wfcvm':'50M'
 
 CVM-H v22.7 release introduces a new approach in which basin models are release individually. In the past, most UCVM velocity models were regional models that included both basin structures, and deeper properties. The release of CVM-H basins individually is a step towards the development of component-based regional velocity models that are constructured from components such as basin and background models. These CVM-H basin models are identifical material properties, in their values and resolution, as the basin models in CVM-H v15.2, but the basins are provided as standalone models. UCVM currently support combining these basin models with other UCVM models through a tiling process. In this process, the models are combined, but no smoothing is done between the models.
-* CVM-H LA Basin : 'cvmhlabn': '1.5G'
-* CVM-H San Gabriel Basin : 'cvmhsgbn': '1.5G'
+* CVM-H LA Basin : 'cvmhlabn': '1.6G'
+* CVM-H San Gabriel Basin : 'cvmhsgbn': '1.4G'
 * CVM-H Ventura Basin : 'cvmhvbn': '1.5G'
-* CVM-H Inner Borderland Basin : 'cvmhibbn': '1.5G'
-* CVM-H Ridge Basin : 'cvmhrbn': '1.5G'
-* CVM-H Salton Trough Basin : 'cvmhstbn': '1.5G'
-* CVM-H Santa Bernardino Basin : 'cvmhsbbn': '1.5G'
-* CVM-H Santa Barbara Channel Basin : 'cvmhsbcbn': '1.5G'
-* CVM-H Santa Maria Basin : 'cvmhsmbn': '1.5G'
+* CVM-H Inner Borderland Basin : 'cvmhibbn': '2.1G'
+* CVM-H Ridge Basin : 'cvmhrbn': '1.4G'
+* CVM-H Salton Trough Basin : 'cvmhstbn': '2.5G'
+* CVM-H Santa Bernardino Basin : 'cvmhsbbn': '1.3G'
+* CVM-H Santa Barbara Channel Basin : 'cvmhsbcbn': '1.6G'
+* CVM-H Santa Maria Basin : 'cvmhsmbn': '1.6G'
 
 Two 1D models are defined in the ucvm codebase:
 * Southern California 1D Velocity Model - A modified Hadley-Kanamori 1D model
