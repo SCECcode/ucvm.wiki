@@ -26,7 +26,6 @@ CVMHSBBN | CVMH San Bernardino Basin Velocity Model | cvmhsbbn | 1.3G
 CVMHSBCBN | CVMH Santa Barbara Channel Basin Velocity Model | 1.6G
 CVMHSMBN | CVMH Santa Maria Basin Velocity Model | cvmhsmbn | 1.6G
 CVMHSTBN | CVMH Salton Trough Basin Velocity Model | cvmhstbn | 2.5G
-
 Modified Hadley Kanamori 1D  | Southern California regional 1D model based on Hadley-Kanamori model | 1d | 8K
 Northridge Region 1D | Los Angeles Region 1D model used in SCEC Broadband Platform | bbp1d | -
 
