@@ -13,6 +13,10 @@ USGS Bay Area | USGS developed San Francisco and Central California velocity mod
 CCA06 | Central California Area Velocity Model at iteration 6 with an optional Ely-Jordan GTL | cca | 9.2G
 CS17.3 | CyberShake Study 17.3 Central California Velocity Model with an optional Ely-Jordan GTL | cs173 | 72G
 CS17.3-H | CyberShake Study 17.3 Central California Velocity Model integrated with Harvard group's Santa Maria and San Joaquin Basin Models with an optional Ely-Jordan GTL | cs173h | 72G
+Albacore | Albacore Southern California off-shore Velocity Model | albacore | 2.3M
+IVLSU | SSIP Imperial Valley Velocity Model developed by LSU | ivlsu | 1M
+CVLSU | SSIP Coachella Valley Velocity Model developed by LSU | ivlsu | 1M
+WFCVM | Wasatch Front Community Velocity Model(UTAH) | wfcvm | 50M
 Modified Hadley Kanamori 1D  | Southern California regional 1D model based on Hadley-Kanamori model | 1d | 8K
 Northridge Region 1D | Los Angeles Region 1D model used in SCEC Broadband Platform | bbp1d | -
 
