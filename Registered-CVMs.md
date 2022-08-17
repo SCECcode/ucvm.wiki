@@ -370,7 +370,7 @@ seek_direction = top-down
 </pre>
 
 ### State-wide Topography and Vs30 Model
-To provide query by depth and query by elevation and Vs30 values for all models, UCVMC provides a statewide topography and Vs30 model. This is constructed as an etree data structure that stores the topography and vs30 values. The topography data is provided by USGS DEM. The Vs30 data is provide by converting Wills-Wald california site classifications to Vs30 values where ever the Wills-Wald map is defined. For regions outside of California, the Vs30 values were derived from the Wald vs30 topography relationship. The regional specification for the UCVMC topography and Vs30 etree are:
+To provide query by depth and query by elevation and Vs30 values for all models, UCVM provides a statewide topography and Vs30 model. This is constructed as an etree data structure that stores the topography and vs30 values. The topography data is provided by USGS DEM. The Vs30 data is provided by Thompson California Vs30 Model(2018/2020). For regions outside of California, the Vs30 values were derived from the Wald vs30 topography relationship. The regional specification for the UCVM topography and Vs30 etree are:
 <pre>
 # UCVM model config file
 # Projection parameters for reference
