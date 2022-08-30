@@ -1,7 +1,16 @@
 ## Introduction
 The UCVM software is used on a variety of computer platforms, from web-browsers to laptops to supercomputers. For overviews of the registered velocity models, the [SCEC Community Model website](http://moho.scec.org/UCVM_web/web/viewer.php) may be easiest to use. For use on laptops, the [UCVM Docker images](https://hub.docker.com/orgs/sceccode/repositories) may be easiest to use. For large-scale users, that want to query millions of data points, or build large-scale velocity meshes, users will want to build UCVM on a Linux servers or a supercomputers. UCVM has MPI libraries for building large velocity meshes in parallel.
 
-On system that include MPI libraries, the UCVM installation script will detect the MPI libraries and will build the UCVM MPI utilities. If these MPI executables are built, they will be installed in the UCVM bin directory.
+On system that include MPI libraries, the UCVM installation script will detect the MPI libraries and will build the UCVM MPI utilities. If these MPI executables are built, they will be installed in the UCVM bin directory. As an example, here are some of the executable built on an system (Discovery.usc.edu) with MPI libraries loaded.
+<pre>
+ssh_generate
+ssh_merge
+vs30_query
+vs30_query_mpi
+basin_query
+basin_query_mpi
+basin_query_mpi_complet
+</pre>
 
 The following section describes details about building UCVM on specific Linux systems, and supercomputers.
 
@@ -14,6 +23,24 @@ The UCVM MPI libraries are not built in the UCVM Docker images.
 
 ## Building on USC Discovery
 UCVM is tested on the USC Discovery system. Discovery is Linux cluster that uses a module load system to manage the libraries available by application programs built and run on the system.
+
+A set of module load commands that is used to build UCVM on Discovery is given below. The LD_PRELOAD export is a system specific command required due to how Discovery libraries are managed. This may not be required on other systems.
+
+
+<pre>
+module purge
+module load gcc/8.3.0
+module load openmpi/4.0.2
+module load pmix/3.1.3
+export LD_PRELOAD=/spack/apps/gcc/8.3.0/lib64/libstdc++.so.6
+#
+source /project/scec_608/maechlin/ucvm227/conf/ucvm_env.s
+</pre>
+
+Also UCVM requires a command related, I believe, to the anaconda python library.
+<pre>
+unset PROJ_LIB
+</pre>
 
 ## Building UCVM on SDSC Expanse
 
