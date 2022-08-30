@@ -62,6 +62,9 @@ The MPI acceptance tests require an environment variable set like this on Expans
 <pre>
 export UCVM_SALLOC_ENV="--partition=debug --account=ddp408 --mem=16G"
 </pre>
-
+Then run the tests this way:
+<pre>
+salloc --partition=debug  --account=ddp408 --nodes=1 --ntasks-per-node=4 --mem=8G -t 00:10:00 srun -Q -o ${TEST}.srun.out ${BIN_DIR}/basin_query_mpi -b ${TEST}.simple -f ${CONF_DIR}/ucvm.conf -m cencal,cvmsi -i 20 -v 2500 -l 35.0,-122.5 -s 0.1 -x 16 -y 11
+</pre>
 ## Building UCVM on OLCF Summit
 UCVM is used to build large velocity meshes used by the CyberShake workflow system. Cybershake uses the UCVM C language API.
