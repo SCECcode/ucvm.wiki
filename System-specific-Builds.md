@@ -33,7 +33,7 @@ module load openmpi/4.0.2
 module load pmix/3.1.3
 export LD_PRELOAD=/spack/apps/gcc/8.3.0/lib64/libstdc++.so.6
 #
-source /project/scec_608/maechlin/ucvm227/conf/ucvm_env.s
+source /project/scec_608/maechlin/ucvm227/conf/ucvm_env.sh
 </pre>
 
 Also UCVM requires a command related, I believe, to the anaconda python library.
