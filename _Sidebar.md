@@ -2,6 +2,7 @@
 1. [Introduction](https://github.com/SCECcode/ucvm/wiki/Introduction)
 2. [Overview and Installation](https://github.com/sceccode/ucvm/wiki/How-to-Guides)
 3. [Registered CVMs](https://github.com/SCECcode/ucvm/wiki/Registered-CVMs)
+   1. [Model-Specific-Notes](https://github.com/SCECcode/ucvm/wiki/Model-Specific-Notes)
 4. [UCVM Configuration File](https://github.com/SCECcode/ucvm/wiki/ucvm_conf)
 5. [Basic UCVM Commands](https://github.com/SCECcode/ucvm/wiki/Command-Reference)
    1. [Query by Elevation or Depth](https://github.com/SCECcode/ucvm/wiki/Query-By-Elevation-Versus-Query-By-Depth)
