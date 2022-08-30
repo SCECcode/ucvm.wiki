@@ -58,5 +58,10 @@ The .bashrc should also source the ucvm_env.sh shell script to setup the require
 source /expanse/lustre/projects/ddp408/ux454496/ucvm_22_7/conf/ucvm_env.sh
 </pre>
 
+The MPI acceptance tests require an environment variable set like this on Expanse:
+<pre>
+export UCVM_SALLOC_ENV="--partition=debug --account=ddp408 --mem=16G"
+</pre>
+
 ## Building UCVM on OLCF Summit
 UCVM is used to build large velocity meshes used by the CyberShake workflow system. Cybershake uses the UCVM C language API.
