@@ -42,11 +42,21 @@ unset PROJ_LIB
 </pre>
 
 ## Building UCVM on SDSC Expanse
-SDSC Expanse is a linux cluster that uses a module load system. The available libraries are somewhat different than the libraries avialable on Discovery. To build UCVM on Expanse, the following module load commands are configured in the users .bashrc
+SDSC Expanse is a linux cluster that uses a module load system. The available libraries are somewhat different than the libraries avialable on Discovery. To build UCVM on Expanse, the following module load commands are configured in the users .bashrc. This will build the MPI executable on Expanse.
 
+<pre>
+module purge
+module load cpu/0.15.4
+module load gcc/10.2.0
+module load openmpi/4.0.4
+unset PROJ_LIB
+unset CC
+</pre>
 
-
-
+The .bashrc should also source the ucvm_env.sh shell script to setup the required LD paths for ucvm:
+<pre>
+source /expanse/lustre/projects/ddp408/ux454496/ucvm_22_7/conf/ucvm_env.sh
+</pre>
 
 ## Building UCVM on OLCF Summit
 UCVM is used to build large velocity meshes used by the CyberShake workflow system. Cybershake uses the UCVM C language API.
