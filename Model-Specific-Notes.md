@@ -16,6 +16,20 @@ A KML file that can display the UCVM model regions is avialable here:
 Map shows coverage region for California CVMs registered into UCVM.
 Coverage region for UCVM 2D maps (yellow) overlayed upon regions of various California 3D velocity models (CVM-S4: red, CVM-S4 geotechnical regions: red polygons, CVM-H high resolution: small light blue square, CVM-H low resolution: larger light blue square, USGS High Resolution Bay Area: small white rectangle, USGS Low Resolution Bay Area: large white rectangle, CVM-S4.26, CVM-S4.26M01: green, CCA 06: small yellow, CS17.3, CS17.3-H: large orange rectangle, Havard San Joaquin Basin Model: small orange rectangle, Havard Santa Maria Basin Model: orange square, CS18.5 Cypershake Study's Tiled Velocity Model: blue) 
 
+## Differences Between UCVM Models
+The velocity models registered into UCVM have been developed independently and they differ in many respects. UCVM tries to provide a standard interface to these models, which may facilitate comparisons between them. However, often detailed information about how the original models are defined and constructed is required to properly interpret the information provided by them.
+
+The details about each model are typically provided in the associated peer reviewed publication. A list of these publications is given in the UCVM README. The following section identifies issues that should be considered when interpretting a model and the properties returned by UCVM.
+
+* Is the original model defined as a flat model, or does it include topography?
+* What are the model volume dimensions, including the depth of the model. Does the model include a default background model, or does it return no data, when queried outside its defined region.
+* What material properties (e.g. Vp, Vs, density) were determined by the developers, and which properties are scaled from the original properties.
+* Is the model defined for a solid volume, or does it leave information undefined in parts of its defined volume?
+* Does the model have its own query interface, and if so, does the original interface provide information that is not returned by the UCVM standard query interface.
+* Is it reasonable to modify the surface properties of the model with a Vs30-based geotechnical layer algorithm, like the Ely/Jordan GTL method implemented in UCVM?
+* Does the model have an optional Geotechnical layer, to restore low Vs values near the surface. If so, at what depth does the model merge the GTL values with the main model.
+* If the model is defined on a discritized mesh, are the returned values interpolated?
+
 ## Model Configuration files
 UCVM defines a configuration file for each registered model. The model configuration files are collected in the installation directory in UCVM/model/model_abbreviation/model_name.conf (e.g. UCVM/model/1d/1d.conf)
 
