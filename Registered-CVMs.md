@@ -27,9 +27,13 @@ CVMHSBCBN | CVMH Santa Barbara Channel Basin Velocity Model | 1.6G
 CVMHSMBN | CVMH Santa Maria Basin Velocity Model | cvmhsmbn | 1.6G
 CVMHSTBN | CVMH Salton Trough Basin Velocity Model | cvmhstbn | 2.5G
 Modified Hadley Kanamori 1D  | Southern California regional 1D model based on Hadley-Kanamori model | 1d | 8K
-Northridge Region 1D | Los Angeles Region 1D model used in SCEC Broadband Platform | bbp1d | -
+Northridge Region 1D | Los Angeles Region 1D model used in SCEC Broadband Platform | bbp1d | 1K
 
 This table shows the standard scientific name for each model (on the left), and the model abbreviations used by UCVM in column 2. It is the abbreviation listed in column 2 that is used to specify the model of interest when calling UCVM. The sections below describe each of these registered models.
+
+### UCVM Model Coverage Regions in KML Format
+A KML file that can display the UCVM model regions is avialable here:
+*[https://g-c662a6.a78b8.36fe.data.globus.org/ucvm/ UCVM v22.7.0 KML File]
 
 ### Map Regions
 
