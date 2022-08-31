@@ -33,7 +33,7 @@ This table shows the standard scientific name for each model (on the left), and 
 
 ### UCVM Model Coverage Regions in KML Format
 A KML file that can display the UCVM model regions is avialable here:
-* [[UCVM v22.7.0 Coverage Regions KML File](https://g-c662a6.a78b8.36fe.data.globus.org/ucvm/v22_7/UCVM_Coverage_Regions_v22_7.kml)
+* [UCVM v22.7.0 Coverage Regions KML File](https://g-c662a6.a78b8.36fe.data.globus.org/ucvm/v22_7/UCVM_Coverage_Regions_v22_7.kml)
 
 ### Map Regions
 
