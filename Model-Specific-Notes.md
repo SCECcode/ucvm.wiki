@@ -5,6 +5,10 @@ UCVM users need to know the velocity model of interest, and then the abbreviatio
 
 UCVM is designed to present a standard interface to a variety of veloicty models. The fact that the models have quite different characteristics may introduce unexpected results for some applications. In the sections below, we try to describe unique characteristics of the each velocity model, to help users avoid mis-interpreting results from UCVM.
 
+### UCVM Model Coverage Regions in KML Format
+A KML file that can display the UCVM model regions is avialable here:
+* [UCVM v22.7.0 Coverage Regions KML File](https://g-c662a6.a78b8.36fe.data.globus.org/ucvm/v22_7/UCVM_Coverage_Regions_v22_7.kml)
+
 ## Map Regions
 
 [<img src="https://github.com/sceccode/ucvm/wiki/images/ucvm_logo.png"  width="700" height="700" />](https://github.com/sceccode/ucvm/wiki/images/ucvm_logo.png)
