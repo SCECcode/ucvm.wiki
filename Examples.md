@@ -219,7 +219,3 @@ int2float.py
 ParseHeader.py
 txt2float.py
 </pre>
-
-## Related Entries
-*[[UCVM Release Planning]]
-*[[UCVM Testing]]
