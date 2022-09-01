@@ -1,8 +1,4 @@
-UCVM can be called from C-language software through a C-Language API. This is useful for building large velocity meshes.
-
-=== C ===
-
-Calling UCVM from C code is relatively trivial. Minimally, you need the UCVM library as well as "ucvm.h". 
+UCVM can be called from C-language software through a C-Language API. This is useful for building large velocity meshes. Minimally, you need the UCVM library as well as "ucvm.h". 
 
 Using UCVM involves three fundamental steps: 1) Initializing UCVM through the ucvm_init function, 2) adding appropriate models through the ucvm_add_model function, and 3) retrieving material properties through the ucvm_query function. These functions are shown in the example below.
 
