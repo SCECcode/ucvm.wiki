@@ -49,6 +49,10 @@ The Ely/Jordan GTL can be added by modifying the model.conf file, or on the ucvm
 Southern California Velocity Model developed by Harvard Structural Geology Group with optional geotechnical layer (abbr:cvmh)[1.6G]. This is the most recent version of a southern California velocity model developed by the Harvard structural geology group. More information about the CVM-H velocity model is available on a SCEC Website:
 [SCEC Community Velocity Model - Harvard Website](https://scec.usc.edu/scecpedia/CVM-H)
 
+CVM-H has its own digital elevation model and it was designed to query by elevation. The UCVM interface provides query by depth capabilities for this model.
+
+CVM-H model properties are returned without interpolation. This means the vertical resolution of the model can be seen in vertical profiles are stair step-shaped changes in the Vs, Vp, and rho properties. 
+
 CVM-H default configuration is to provide no geotechnical layer, and no background model. These can be added by modifying the CVM-H parameters in the ucvm.conf file. If a GTL is added, it applies a Vs30 GTL and smooths it with the underlying CVM-H properties at 350m.
 
 ## CVM-S4
