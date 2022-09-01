@@ -13,7 +13,7 @@
    3. [Scripts](https://github.com/SCECcode/ucvm/wiki/Scripts)
    4. [Examples](https://github.com/sceccode/ucvm/wiki/Examples)
 7. [Tutorials](https://github.com/sceccode/ucvm/wiki/Tutorials)
-   1. [ucvm_query](https://github.com/SCECcode/ucvm/wiki/ucvm_query
+   1. [ucvm_query](https://github.com/SCECcode/ucvm/wiki/ucvm_query)
    2. [makegrid.sh](https://github.com/SCECcode/ucvm/wiki/makegrid.sh)
    3. [Make-Grid](https://github.com/SCECcode/ucvm/wiki/Make-Grid)
    4. [Adding GTL](https://github.com/SCECcode/ucvm/wiki/Adding-GTL)
