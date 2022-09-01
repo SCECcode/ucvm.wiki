@@ -14,15 +14,17 @@ The velocity models registered into UCVM have been developed independently and t
 
 The details about each model are typically provided in the associated peer reviewed publication. A list of these publications is given in the UCVM README. The following section identifies issues that should be considered when interpretting a model and the properties returned by UCVM.
 
-#Is the original model defined as a flat model, or does it include topography?
-#What are the model volume dimensions, including the depth of the model. Does the model include a default background model, or does it return no data, when queried outside its defined region.
-#What material properties (e.g. Vp, Vs, density) were determined by the developers, and which properties are scaled from the original properties.
-#Is the model defined for a solid volume, or does it leave information undefined in parts of its defined volume?
-#Does the model have its own query interface, and if so, does the original interface provide information that is not returned by the UCVM standard query interface.
-#Is it reasonable to modify the surface properties of the model with a Vs30-based geotechnical layer algorithm, like the Ely/Jordan GTL method implemented in UCVM?
-#Does the model have an optional Geotechnical layer, to restore low Vs values near the surface. If so, at what depth does the model merge the GTL values with the main model.
-#If the model is defined on a discritized mesh, are the returned values interpolated?
-#Are the material properties interpolated, or returned without interpolation?
+1. Is the original model defined as a flat model, or does it include topography?
+2. What are the model volume dimensions, including the depth of the model. Does the model include a default background model, or does it return no data, when queried outside its defined region.
+3. What material properties (e.g. Vp, Vs, density) were determined by the developers, and which properties are scaled from the original properties.
+4. Is the model defined for a solid volume, or does it leave information undefined in parts of its defined volume?
+5. Does the model have its own query interface, and if so, does the original interface provide information that is not returned by the UCVM standard query interface.
+6. Is it reasonable to modify the surface properties of the model with a Vs30-based geotechnical layer algorithm, like the Ely/Jordan GTL method implemented in UCVM?
+7. Does the model have an optional Geotechnical layer, to restore low Vs values near the surface. If so, at what depth does the model merge the GTL values with the main model.
+8. If the model is defined on a discritized mesh, are the returned values interpolated?
+9. Are the material properties interpolated, or returned without interpolation?
+
+Details about models are provided in their associated papers, and in the sections below. Additional model specific descriptions are included in the [[GTL-Testing]] part of this wiki, which include test plots that show specific test queries to determine how specific models behave through using various UCVM query options.
 
 If you have cannot find the answers to these questions about specific UCVM models, please contact us at software@scec.org and we will try to help answer questions about speficic UCVM models, based on our experience working with the models registered into UCVM.
 
