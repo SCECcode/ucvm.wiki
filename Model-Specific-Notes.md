@@ -30,6 +30,15 @@ The details about each model are typically provided in the associated peer revie
 * Does the model have an optional Geotechnical layer, to restore low Vs values near the surface. If so, at what depth does the model merge the GTL values with the main model.
 * If the model is defined on a discritized mesh, are the returned values interpolated?
 
+## Removing or Adding Elevation
+UCVM provides query by elevation and query by depth options. Query by depth is the default, and depth is a positive number below ground level. Query by elevation is relative to mean sea level, with positive above sea level and negative below sea level.
+
+Digital elevations models are used to support the query by elevation capabilities. UCVM has an embedded digital elevation model (DEM) that is uses to determine the elevation of any given lat,lon. This include bathemetry information for off-shore points. In some case, including CVM-H, the CVM-H basins, Cencal, Imperial, and Coachella models, they provide their own digital elevation model. There can be slight differences between the UCVM DEM and the native DEM. This can lead to small discrpencies for queries returned by UCVM and the native model query interface.
+
+ALBACORE model is unusual in that it defines the model with elevation on land, but queries off-shore are relative to sea level.
+
+Models with query by elevation will typically return Vs=0 for regions that are below sea level, but above ground level, indicating that the query is in water.
+
 ## Model Configuration files
 UCVM defines a configuration file for each registered model. The model configuration files are collected in the installation directory in UCVM/model/model_abbreviation/model_name.conf (e.g. UCVM/model/1d/1d.conf)
 
