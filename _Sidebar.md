@@ -7,6 +7,7 @@
 5. [Basic UCVM Commands](https://github.com/SCECcode/ucvm/wiki/Command-Reference)
    1. [Query by Elevation or Depth](https://github.com/SCECcode/ucvm/wiki/Query-By-Elevation-Versus-Query-By-Depth)
    2. [Ely/Jordan GTL](https://github.com/SCECcode/ucvm/wiki/GTL)
+   3. [Plotting Scripts](https://github.com/SCECcode/ucvm/wiki/Plotting-Scripts)
 6. [List of Commands](https://github.com/SCECcode/ucvm/wiki/Commands)
    1. [Manual Pages](https://github.com/SCECcode/ucvm/wiki/Manual-Pages)
    2. [Executables](https://github.com/SCECcode/ucvm/wiki/Executables)
