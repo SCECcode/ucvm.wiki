@@ -4,5 +4,5 @@ These scripts require an python2.7+ version due to their reliance on older plott
 
 ## Plotting Scripts
 The UCVM plotting scripts have been moved into a separate GitHub repository.
-*[UCVM Plotting Scripts](https://github.com/SCECcode/ucvm_plotting)
-*[UCVM Plotting Script Documentation](https://github.com/SCECcode/ucvm_plotting/wiki)
+* [UCVM Plotting Scripts](https://github.com/SCECcode/ucvm_plotting)
+* [UCVM Plotting Script Documentation](https://github.com/SCECcode/ucvm_plotting/wiki)
