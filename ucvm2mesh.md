@@ -1,11 +1,11 @@
-### Example ucvm2mesh_mpi
-UCVMC can be used to generate large meshes. The UCVM distribution contains a serial meshing program called ucvm2mesh. This entry describes a parallel version of the meshing code, used to speed up the meshing process, called ucvm2mesh-mpi. 
+## Example ucvm2mesh_mpi
+UCVM can be used to generate large meshes. The UCVM distribution contains a serial meshing program called ucvm2mesh. This entry describes a parallel version of the meshing code, used to speed up the meshing process, called ucvm2mesh-mpi. 
 
 Notice: **ucvm2mesh-mpi** is meant to be run as a MPI job, not as a standalone executable.
 
 ucvm2mesh-mpi generates a mesh in either IJK-12, IJK-20, IJK-32, or SORD format. Unlike its serial version, ucvm2mesh this command can use multiple cores to generate the mesh. It does so by reading in the specifications in a given configuration file.
 
-### Preparing ucvm2mesh-mpi configuration files
+## Preparing ucvm2mesh-mpi configuration files
 First, we'll describe special considerations about running on a computing cluster. Then, we'll show an example of running on a specific cluster, one on campus at USC.
 
 The configuration files required by ucvm2mesh-mpi are more extensive than other ucvm commands. A working example of a ucvm2mesh_mpi program is provided below.
@@ -18,7 +18,7 @@ Clusters typically have a variety of disks and filesystems, and the user must fi
 
 An important consideration for each cluster file system is whether the filesystem is visible from the compute nodes. In some cases, the computers and disks that the user sees when the log into the cluster is not visible when a job is running on the cluster. In some case, the cluster nodes are different types than the login nodes. UCVMC should be installed on a filesystem that is visible from the compute nodes.
 
-The user should identify locations for the UCVMC/source directory (25GB) and the UCVMC/installation directory (20GB). After installation, the source directory can be deleted.
+The user should identify locations for the UCVMC/source directory (25GB) and the UCVM/installation directory (20GB). After installation, the source directory can be deleted.
 
 Large meshes require large disk storage. ucvm2mesh-mpi can be used to generate multi-terabyte meshes. When planning to use ucvm2mesh-mpi, the user should identify the output file system with room to store the mesh being created. 
 
