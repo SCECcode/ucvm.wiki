@@ -37,6 +37,6 @@
     1. [Vs30 Info](https://github.com/SCECcode/ucvm/wiki/Vs30-Info)
     2. [UCVM Plotting](https://github.com/SCECcode/ucvm/wiki/Plotting)
     3. [C-API](https://github.com/SCECcode/ucvm/wiki/C-API)
-    4. [C-API](https://github.com/SCECcode/ucvm/wiki/FORTRAN-API)
+    4. [FORTRAN-API](https://github.com/SCECcode/ucvm/wiki/FORTRAN-API)
     5. [Projections](https://github.com/SCECcode/ucvm/wiki/Projections)
 12. [Earlier Documentation](https://github.com/SCECcode/ucvm/wiki/Doc-links)
