@@ -23,6 +23,7 @@
    1. [UCVM Query Parameters](https://github.com/SCECcode/ucvm/wiki/UCVM-Query-Parameters)
    2. [Model Specific Query Behavior](https://github.com/SCECcode/ucvm/wiki/Model-Specific-Queries)
    3. [Model Specific GTLs](https://github.com/SCECcode/ucvm/wiki/GTL-Model-Details)
+   4. [Model References](https://github.com/SCECcode/ucvm/wiki/Model-References)
 10. [Testing](https://github.com/SCECcode/ucvm/wiki/Testing)
     1. [GTL-Testing](https://github.com/SCECcode/ucvm/wiki/GTL-Testing)
        1. [CVM-H GTLs](https://github.com/SCECCode/ucvm/wiki/CVM-H-GTL)
