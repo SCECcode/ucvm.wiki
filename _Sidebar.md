@@ -20,6 +20,7 @@
    4. [Adding GTL](https://github.com/SCECcode/ucvm/wiki/Adding-GTL)
    5. [Basin-Query](https://github.com/SCECcode/ucvm/wiki/Basin-Query)
    6. [ucvm2mesh](https://github.com/SCECcode/ucvm/wiki/ucvm2mesh)
+   7. [vs30_query](https://github.com/SCECcode/ucvm/wiki/vs30_query)
 8. [UCVM-Docker](https://github.com/sceccode/ucvm/wiki/UCVM-Docker)
    1. [Using-UCVM-Docker](https://github.com/sceccode/ucvm/wiki/Using-UCVM-Docker-Image)
 9. [References](https://github.com/sceccode/ucvm/wiki/References)
