@@ -1,4 +1,0 @@
-* [Basic Queries](#BasicQueries)
-
-# BasicQueries
-
