@@ -97,7 +97,10 @@ We see that the Vs30 for all the input points returned from the Map-based Vs30 d
 1. Amante, C., Eakins, B., 2009. ETOPO1 1 Arc-Minute Global Relief Model: Procedures, Data Sources and Analysis. noaa technical memorandum nesdis ngdc-24 ed. National Geophysical Data Center, NOAA. doi:10.7289/V5C8276M. [last accessed, November 2014].
 * Ely Jordan GTL Reference
 1. Ely, G.P., Jordan, T.H., Small, P., Maechling, P.J., 2010. A Vs30-derived near-surface seismic velocity model, in: Abstr. AGU Fall Meet., San Francisco, California, December 13–17.
+* Thompson California Vs30 Model
+1. Thompson, E.M. (2018), An Updated Vs30 Map for California with Geologic and Topographic Constraints (ver. 2.0, July 2022): U.S. Geological Survey data release, doi:10.5066/F7JQ108S.
 * Wills Map Reference
+Earlier version of UCVM used, before UCVM v22.4 used the Wills Vs30 map. References for that model are given below:
 1. Wills, C.J., Clahan, K.B., 2006. Developing a map of geologically deﬁned site-condition categories for California. Bull. Seismol. Soc. Am. 96, 1483–1501. doi:10.1785/0120050179.
 2. https://www.conservation.ca.gov/cgs/Documents/Program-SMIP/Reports/Petralogix 2017 - CSMIP Report.pdf
 * Wald Topography Relation Reference
