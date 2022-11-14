@@ -5,7 +5,7 @@ topography map, that also includes statewide Vs30 values, combined into an etree
 
 Toopgrahy and Vs30 Map Name | Description | UCVM Abbreviation
 ----------------------------|-------------|------------------
-USGS NED DEM and Thompsons Vs30, 2018| California elevation and Vs30 data in etree format | ucvm
+USGS NED DEM and Thompson Vs30, 2018| California elevation and Vs30 data in etree format | ucvm
 USGS NED DEM and Allen-Wald Vs30, 2007 | Utah elevation and Vs30 data in etree format | ucvm_utah
 
 ## 
