@@ -412,5 +412,69 @@ Opening input file mesh_cvmsi_ijk32_2000m_mpi.media
 Checked 2380800 vals total
 </pre>
 
+# Example Configuration Files from OLCF Frontier
+## File: titan_mesh.conf
+
+<pre>
+# List of CVMs to query
+ucvmlist=cvmsi
+
+## UCVM conf file
+ucvmconf=/lustre/orion/proj-shared/geo112/pmaech/ucvm227/conf/ucvm.conf
+
+## Gridding cell centered or vertex (CENTER, VERTEX)
+gridtype=CENTER
+
+## Spacing of cells
+spacing=2000.0
+
+## Projection
+proj=+proj=utm +datum=WGS84 +zone=11
+rot=-40.0
+x0=-122.3
+y0=34.7835
+z0=0.0
+
+## Number of cells along each dim
+nx=384
+ny=248
+nz=25
+
+## Partitioning of grid among processors (request px*py*pz processes in mpi submit)
+px=2
+py=2
+pz=5
+
+## Vs/Vp minimum
+vp_min=200
+vs_min=200
+
+## Mesh and grid files. Meshtype must be one of valid formats (IJK-12, IJK-20, IJK-32, SORD)
+meshfile=/lustre/orion/scratch/pmaech/geo112/ucvm/mesh_cvmsi_sord_2000m_mpi.media
+gridfile=/lustre/orion/scratch/pmaech/geo112/ucvm/mesh_cvmsi_sord_2000m_mpi.grid
+meshtype=IJK-32
+## Location of scratch dir
+scratch=/lustre/orion/scratch/pmaech/geo112/ucvm
+</pre>
+
+## frontier_mesh.sl file
+<pre>
+#!/bin/bash
+#SBATCH -A geo112
+#SBATCH -J titan_mesh
+#SBATCH -o %x-%j.out
+#SBATCH -t 0:10:00
+#SBATCH -p batch
+#SBATCH -N 2
+#SBATCH --threads-per-core=1
+#SBATCH --mail-type=ALL
+#SBATCH --mail-user=maechlin@usc.edu
+cd $MEMBERWORK/geo112/ucvm
+cp $PROJWORK/geo112/pmaech/test_ucvm/titan_mesh.conf ./titan_mesh.conf
+srun -N 2 -n 20 -c 1 --cpu-bind=threads --threads-per-core=1 $PROJWORK/geo112/pmaech/ucvm227/bin/ucvm2mesh_mpi -f ./titan_mesh.conf
+cp mesh_cvmsi_sord_2000m_mpi.media $PROJWORK/geo112/pmaech/test_ucvm/mesh_cvmsi_sord_2000m_mpi.media
+cp mesh_cvmsi_sord_2000m_mpi.grid  $PROJWORK/geo112/pmaech/test_ucvm/mesh_cvmsi_sord_2000m_mpi.grid
+</pre>
+
 Older, but more detailed documentation on ucvm2mesh is posted on a SCEC website at:
 [UCVM Documentation](https://scec.usc.edu/scecpedia/UCVM_13.9.0_User_Guide#ucvm2mesh_Configuration_File_Format)
