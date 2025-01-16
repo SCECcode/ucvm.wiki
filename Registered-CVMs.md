@@ -23,7 +23,7 @@ CVMHVBN | CVMH Ventura Basin Velocity Model | cvmhvbn | 1.5G
 CVMHIBBN | CVMH Inner Borderland Basin Velocity Model | cvmhibbn | 2.1G
 CVMHRBN | CVMH Ridge Basin Velocity Model | cvmhrbn | 1.4G
 CVMHSBBN | CVMH San Bernardino Basin Velocity Model | cvmhsbbn | 1.3G
-CVMHSBCBN | CVMH Santa Barbara Channel Basin Velocity Model | 1.6G
+CVMHSBCBN | CVMH Santa Barbara Channel Basin Velocity Model | cvmhsbcbn | 1.6G
 CVMHSMBN | CVMH Santa Maria Basin Velocity Model | cvmhsmbn | 1.6G
 CVMHSTBN | CVMH Salton Trough Basin Velocity Model | cvmhstbn | 2.5G
 Modified Hadley Kanamori 1D  | Southern California regional 1D model based on Hadley-Kanamori model | 1d | 8K
