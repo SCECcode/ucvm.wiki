@@ -63,6 +63,8 @@ Researchers that use the UCVM software should cite the primary UCVM software ref
 ### Vs30 Model Taper
 * Zhifeng Hu, Kim B Olsen, Steven M Day, Calibration of the near-surface seismic structure in the SCEC community velocity model version 4, Geophysical Journal International, Volume 230, Issue 3, September 2022, Pages 2183–2198, https://doi.org/10.1093/gji/ggac175
 
+* Te‐Yang Yeh, Kim B. Olsen; Fault Damage Zone Effects on Ground Motions during the 2019  7.1 Ridgecrest, California, Earthquake. Bulletin of the Seismological Society of America 2023;; 113 (4): 1724–1738. doi: https://doi.org/10.1785/0120220249
+
 ### Topography-based Vs30 Model
 * Wald, D. J., and T. I. Allen (2007), Topographic slope as a proxy for seismic site conditions and amplification, Bull. Seism. Soc. Am., 97 (5), 1379-1395, doi:10.1785/0120060267.
 
