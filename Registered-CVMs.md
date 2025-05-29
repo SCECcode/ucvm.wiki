@@ -5,12 +5,16 @@ UCVM users need to know the velocity model of interest, and then the abbreviatio
 
 Model Name | Description | UCVM Abbreviation |Size
 -----------|-------------|-------------------|-----
+San Jacinto Fault Zone  | xxx | sjfz | 12M
+UW San Francisco Bay | Tomographic inversion for crustal structure in SF bay region| uwsfbcvm | 864K
+Lin-Thurber  | 3D tomographic model of northern California | uwlinca | 700K
+CANVAS     | An adjoint waveform tomography model of California and Nevada | canvas | 39M
 CVM-H      | Southern California Velocity Model developed by Harvard Structural Geology Group with optional geotechnical layer | cvmh | 1.6G
 CVM-S4     | Southern California Velocity Model developed by SCEC, Caltech, USGS Group with geotechnical layer | cvms | 326M
 CVM-S4.26  | Tomography improved version of CVM-S4 with no geotechnical layer but has an optional Ely-Jordan GTL | cvms5 | 1.2G
 CVM-S4.26.M01 | CVM-S4.26 with added geotechnical layer | cvmsi | 1.6G
 USGS Bay Area | USGS developed San Francisco and Central California velocity model | cencal | 17M
-CCA06 | Central California Area Velocity Model at iteration 6 with an optional Ely-Jordan GTL | cca | 9.2G
+CCA06 | Central California Area Velocity Model at iteration 6 with an optional Ely-Jordan GTL | cca | 1.1G
 CS17.3 | CyberShake Study 17.3 Central California Velocity Model with an optional Ely-Jordan GTL | cs173 | 72G
 CS17.3-H | CyberShake Study 17.3 Central California Velocity Model integrated with Harvard group's Santa Maria and San Joaquin Basin Models with an optional Ely-Jordan GTL | cs173h | 72G
 Albacore | Albacore Southern California off-shore Velocity Model | albacore | 2.3M

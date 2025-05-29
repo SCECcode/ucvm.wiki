@@ -3,19 +3,20 @@
 ## Overview of Installation Options
 Users have serveral options for accessing the UCVM software. UCVM was developed to support seismic simulations run on high-performance computing systems, so it is designed to compile and run on Linux-based computers. Before installing UCVM, please be aware that there are several ways to get access to UCVM without installing the software on your own Linux computer. Below, we outline several of the options:
 
-1. [SCEC Community Model Viewer (preliminary version):](http://moho.scec.org/UCVM_web/web/viewer.php) This site provides a web-based interface which can be used to query UCVM velocity models, without installing UCVM. A key advantange of this approach is that no UCVM software installation required. 
+1. [SCEC Community Velocity Model Explorer](http://moho.scec.org/cvm-explorer) This site provides a web-based interface which can be used to query UCVM velocity models, without installing UCVM. A key advantange of this approach is that no UCVM software installation required. 
 
-2. [UCVM Docker Images:](https://github.com/sceccode/ucvm_docker) Users can run UCVM in Docker on thier laptop, even if their laptop runs a non-Linux operating system including Mac OS and Windows. After installing free Docker software on most computers (e.g. Linux, MacOS, Windows), users can run an UCVM Docker image in a terminal window on their computer. Instructions for using the ucvm_docker images can be found in the ucvm_docker repository listed above.
+2. [UCVM Docker Images](https://github.com/sceccode/ucvm_docker) Users can run UCVM in Docker on their laptop, even if their laptop runs a non-Linux operating system including Mac OS and Windows. After installing free Docker software on most computers (e.g. Linux, MacOS, Windows), users can run an UCVM Docker image in a terminal window on their computer. Instructions for using the ucvm_docker images can be found in the ucvm_docker repository listed above.
 
-3. [UCVM souce code](https://github.com/sceccode/ucvm.git) Install UCVM on Linux system Advanced users that want to install many of the UCVM models, or that want to run large parallel queries of the CVM models, should install the UCVM software on a Linux system. UCVM software is developed on [USC Center for Advanced Research Computing (CARC)](https://carc.usc.edu/) Linux cluster which provide MPI libraries. The UCVM software framework has several MPI-based executables. These parallel extensions use MPI to signicantly speed-up the extraction of material properties from California velocity models. These UCVM mpi-based executables are built using the automake system if the required MPI libraries are found in the installation computing environment. To build and run UCVM on Linux clusters, users should retrieve UCVM source code from Github and compile it on a Linux-type system using GNU compilers.
+3. [UCVM source code](https://github.com/sceccode/ucvm.git) Advanced users that want to install many of the UCVM models, or that want to run large parallel queries of the CVM models, should install the UCVM software on a Linux system. UCVM software is developed on [USC Center for Advanced Research Computing (CARC)](https://carc.usc.edu/) Linux cluster which provide MPI libraries. The UCVM software framework has several MPI-based executables. These parallel extensions use MPI to signicantly speed-up the extraction of material properties from installed velocity models. These UCVM mpi-based executables are built using the automake system if the required MPI libraries are found in the installation computing environment. To build and run UCVM on Linux clusters, users should retrieve UCVM source code from Github and compile it on a Linux-type system using GNU compilers.
 
 ## Considerations before Building Docker from Source code
-* UCVM users may find the [UCVM Webviewer](http://moho.scec.org/UCVM_web/web/viewer.php) easier to use than building UCVM from source code. UCVM Docker images can also be used for moderate UCVM queries, without requiring an installation of UCVM from source code. And UCVM Docker images run on Mac, Windows, and Linux systems. However, large parallel mesh extractions on supercomputer will require users to compile and run on systems with recent Linux and GNU Compilers.
+* UCVM users may find the [UCVM explorer](http://moho.scec.org/cvm-explorer) easier to use than building UCVM from source code. UCVM Docker images can also be used for moderate UCVM queries, without requiring an installation of UCVM from source code. And UCVM Docker images run on Mac, Windows, and Linux systems. However, large parallel mesh extractions on supercomputer will require users to compile and run on systems with recent Linux and GNU Compilers.
 
 ## Required Software Stack
-The UCVM Software framework integrates a wide range of scientific software including software written in C, FORTRAN, and Python. This repository contains the core UCVM software which is primarily written in C. During the UCVM compile and installation process for UCVM, it retrieves the community velocity models selected by the user during installation. The required velocity model souce code and data files are retrieved from cloud storage during UCVM installation.
+The UCVM Software framework integrates a wide range of scientific software including software written in C, FORTRAN, and Python. This repository contains the core UCVM software which is primarily written in C. During the UCVM compile and installation process for UCVM, it retrieves the community velocity models selected by the user during installation. The required velocity model source code and data files are retrieved from backend storage at CARC during UCVM installation.
 
-UCVM is developed for computers that use recent Linux distributions with automake and GNU compilers. It uses GNU automake, C and Fortran compilers, and Python 3.8.  Since UCVM is to build large simulation meshes on supercomputers, SCEC uses the USC Center for Advanced Research Computing (CARC) Linux cluster, based on CentOS as our primary UCVM software develoment environment. It may be possible to build and run UCVM in other computing environments, like MacOS, but we currently support only Linux distributions with specific compiler and software versions.
+UCVM is developed for computers that use recent Linux distributions with automake and GNU compilers. It uses GNU automake, C and Fortran compilers, and Python 3.  Since UCVM is to build large simulation meshes on supercomputers, SCEC uses the USC Center for Advanced Research Computing (CARC) Linux cluster, based on CentOS as our primary UCVM software develoment environment. It is possible to build and run UCVM in other computing environments, like MacOS, but we officially support only Linux distributions with specific compiler and software versions.
+
 * Linux operating system (e.g. Centos-8) x86_64-linux
 * vi or emacs or nano - Text Editors
 * Automake, Autoconf build tools for Linux
@@ -23,9 +24,16 @@ UCVM is developed for computers that use recent Linux distributions with automak
 * GNU gcc/gfortran compilers version 8.3+
 * Python 3.8 (Anaconda 4.10.0 (64-bit))
 
-External Libraries Installed by UCVM:
-* Euclid Etree library: http://www.cs.cmu.edu/~euclid/ (provided during installation)
-* Proj.5 projection library: http://trac.osgeo.org/proj/ (provided during installation)
+External Libraries Installed by UCVM (provided during installation): 
+* Euclid Etree library: http://www.cs.cmu.edu/~euclid
+* PROJ 8.1.1 projection library: http://trac.osgeo.org/proj
+* FFTW 3.3.3 
+* NetCDF 4.9.2
+* HDF5-1.10.9
+* OpenSSL-3.0.8
+* Tiff-4.5.0
+* sqlite-autoconf-3400100
+* Curl-7.87.0
 
 Optional Software for building MPI binaries:
 * openmpi 4.0.2

@@ -15,15 +15,15 @@ One major change in UCVM v25.7 is the adaptation of PROJ 8.1.1. As the result, s
 
 1. This UCVM github repository is for the [UCVM core package](https://github.com/SCECcode/ucvm.git) that provides the UCVM query interface.
 
-2. The velocity models are managed in their own github repositories 
+2. These velocity models are managed in their own github repositories 
 * [CVM-S4](https://github.com/SCECcode/cvms) 
 * [CVM-S4.26](https://github.com/SCECcode/cvms5) 
 * [CVM-S4.26.M01](https://github.com/SCECcode/cvmsi)
 * [CVM-H v15.1.1](https://github.com/SCECcode/cvmh) 
 * [CVM-H v15.1.1 Basins](https://github.com/SCECcode/cvmhbn)
-  [CVM-H Inner Borderland Basin], [CVM-H LA Basin], [CVM-H Ridge Basin], 
-  [CVM-H Salton Trough Basin], [CVM-H San Bernardino Basin], [CVM-H San Gabriel Basin],
-  [CVM-H Santa Barbara Channel Basin], [CVM-H Santa Maria Basin], [CVM-H Ventura Basin]
+  (CVM-H Inner Borderland Basin, CVM-H LA Basin, CVM-H Ridge Basin, 
+  CVM-H Salton Trough Basin, CVM-H San Bernardino Basin, CVM-H San Gabriel Basin,
+  CVM-H Santa Barbara Channel Basin, CVM-H Santa Maria Basin, CVM-H Ventura Basin)
 * [ALBACORE](https://github.com/SCECcode/albacore)
 * [CANVAS](https://github.com/SCECcode/canvas)
 * [CCA](https://github.com/SCECcode/cca)
