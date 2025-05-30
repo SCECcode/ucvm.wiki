@@ -13,7 +13,7 @@ One major change in UCVM v25.7 is the adaptation of PROJ 8.1.1. As the result, s
 
 ## Collection of repositories in UCVM ecosystem
 
-1. This UCVM github repository is for the [UCVM core package](https://github.com/SCECcode/ucvm.git) that provides the UCVM query interface.
+1. This UCVM github repository is for the [UCVM core package](https://github.com/SCECcode/ucvm.git) that provides the UCVM command line interfaces and linkable APIs.
 
 2. These velocity models are managed in their own github repositories 
 * [CVM-S4](https://github.com/SCECcode/cvms) 
@@ -38,9 +38,9 @@ One major change in UCVM v25.7 is the adaptation of PROJ 8.1.1. As the result, s
 * [UW San Francisco Bay](https://github.com/SCECcode/uwsfbcvm)
 * [Wasatch Front Utah](https://github.com/SCECcode/wfcvm)
 
-3. UCVM plotting scripts are located in the [UCVM plotting package](https://github.com/SCECcode/ucvm_plotting) github repository.
+3. UCVM matplotlib-based plotting scripts are located in the [UCVM plotting package](https://github.com/SCECcode/ucvm_plotting) github repository. These scripts currently use Python 3.
 
-4. Scripts for retrieving and running UCVM Docker images are located in the [UCVM Docker repository](https://github.com/SCECcode/ucvm_docker) github repository.
+4. Scripts for retrieving and running UCVM Docker images are located in the [UCVM Docker repository](https://github.com/SCECcode/ucvm_docker) github repository. 
 
 ## Documentation
 UCVM is distributed as open-source scientific software. It can be installed compiled and run on most Linux-based computer systems if the system includes software development tools including Python, C, and Fortran compilers, and other software tools.
