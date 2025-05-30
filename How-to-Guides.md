@@ -10,7 +10,7 @@ There are several ways to get access to UCVM. Below, we outline several of the o
 
 3. [UCVM source code](https://github.com/sceccode/ucvm.git) The UCVM core source code distribution is written primarily in C-language. Advanced users building large simulation meshes, wanting to install many of the UCVM models, or wanting to run large parallel queries of the CVM models, should install the UCVM software on a Linux system.  The UCVM software framework has several MPI-based executables. These parallel extensions use MPI to signicantly speed-up the extraction of material properties from installed velocity models. These UCVM mpi-based executables are built using the automake system if the required MPI libraries are found in the installation computing environment. To build and run UCVM on Linux clusters, users should retrieve UCVM source code from Github and compile it on a Linux-type system using GNU compilers.
 
-## Considerations before Building Docker from Source code
+## Considerations before Building UCVM from Source code
 
 * UCVM users may find the [UCVM explorer](http://moho.scec.org/cvm-explorer) easier to use than building UCVM from source code. UCVM Docker images can also be used for moderate UCVM queries, without requiring an installation of UCVM from source code. And UCVM Docker images run on Mac, Windows, and Linux systems. However, large parallel mesh extractions on supercomputer will require users to compile and run on systems with recent Linux and GNU Compilers.
 
