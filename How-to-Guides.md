@@ -26,7 +26,7 @@ UCVM is developed for computers that use recent Linux distributions with automak
 * vi or emacs or nano - Text Editors
 * Automake, Autoconf build tools for Linux
 * Git client
-* GNU gcc/gfortran compilers version 8.3+
+* GNU gcc/gfortran compilers version 10+
 * Python 3.8 (Anaconda 4.10.0 (64-bit))
 
 External Libraries Installed by UCVM (provided during installation): 
@@ -45,46 +45,67 @@ Optional Software for building MPI binaries:
 
 ## Required Software Stack
 USC Discovery system, where UCVM is developed, uses a module load system. We have tested the UCVM distribution using the following modules. This is a known working configuration. Other combinations may work, also, but they have not been systematically tested.
-$ module -t list
 <pre>
-(base) [maechlin@discovery1 ucvm]$ module -t list
-gcc/8.3.0
-openmpi/4.0.2
-pmix/3.1.3
+$ module -t list
+usc/13.3.0
+gcc/13.3.0
+python/3.11.9
+openmpi/5.0.5
+pmix/5.0.2
+libxml2/2.10.3
+perl/5.38.2
+git/2.45.2
+openblas/0.3.28
+libtool/2.4.7
 </pre>
 
-## Velocity Models Registered in UCVM v22.7
+## Velocity Models Registered in UCVM v25.7
 
 The following California velocity models packages are included as part of a standard UCVM installation. Each of these models can be downloaded during the installation process:
-* SCEC CVM-S4.26: 'cvms5':'1.2G'
-* SCEC CCA06: 'cca':'9.2G':[Tomography improved Central California model from CVM-S4 and USGS Cencal starting models.]
-* SCEC CVM-S4: 'cvms':'326M'
-* SCEC CVM-S4.26.M01: 'cvmsi':'1.6G'
-* USGS BayArea Velocity Model 0.8.3: 'cencal':'21G'
-* SCEC CVM-H v15.1: 'cvmh':'1.6G'
-* ALBACORE: 'albacore':'2.3M':[Albacore Offshore southern California model]
-* Coachela Valley: 'cvlsu':'7M'
-* Imperial Valley: 'ivlsu':'3.1M'
-* Wasatch Front Utah: 'wfcvm':'50M'
 
-CVM-H v22.7 release introduces a new approach in which basin models are release individually. In the past, most UCVM velocity models were regional models that included both basin structures, and deeper properties. The release of CVM-H basins individually is a step towards the development of component-based regional velocity models that are constructured from components such as basin and background models. These CVM-H basin models are identifical material properties, in their values and resolution, as the basin models in CVM-H v15.2, but the basins are provided as standalone models. UCVM currently support combining these basin models with other UCVM models through a tiling process. In this process, the models are combined, but no smoothing is done between the models.
-* CVM-H LA Basin : 'cvmhlabn': '1.6G'
-* CVM-H San Gabriel Basin : 'cvmhsgbn': '1.4G'
-* CVM-H Ventura Basin : 'cvmhvbn': '1.5G'
-* CVM-H Inner Borderland Basin : 'cvmhibbn': '2.1G'
-* CVM-H Ridge Basin : 'cvmhrbn': '1.4G'
-* CVM-H Salton Trough Basin : 'cvmhstbn': '2.5G'
-* CVM-H Santa Bernardino Basin : 'cvmhsbbn': '1.3G'
-* CVM-H Santa Barbara Channel Basin : 'cvmhsbcbn': '1.6G'
-* CVM-H Santa Maria Basin : 'cvmhsmbn': '1.6G'
+* SCEC CVM-S4: 'cvms'
+* SCEC CVM-S4.26: 'cvms5'
+* SCEC CVM-S4.26.M01: 'cvmsi'
+* SCEC CVM-H v15.1: 'cvmh'
+* ALBACORE: 'albacore': [Albacore Offshore jouthern California model]
+* CANVAS: 'canvas'
+* SCEC CCA06: 'cca': [Tomography improved Central California model from CVM-S4 and USGS Cencal starting models.]
+* CS173 : 'cs173'
+* CS173h : 'cs173h'
+* CS248: 'cs248'
+* USGS San Francisco Bay: 'sfcvm'
+* San Jacinto Fault Zone: 'sjfz'
+* Coachela Valley: 'cvlsu'
+* Imperial Valley: 'ivlsu'
+* UW Statewide: 'uwlinca'
+* UW San Francico Bay: 'uwsfbcvm'
+* Wasatch Front Utah: 'wfcvm'
 
-Two 1D models are defined in the ucvm codebase:
-* Southern California 1D Velocity Model - A modified Hadley-Kanamori 1D model
-* Southern California Northridge Region 1D Velocity Model - A 1D model developed by R. Graves for use in LA region simulations
+* Deprecated: USGS BayArea Velocity Model 0.8.3: 'cencal' 
+
+The CVM-H basins are released separately as component-based regional velocity models that are constructured from components such as basin and background models. These CVM-H basin models are identifical material properties, in their values and resolution, as the basin models in CVM-H v15.2, but the basins are provided as standalone models. UCVM currently support combining these basin models with other UCVM models through a tiling process. In this process, the models are combined, but no smoothing is done between the models.
+
+* CVM-H LA Basin : 'cvmhlabn'
+* CVM-H San Gabriel Basin : 'cvmhsgbn'
+* CVM-H Ventura Basin : 'cvmhvbn'
+* CVM-H Inner Borderland Basin : 'cvmhibbn'
+* CVM-H Ridge Basin : 'cvmhrbn'
+* CVM-H Salton Trough Basin : 'cvmhstbn'
+* CVM-H Santa Bernardino Basin : 'cvmhsbbn'
+* CVM-H Santa Barbara Channel Basin : 'cvmhsbcbn'
+* CVM-H Santa Maria Basin : 'cvmhsmbn'
+
+Three 1D models are defined in the ucvm codebase:
+* Southern California 1D Velocity Model: '1d': A modified Hadley-Kanamori 1D model
+* Southern California Northridge Region 1D Velocity Model: 'bbp1d': A 1D model developed by R. Graves for use in LA region simulations
+* SFCVM Sierra Foothills 1D Velocity Model : 'sf1d': 1D model developed for Cybershake 24 
 
 Previous releases of UCVM provided two "tiled" models that were created and used for CyberShake simulations. These models are no longer included in the standard UCVM distribution and are available only on request. These are very large models that have been preserved to support analysis and reproducibility of previous SCEC CyberShake results. Unless you are analyzing CyberShake results, it is unlikely you will want to use these models.
-* SCEC CS17.3: 'cs173':'72G' [CyberShake Central California - 2017](https://strike.scec.org/scecpedia/CyberShake_Study_17.3#Velocity_Models)
-* SCEC CS17.3H: 'cs173h':'72G'[CyberShake Central Califorina w/ Harvard San Joaquin and Santa Maria Basins](https://strike.scec.org/scecpedia/UCVMC_CS17.3-H_plots)
+* SCEC CS17.3: 'cs173' [CyberShake Central California - 2017](https://strike.scec.org/scecpedia/CyberShake_Study_17.3#Velocity_Models)
+* SCEC CS17.3H: [CyberShake Central Califorina w/ Harvard San Joaquin and Santa Maria Basins](https://strike.scec.org/scecpedia/UCVMC_CS17.3-H_plots)
+* SCEC CS248: [CyberShake Northen California w/SFCVM, cca and sf1d velocity models_
+](https://strike.scec.org/scecpedia/UCVMC_CS17.3-H_plots)
+
 
 ## Standard UCVM installation requires the following considerations:
 UCVM installation from source code on a Linux computer requires two directories: 

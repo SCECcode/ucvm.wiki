@@ -34,9 +34,12 @@ One major change in UCVM v25.7 is the adaptation of PROJ 8.1.1. As the result, s
 * [San Jacinto Fault Zone](https://github.com/SCECcode/sjfz)
 * [SSIP Coachella Valley](https://github.com/SCECcode/cvlsu)
 * [SSIP Imperial Valley](https://github.com/SCECcode/ivlsu)
-* [UW Lin Thurber](https://github.com/SCECcode/uwlinca)
+* [UW Statewide](https://github.com/SCECcode/uwlinca)
 * [UW San Francisco Bay](https://github.com/SCECcode/uwsfbcvm)
 * [Wasatch Front Utah](https://github.com/SCECcode/wfcvm)
+
+Incompatiable with newer software stack
+* [Cencal](https://github.com/SCECcode/cencal)
 
 3. UCVM matplotlib-based plotting scripts are located in the [UCVM plotting package](https://github.com/SCECcode/ucvm_plotting) github repository. These scripts currently use Python 3.
 
