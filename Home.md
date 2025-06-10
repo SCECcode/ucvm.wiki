@@ -9,7 +9,7 @@ The Unified Community Velocity Model (UCVM) software framework is a collection o
 
 ## Changes in UCVM v25.7
 
-One major change in UCVM v25.7 is the adaptation of PROJ 8.1.1. As the result, some of the accompany CVM model code is not backward compatiable to earlier version.
+One major change in UCVM v25.7 is the adoptation of PROJ 8.1.1. As the result, some of the accompany CVM model code is not backward compatiable to earlier version.
 
 ## Collection of repositories in UCVM ecosystem
 
