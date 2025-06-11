@@ -98,13 +98,16 @@ The CVM-H basins are released separately as component-based regional velocity mo
 Three 1D models are defined in the ucvm codebase:
 * Southern California 1D Velocity Model: '1d': A modified Hadley-Kanamori 1D model
 * Southern California Northridge Region 1D Velocity Model: 'bbp1d': A 1D model developed by R. Graves for use in LA region simulations
-* SFCVM Sierra Foothills 1D Velocity Model : 'sf1d': 1D model developed for Cybershake 24 
+* SFCVM Sierra Foothills 1D Velocity Model : 'sf1d': 1D model developed for Cybershake 24.8 
 
-Previous releases of UCVM provided two "tiled" models that were created and used for CyberShake simulations. These models are no longer included in the standard UCVM distribution and are available only on request. These are very large models that have been preserved to support analysis and reproducibility of previous SCEC CyberShake results. Unless you are analyzing CyberShake results, it is unlikely you will want to use these models.
-* SCEC CS17.3: 'cs173' [CyberShake Central California - 2017](https://strike.scec.org/scecpedia/CyberShake_Study_17.3#Velocity_Models)
-* SCEC CS17.3H: [CyberShake Central Califorina w/ Harvard San Joaquin and Santa Maria Basins](https://strike.scec.org/scecpedia/UCVMC_CS17.3-H_plots)
-* SCEC CS248: [CyberShake Northen California w/SFCVM, cca and sf1d velocity models_
-](https://strike.scec.org/scecpedia/UCVMC_CS17.3-H_plots)
+Previous releases of UCVM provided several "tiled" models that were created and used for CyberShake simulations.  
+These are very large models that have been preserved to support analysis and reproducibility of previous SCEC 
+CyberShake results. Unless you are analyzing CyberShake results, it is unlikely you will want to use these models.
+These models are available on request.
+
+* SCEC CS17.3 [CyberShake Central California - 2017](https://strike.scec.org/scecpedia/CyberShake_Study_17.3#Velocity_Models)
+* SCEC CS17.3H [CyberShake Central Califorina w/ Harvard San Joaquin and Santa Maria Basins](https://strike.scec.org/scecpedia/UCVMC_CS17.3-H_plots)
+* SCEC CS248 [CyberShake Northen California w/SFCVM, cca and sf1d velocity models](https://strike.scec.org/scecpedia/UCVMC_CS17.3-H_plots)
 
 
 ## Standard UCVM installation requires the following considerations:
