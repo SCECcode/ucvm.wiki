@@ -196,8 +196,8 @@ git clone https://github.com/SCECCode/ucvm.git
 3. Set the environment variables for UCVM_SRC_PATH and UCVM_INSTALL_PATH
 <pre>
 (for bash)
-export UCVM_SRC_PATH=YOUR_SOURCE_DIRECTORY/ucvm 
-export UCVM_INSTALL_PATH=YOUR_INSTALLATION_DIRECTORY
+%export UCVM_SRC_PATH=YOUR_SOURCE_DIRECTORY/ucvm 
+%export UCVM_INSTALL_PATH=YOUR_INSTALLATION_DIRECTORY
 </pre>
 
 4. Move to the UCVM/largefiles subdirectory, the user will run:
@@ -368,7 +368,7 @@ The UCVM installation script creates a script in the "YOUR_UCVM_INSTALL_PATH/con
 script will set the required PATH, and LD_LIBRARY environment variables needed by UCVM.
 <pre>
 (bash)
-source YOUR_UCVM_INSTALL_PATH/conf/setup_env.sh
+%source YOUR_UCVM_INSTALL_PATH/conf/setup_env.sh
 </pre>
 
 Users could also edit their .bashrc and call this script automatically when they run a process, or when they log into 
