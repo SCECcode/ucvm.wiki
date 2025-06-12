@@ -4,7 +4,9 @@
 
 There are several ways to get access to UCVM. Below, we outline several of the options:
 
-1. [SCEC Community Velocity Model Explorer](http://moho.scec.org/cvm-explorer)  CVM explorer provides a web-based interface which can be used to access UCVM velocity models. A key advantange of this approach is that no UCVM software installation required. Good for moderate number of query points using the map-based interactive interface and for producing and visualize various downloadable 2D and 1D plots .  
+1. [SCEC Community Velocity Model Explorer](http://moho.scec.org/cvm-explorer)  CVM explorer 
+provides a web-based interface which can be used to access UCVM velocity models. A key advantange
+of this approach is that no UCVM software installation required. Good for moderate number of query points using the map-based interactive interface and for producing and visualize various downloadable 2D and 1D plots .  
 
 2. [UCVM Docker Images](https://github.com/sceccode/ucvm_docker)  Users can run UCVM in Docker on their laptop, even if their laptop runs a non-Linux operating system including Mac OS and Windows. After installing free Docker software on most computers (e.g. Linux, MacOS, Windows), users can run an UCVM Docker image in a terminal window on their computer. Instructions for using the ucvm_docker images can be found in the ucvm_docker repository listed above. Good for small to moderate number of query commands and for users who are comfortable running command line programs in a terminal window.
 
@@ -134,13 +136,20 @@ The basic steps to building the application are:
 git clone https://github.com/SCECCode/ucvm.git
 </pre>
 
-3. Move to the UCVM/largefiles subdirectory, the user will run:
+3. Set the environment variables for UCVM_SRC_PATH and UCVM_INSTALL_PATH
+<pre>
+(for bash)
+export UCVM_SRC_PATH=YOUR_SOURCE_DIRECTORY/ucvm 
+export UCVM_INSTALL_PATH=YOUR_INSTALLATION_DIRECTORY
+</pre>
+
+4. Move to the UCVM/largefiles subdirectory, the user will run:
 <pre>
 ./get_largefiles.py
 </pre>
 This script runs in a terminal window and asks user which large file is to be retrieved. In this example, the user downloads all available models. We recommend the user selects only the velocity models of interest to minimize storage and installation time.
 <pre>
-(base) [maechlin@discovery1 largefiles]$ ./get_largefiles.py 
+Getting largefiles for UCVM version: 25.7
 Running in ./largefiles source directory. 
 This script will download and install ucvm.e, ucvm_utah.e and several other files.
 Due to the size of the files, this download could take minutes to hours to complete.
@@ -148,7 +157,7 @@ Due to the size of the files, this download could take minutes to hours to compl
 Would you like to download cvms5, will need 1.2G?
 Enter yes or no: yes
 
-Would you like to download cca, will need 9.2G?
+Would you like to download cca, will need 1.1G?
 Enter yes or no: yes
 
 Would you like to download cvms, will need 326M?
@@ -156,174 +165,62 @@ Enter yes or no: yes
 
 Would you like to download cvmsi, will need 1.6G?
 Enter yes or no: yes
-
-Would you like to download cencal, will need 21G?
-Enter yes or no: yes
-
-Would you like to download cvmh, will need 1.6G?
-Enter yes or no: yes
-
-Would you like to download albacore, will need 2.3M?
-Enter yes or no: yes
-
-Would you like to download cvlsu, will need 7.0M?
-Enter yes or no: yes
-
-Would you like to download ivlsu, will need 3.1M?
-Enter yes or no: yes
-
-Would you like to download wfcvm, will need 50M?
-Enter yes or no: yes
-
-Would you like to download cvmhlabn, will need 1.5G?
-Enter yes or no: yes
-
-Would you like to download cvmhsgbn, will need 1.5G?
-Enter yes or no: yes
-
-Would you like to download cvmhvbn, will need 1.5G?
-Enter yes or no: yes
-
-Would you like to download cvmhibbn, will need 1.5G?
-Enter yes or no: yes
-
-Would you like to download cvmhrbn, will need 1.5G?
-Enter yes or no: yes
-
-Would you like to download cvmhstbn, will need 1.5G?
-Enter yes or no: yes
-
-Would you like to download cvmhsbbn, will need 1.5G?
-Enter yes or no: yes
-
-Would you like to download cvmhsbcbn, will need 1.5G?
-Enter yes or no: yes
-
-Would you like to download cvmhsmbn, will need 1.5G?
-Enter yes or no: yes
-
+....
 </pre>
 
 
 After the user responds to these questions, the window will display the message below when all requested large files are downloaded:
 <pre>
-...
-Installing files in: /project/scec_608/maechlin/ucvm227_src/ucvm/largefiles
-Retrieving:  proj-5
-Finished downloading:  proj-5
+....
+Installing files in: /var/www/html/UCVM_rel/model/UCVM/largefiles
+Retrieving:  sfcvm/dependencies
+nFinished downloading:  sfcvm/dependencies
 Retrieving:  fftw
 Finished downloading:  fftw
 Retrieving:  euclid3
 Finished downloading:  euclid3
+Retrieving:  hdf5
+Finished downloading:  hdf5
+Retrieving:  openssl
+Finished downloading:  openssl
+Retrieving:  tiff
+Finished downloading:  tiff
+Retrieving:  sqlite
+Finished downloading:  sqlite
+Retrieving:  curl
+Finished downloading:  curl
+Retrieving:  proj
+Finished downloading:  proj
+Retrieving:  proj/share/proj
+Finished downloading:  proj/share/proj
 Retrieving:  cvms5.tar.gz
 Finished downloading:  cvms5.tar.gz
 Retrieving:  cca.tar.gz
 Finished downloading:  cca.tar.gz
-Retrieving:  cvms.tar.gz
-Finished downloading:  cvms.tar.gz
-Retrieving:  cvmsi.tar.gz
-Finished downloading:  cvmsi.tar.gz
-Retrieving:  cencal.tar.gz
-Finished downloading:  cencal.tar.gz
-Retrieving:  cvmh.tar.gz
-Finished downloading:  cvmh.tar.gz
-Retrieving:  albacore.tar.gz
-Finished downloading:  albacore.tar.gz
-Retrieving:  cvlsu.tar.gz
-Finished downloading:  cvlsu.tar.gz
-Retrieving:  ivlsu.tar.gz
-Finished downloading:  ivlsu.tar.gz
-Retrieving:  wfcvm.tar.gz
-Finished downloading:  wfcvm.tar.gz
-Retrieving:  cvmhlabn.tar.gz
-Finished downloading:  cvmhlabn.tar.gz
-Retrieving:  cvmhsgbn.tar.gz
-Finished downloading:  cvmhsgbn.tar.gz
-Retrieving:  cvmhvbn.tar.gz
-Finished downloading:  cvmhvbn.tar.gz
-Retrieving:  cvmhibbn.tar.gz
-Finished downloading:  cvmhibbn.tar.gz
-Retrieving:  cvmhrbn.tar.gz
-Finished downloading:  cvmhrbn.tar.gz
-Retrieving:  cvmhstbn.tar.gz
-Finished downloading:  cvmhstbn.tar.gz
-Retrieving:  cvmhsbbn.tar.gz
-Finished downloading:  cvmhsbbn.tar.gz
-Retrieving:  cvmhsbcbn.tar.gz
-Finished downloading:  cvmhsbcbn.tar.gz
-Retrieving:  cvmhsmbn.tar.gz
-Finished downloading:  cvmhsmbn.tar.gz
-Retrieving:  ucvm.e
-Finished downloading:  ucvm.e
-Retrieving:  ucvm_utah.e
-Finished downloading:  ucvm_utah.e
+....
 Retrieving:  test-grid-lib-1d.ref
 Finished downloading:  test-grid-lib-1d.ref
 Completed all required downloads to build the UCVM programs.
 </pre>
 
-4. To check that the downloaded files are intact, the user will run:
+5. To check that the downloaded files are intact, the user will run:
 <pre>
 ./check_largefiles_md5.py
 </pre>
 The script will display a message similar to below. If the script reports and errors, please re-download that file, and try again. If you get repeated errors, please contact us for help.
 <pre>
-(base) [maechlin@discovery1 largefiles]$ ./check_largefiles_md5.py 
-Checking largefiles for UCVM version: 22.7
+Checking largefiles for UCVM version: 25.7
 Checking file: cvms5.tar.gz
 File: cvms5.tar.gz OK
 Checking file: cca.tar.gz
 File: cca.tar.gz OK
-Checking file: cvms.tar.gz
-File: cvms.tar.gz OK
-Checking file: cvmsi.tar.gz
-File: cvmsi.tar.gz OK
-Checking file: cencal.tar.gz
-File: cencal.tar.gz OK
-Checking file: cvmh.tar.gz
-File: cvmh.tar.gz OK
-Checking file: albacore.tar.gz
-File: albacore.tar.gz OK
-Checking file: cvlsu.tar.gz
-File: cvlsu.tar.gz OK
-Checking file: ivlsu.tar.gz
-File: ivlsu.tar.gz OK
-Checking file: wfcvm.tar.gz
-File: wfcvm.tar.gz OK
-Checking file: cvmhlabn.tar.gz
-File: cvmhlabn.tar.gz OK
-Checking file: cvmhsgbn.tar.gz
-File: cvmhsgbn.tar.gz OK
-Checking file: cvmhvbn.tar.gz
-File: cvmhvbn.tar.gz OK
-Checking file: cvmhibbn.tar.gz
-File: cvmhibbn.tar.gz OK
-Checking file: cvmhrbn.tar.gz
-File: cvmhrbn.tar.gz OK
-Checking file: cvmhstbn.tar.gz
-File: cvmhstbn.tar.gz OK
-Checking file: cvmhsbbn.tar.gz
-File: cvmhsbbn.tar.gz OK
-Checking file: cvmhsbcbn.tar.gz
-File: cvmhsbcbn.tar.gz OK
-Checking file: cvmhsmbn.tar.gz
-File: cvmhsmbn.tar.gz OK
-Checking file: proj-5.0.0.tar.gz
-File: proj-5.0.0.tar.gz OK
-Checking file: fftw-3.3.3.tar.gz
-File: fftw-3.3.3.tar.gz OK
-Checking file: euclid3-1.3.tar.gz
-File: euclid3-1.3.tar.gz OK
-Checking file: ucvm.e
-File: ucvm.e OK
-Checking file: ucvm_utah.e
-File: ucvm_utah.e OK
-Checking file: test-grid-lib-1d.ref
+....
 File: test-grid-lib-1d.ref OK
-Checked 25 UCVM large files with: 25 OK, and: 0 errors
+Checked 37 UCVM large files with: 37 OK, and: 0 errors
 </pre>
 
-5. Still in the UCVM/largefiles subdirectory, to move the largefiles to the required directories for installation, the user will run:
+6. Still in the UCVM/largefiles subdirectory, to move the largefiles to the required 
+directories for installation, the user will run:
 <pre>
 ./stage_largefiles.py
 </pre>
@@ -334,19 +231,19 @@ The script will display the message below:
 All required library and model files staged in UCVM work directories.
 </pre>
 
-6. Move back to the UCVM source directory and run:
+7. Move back to the UCVM source directory and run:
 <pre>
 ./ucvm_setup.py
 </pre>
 
-7. It will ask you questions about the installation directory, and which retrieved models you wish to install. The default installation is to install all the models. The installation script will try to create the specified installation directory. The specified directory does not need to exist.
-
+8. It will ask you questions about the installation directory, and which retrieved 
+models you wish to install. The default installation is to install all the models.
+The installation script will try to create the specified installation directory. 
+The specified directory does not need to exist.
 <pre>
 
-(base) [maechlin@discovery1 ucvm]$ ./ucvm_setup.py 
-
-UCVM 22.7.0 Installation
-Copyright (C) 2022 University of Southern California. All rights reserved.
+UCVM 25.7.0 Installation
+Copyright (C) 2025 University of Southern California. All rights reserved.
 Using local setup.list and system.list ....
 Now check system specific conditions.
 System_data - k:  h2ologin
@@ -358,74 +255,27 @@ Please answer the following questions to install UCVM.
 Note that this install and build process may take up to an hour depending on your
 computer speed.
 Where would you like UCVM to be installed?
-(Default: /home1/maechlin/ucvm-22.7.0)
-Enter path or blank to use the default path: /project/scec_608/maechlin/ucvm227
+Enter path or blank to use the default path: YOUR_UCVM_INSTALL_PATH
 
 Would you like to install CVM-S4.26?
-Enter yes or no: yes
-
-Would you like to install CCA?
-Enter yes or no: yes
-
-Would you like to install CVM-S4?
-Enter yes or no: yes
-
-Would you like to install CVM-S4.26.M01?
-Enter yes or no: yes
-
-Would you like to install CenCalVM?
-Enter yes or no: yes
-
-Would you like to install CVM-H?
-Enter yes or no: yes
-
-Would you like to install ALBACORE?
-Enter yes or no: yes
-
-Would you like to install COACHELLA?
-Enter yes or no: yes
-
-Would you like to install IMPERIAL?
-Enter yes or no: yes
-
-Would you like to install WFCVM?
-Enter yes or no: yes
-
-Would you like to install CVMHLABN?
-Enter yes or no: yes
-
-Would you like to install CVMHSGBN?
-Enter yes or no: yes
-
-Would you like to install CVMHVBN?
-Enter yes or no: yes
-
-Would you like to install CVMHIBBN?
-Enter yes or no: yes
-
-Would you like to install CVMHRBN?
-Enter yes or no: yes
-
-Would you like to install CVMHSTBN?
-Enter yes or no: yes
-
-Would you like to install CVMHSBBN?
-Enter yes or no: yes
-
-Would you like to install CVMHSBCBN?
-Enter yes or no: yes
-
-Would you like to install CVMHSMBN?
-Enter yes or no: yes
+Enter yes or no: 
+....
+You have indicated that you would like to install
+CVM-S4.26 ...
 
 You have indicated that you would like to install
-CVM-S4.26, CCA, CVM-S4, CVM-S4.26.M01, CenCalVM, CVM-H, ALBACORE, COACHELLA, IMPERIAL, WFCVM, CVMHLABN, CVMHSGBN, CVMHVBN, CVMHIBBN, CVMHRBN, CVMHSTBN, CVMHSBBN, CVMHSBCBN, and CVMHSMBN
+FFTW, Euclid3, HDF5, OpenSSL, TIFF, Sqlite, Curl, and Proj
+
+Now setting up the required UCVM libraries...
 </pre>
 
-8. The automake tools will run, configure, make, install, which will build the system, and install it in the installation directory. The config, make, install process takes about 10 minutes.
+8. The automake tools will run, configure, make, install, which will build the system, 
+and install it in the installation directory. The config, make, install process may take sometime
+depending on how many models are selected.
 
 When the script completes successfully, it will display the following instructions:
 
+XXX
 <pre>
 Installing UCVM software...
 
