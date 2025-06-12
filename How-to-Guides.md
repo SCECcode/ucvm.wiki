@@ -329,83 +329,65 @@ FFTW, Euclid3, HDF5, OpenSSL, TIFF, Sqlite, Curl, and Proj
 Now setting up the required UCVM libraries...
 </pre>
 
-8. The automake tools will run, configure, make, install, which will build the system, 
+9. The automake tools will run, configure, make, install, which will build the system, 
 and install it in the installation directory. The config, make, install process may take sometime
 depending on how many models are selected.
 
 When the script completes successfully, it will display the following instructions:
-
-XXX
 <pre>
 Installing UCVM software...
 
 Running aclocal
+  ==> command used.. aclocal_-I_./m4
 
 Running automake
+  ==> command used.. automake_--add-missing_--force-missing
 
 Running autoconf
+  ==> command used.. autoconf
 
 Running ./configure for UCVM
+  ==> command used.. ./configure_--enable-silent-rules_--with-fftw-include-path=/var/www/html/UCVM_rel/web/model/UCVM_TARGET/lib/fftw/include_--with-fftw-lib-path=/var/www/html/UCVM_rel/web/model/UCVM_TARGET/lib/fftw/lib_--with-etree-include-path=/var/www/html/UCVM_rel/web/model/UCVM_TARGET/lib/euclid3/include_--with-etree-lib-path=/var/www/html/UCVM_rel/web/model/UCVM_TARGET/lib/euclid3/lib_--with-hdf5-include-path=/var/www/html/UCVM_rel/web/model/UCVM_TARGET/lib/hdf5/include_--with-hdf5-lib-path=/var/www ...
+
 
 Making UCVM
+  ==> command used.. make_clean
+  ==> command used.. make
 
 Installing UCVM
+  ==> command used.. make_install
 
-....
 Done installing UCVM!
-
-Thank you for installing UCVM.
-Now edit your ~/.bashrc file to call /project/scec_608/maechlin/ucvm227/conf/ucvm_env.sh 
-
-   source /project/scec_608/maechlin/ucvm227/conf/ucvm_env.sh 
-
-This will set the required UCVM environment variables.
-Then log out, and log in, move to tests directory, and run the tests
-
-   $ cd /project/scec_608/maechlin/ucvm227/tests 
-   $ ./run-testing 
-
-This will run the UCVM unit and acceptance tests. If all tests pass, 
-UCVM is correctly installed and ready to use on your computer.
-To try out ucvm, once the tests pass, run an example query.
-
-   $ ucvm_query -f /project/scec_608/maechlin/ucvm227/conf/ucvm.conf -m cvms < /project/scec_608/maechlin/ucvm227/tests/inputs/test_latlons.txt
-
-You will then see the following output:
-
-Using Geo Depth coordinates as default mode.
- -118.0000    34.0000      0.000    280.896    390.000       cvms    696.491    213.000   1974.976       none      0.000      0.000      0.000      crust    696.491    213.000   1974.976
- -118.0000    34.0000     50.000    280.896    390.000       cvms   1669.540    548.000   2128.620       none      0.000      0.000      0.000      crust   1669.540    548.000   2128.620
- -118.0000    34.0000    100.000    280.896    390.000       cvms   1683.174    603.470   2130.773       none      0.000      0.000      0.000      crust   1683.174    603.470   2130.773
--118.0000    34.0000    500.000    280.896    390.000       cvms   3097.562   1656.495   2354.105       none      0.000      0.000      0.000      crust   3097.562   1656.495   2354.105
- -118.0000    34.0000   1000.000    280.896    390.000       cvms   3660.809   2056.628   2443.042       none      0.000      0.000      0.000      crust   3660.809   2056.628   2443.042
+....
 
 Installation complete. Installation log file saved at ./setup_log.sh
-
 </pre>
 
 ## Setting Environment Variables
-The UCVM installation script creates a script in the "<ucvm_install_dir>/conf/setup_env.sh". When run, this script will set the required PATH, and LD_LIBRARY environment variables needed by UCVM.
-
-Users should edit their .bashrc and call this script automatically when they run a process, or they log into their account.
-
+The UCVM installation script creates a script in the "YOUR_UCVM_INSTALL_PATH/conf/setup_env.sh". When run, this 
+script will set the required PATH, and LD_LIBRARY environment variables needed by UCVM.
 <pre>
-% cd ~
-% vi .bashrc
-</pre>
-An example of this in a working .bashrc looks like this
-<pre>
-source /project/scec_608/maechlin/ucvm227/conf/setup_env.sh
+(bash)
+source YOUR_UCVM_INSTALL_PATH/conf/setup_env.sh
 </pre>
 
-Now, log out and log back in to setup the required UCVM environment variables. The move to the UCVM installation directory and run the tests script to confirm 
+Users could also edit their .bashrc and call this script automatically when they run a process, or when they log into 
+their account.
+
+Add follow line to your ~/.bashrc
+
 <pre>
-% cd /project/scec_608/maechlin/ucvm227/tests
+source YOUR_UCVM_INSTALL_PATH/conf/setup_env.sh
+</pre>
+
+Now, log out and log back in to setup the required UCVM environment variables. Move to the UCVM installation 
+directory and run the tests script to confirm 
+<pre>
+% cd YOUR_UCVM_INSTALL_PATH/tests
 % ./run-testing
 </pre>
 
 <pre>
-(base) [maechlin@discovery1 tests]$ ./run-testing 
 Test: UCVM lib initialization
 PASS
 Test: UCVM lib add model 1D
@@ -420,34 +402,9 @@ Test: UCVM lib setparam querymode geo-elev 1D
 PASS
 Test: UCVM lib model version 1D
 PASS
-Test: UCVM lib add model USGS CenCal
-PASS
-Test: UCVM lib add model SCEC CVM-H
-PASS
-Test: UCVM lib add model SCEC CVM-S
-PASS
-Test: UCVM lib add model SCEC CVM-SI
-PASS
-Test: UCVM lib add model IVLSU
-PASS
-Test: UCVM lib add model CVLSU
-PASS
-Test: UCVM lib add model WFCVM
-PASS
-Test: UCVM lib add model ALBACORE
-PASS
 Test: UCVM lib add model CVMS5
 PASS
-Test: UCVM lib add model CCA
-PASS
-Test: UCVM lib add model CS173
-WARNING: Could not load model into memory. Reading the model from the
-hard disk may result in slow performance.
-PASS
-Test: UCVM lib add model CS173H
-WARNING: Could not load model into memory. Reading the model from the
-hard disk may result in slow performance.
-PASS
+....
 Test: ucvm library 1d model w/ large grid
 PASS
 Runnning test test_ssh_generate
@@ -456,53 +413,21 @@ Runnning test test_vs30_query
 [SUCCESS]
 Running examples_api query_1d_gtl
 [SUCCESS]
-Running examples_programs_basin z2500 basin_query_cvmh
+Running examples_programs_ucvm ucvm_query_cvms5
 [SUCCESS]
-Running examples_programs_basin z1000 basin_query_cvmh
+Running examples_programs_ucvm ucvm_query_cvms5_c
 [SUCCESS]
-Running examples_programs_basin basin_query_mpi_cvms5
+Running examples_programs_ucvm2mesh ucvm2mesh_cvms5
 [SUCCESS]
-Running examples_programs_basin basin_query_mpi_complete_cencal_cvms
+Running examples_programs_surface ucvm2surface_cvms5
 [SUCCESS]
-Running examples_programs_basin basin_query_mpi_cencal_cvms
-[SUCCESS]
-Running examples_programs_basin basin_query_mpi_complete_cencal_cvms5
-[SUCCESS]
-Running examples_programs_basin basin_query_mpi_complete_cencal_cvmsi
-[SUCCESS]
-Running examples_programs_basin basin_query_mpi_cencal_cvmsi
-[SUCCESS]
-Running examples_programs_ucvm ucvm_query_cvmh
-[SUCCESS]
-Running examples_programs_ucvm ucvm_query_cvlsu
-[SUCCESS]
-Running examples_programs_ucvm ucvm_query_ivlsu
-[SUCCESS]
-Running examples_programs_ucvm ucvm_query_wfcvm
-[SUCCESS]
-Running examples_programs_ucvm ucvm_query_albacore
-[SUCCESS]
-Running examples_programs_ucvm ucvm_query_cencal_cvms5
-[SUCCESS]
-Running examples_programs_ucvm ucvm_query_cencal_cvms
-[SUCCESS]
-Running examples_programs_ucvm2etree ucvm2etree_cvmh
-[SUCCESS]
-Running examples_programs_ucvm2mesh ucvm2mesh_cvmh
-[SUCCESS]
-Running examples_programs_mesh ucvm2mesh_mpi_cvmh
-[SUCCESS]
-Running examples_programs_mesh ucvm2mesh_mpi_cvmsi
-[SUCCESS]
-Running examples_programs_mesh ucvm2mesh_mpi_layer_cvmsi
-[SUCCESS]
-Running examples_programs_mesh ucvm2mesh_mpi_layer_cvms
+Running examples_programs_surface ucvm2surface_cvms5_c
 [SUCCESS]
 </pre>
 
 Once the tests pass, ucvm is ready to run an example query.
 
-As an example:
+As an cvms example:
 <pre>
 % ucvm_query -f ./conf/ucvm.conf -m cvms < ./tests/inputs/test_latlons.txt
 </pre>
@@ -519,62 +444,24 @@ Using Geo Depth coordinates as default mode.
 </pre>
 
 ## Removing ucvm source directory
-The UCVM installation processes uses both a UCVM_SRC directory, and an UCVM_INSTALL directory. Once installed, users can save space on their computer by removing the UCVM_SRC directory. 
+The UCVM installation processes uses both a UCVM_SRC directory, and an UCVM_INSTALL directory. 
+Once installed, users can save space on their computer by removing the UCVM_SRC directory. 
 
-Advanced users that are modifying the UCVM source code should keep the source directory, where they can modify and recompile the code.
-
-### ucvm_setup.py messages
-As the ucvm_setup.py script, it prints user instructions to the screen. These can be hard to read or capture while the script is running. These two messages are information messages. If the user follows the installation process as described, these messages can be ignored and UCVM will still be usable. These messages are potentially relevant for  advanced users that want to make use of libraries used by UCVM that installed during UCVM process. These message are shown below:
-
-The following message in associated with the fast-courier transfer library the UCVM installs and uses:
-<pre>
-----------------------------------------------------------------------
-Libraries have been installed in:
-   /home/scec-00/maechlin/t1/lib/fftw/lib
-
-If you ever happen to want to link against installed libraries
-in a given directory, LIBDIR, you must either use libtool, and
-specify the full pathname of the library, or use the `-LLIBDIR'
-flag during linking and do at least one of the following:
-   - add LIBDIR to the `LD_LIBRARY_PATH' environment variable
-     during execution
-   - add LIBDIR to the `LD_RUN_PATH' environment variable
-     during linking
-   - use the `-Wl,-rpath -Wl,LIBDIR' linker flag
-   - have your system administrator add LIBDIR to `/etc/ld.so.conf'
-
-See any operating system documentation about shared libraries for
-more information, such as the ld(1) and ld.so(8) manual pages.
-----------------------------------------------------------------------
-</pre>
-
-The following message is associated with the USGS Bay Area model which is installed as port of the UCVM platform. 
-<pre>
-----------------------------------------------------------------------
-Libraries have been installed in:
-   /home/scec-00/maechlin/t1/model/cencal/lib
-
-If you ever happen to want to link against installed libraries
-in a given directory, LIBDIR, you must either use libtool, and
-specify the full pathname of the library, or use the `-LLIBDIR'
-flag during linking and do at least one of the following:
-   - add LIBDIR to the `LD_LIBRARY_PATH' environment variable
-     during execution
-   - add LIBDIR to the `LD_RUN_PATH' environment variable
-     during linking
-   - use the `-Wl,-rpath -Wl,LIBDIR' linker flag
-   - have your system administrator add LIBDIR to `/etc/ld.so.conf'
-
-See any operating system documentation about shared libraries for
-more information, such as the ld(1) and ld.so(8) manual pages.
-----------------------------------------------------------------------
-</pre>
+Advanced users that are modifying the UCVM source code should keep the source directory, where 
+they can modify and recompile the code.
 
 ### Confirm UCVM MPI utilities (optional)
 UCVM contains MPI codes for building large meshes and for retrieving basin depths
-using parallel codes and  You can confirm the MPI utilities were correctly built and installed using examples in examples/programs. They are designed to run on USC's hpc cluster.
+using parallel codes and  You can confirm the MPI utilities were correctly built and
+installed using examples in examples/programs. They are designed to run on USC's 
+hpc cluster.
 
-First look in the UCVM executable directory. You should see programs with the _mpi extension. If these do not exist, then the required MPI libraries where not found when the executables were built. These MPI libraries are discovered automatically by the automake programs. In many cases, you can adjust your computing environments (e.g. in many HPC environments you can use "load modules" commands) to make these MPI libraries available. The MPI codes you should expect include the following:
+First look in the UCVM executable directory. You should see programs with the _mpi
+extension. If these do not exist, then the required MPI libraries where not found 
+when the executables were built. These MPI libraries are discovered automatically 
+by the automake programs. In many cases, you can adjust your computing environments 
+(e.g. in many HPC environments you can use "load modules" commands) to make these MPI
+libraries available. The MPI codes you should expect include the following:
 
 * basin_query_mpi
 * basin_query_mpi_complete
@@ -585,4 +472,6 @@ First look in the UCVM executable directory. You should see programs with the _m
 * ucvm2etree_sort_MPI
 * vs30_query_mpi
 
-Assuming these executables exist in the ucvm/bin directory, then you can run simple MPI examples including the following:
+Assuming these executables exist in the ucvm/bin directory, then you can run simple 
+MPI examples including the following:
+
