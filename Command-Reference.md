@@ -1,7 +1,7 @@
 ## Information required in Basic UCVM Query
 The basic UCVM interface is an command line executable called 
 * ucvm_query  
-* e.g. $ ucvm_query -f /app/ucvm/conf/ucvm.conf -m cvmh -l 33.84007,-117.95683,0.0
+* e.g. $ ucvm_query -f $UCVM_INSTALL_PATH/conf/ucvm.conf -m cvmh -l 33.84007,-117.95683,0.0
 
 The input parameters to this query include:
 * Path to the location of UCVM configuraiton file (called ucvm.conf)
@@ -28,7 +28,7 @@ Detailed descriptions of the UCVM return parameters are listed in this UCVM para
 ## Example commmand line ucvm_query
 An example of a ucvm_query call in which the query point is included on the command line. For command line queries, the order of the coordinates is lat, long, depth separated by commas.
 <pre>
-[ucvm@78ed8ac784b5 target]$ ucvm_query -f /app/ucvm/conf/ucvm.conf -m cvmh -l 33.84007,-117.95683,0.0
+[ucvm@78ed8ac784b5 target]$ ucvm_query -f $UCVM_INSTALL_PATH/conf/ucvm.conf -m cvmh -l 33.84007,-117.95683,0.0
 Using Geo Depth coordinates as default mode.
  -117.9568    33.8401      0.000     34.438    293.500       cvmh   1238.170    120.690   1450.659       none      0.000      0.000      0.000      crust   1238.170    120.690   1450.659
 </pre>
@@ -46,7 +46,7 @@ A more common usage is to create a text file with a series of lon lat depth poin
 
 The user can invoke basic ucvm_query, specifying CVM-S4 (as cvms):
 <pre>
--bash-4.2$ ucvm_query -f /app/ucvm/conf/ucvm.conf -m cvms < test_lonlats.txt
+-bash-4.2$ ucvm_query -f $UCVM_INSTALL_PATH/conf/ucvm.conf -m cvms < test_lonlats.txt
 Using Geo Depth coordinates as default mode.
  -118.0000    34.0000      0.000    281.668    468.400       cvms    696.491    213.000   1974.976       none      0.000      0.000      0.000      crust    696.491    213.000   1974.976
  -118.0000    34.0000     50.000    281.668    468.400       cvms   1669.540    548.000   2128.620       none      0.000      0.000      0.000      crust   1669.540    548.000   2128.620

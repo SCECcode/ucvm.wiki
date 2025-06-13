@@ -1,72 +1,147 @@
 ## Model Names and Abbreviations
-CVM names and naming conventions within UCVM can be confusing, largely because the CVM model names and abbreviations have changed during UCVM development, and there is not consistent use throughout the software and documentation. 
+CVM names and naming conventions within UCVM can be confusing, largely because the CVM 
+model names and abbreviations have changed during UCVM development, and there is not 
+consistent use throughout the software and documentation. 
 
-UCVM users need to know the velocity model of interest, and then the abbreviation that UCVM uses to refer to the CVM of interest. The following tables briefly describes the standard CVM models available through UCVM, and the abbreviation used by the UCVM software to refer to each model. 
+UCVM users need to know the velocity model of interest, and then the abbreviation that 
+UCVM uses to refer to the CVM of interest. The following tables briefly describes the
+standard CVM models available through UCVM, and the abbreviation used by the UCVM 
+software to refer to each model. 
 
-UCVM is designed to present a standard interface to a variety of veloicty models. The fact that the models have quite different characteristics may introduce unexpected results for some applications. In the sections below, we try to describe unique characteristics of the each velocity model, to help users avoid mis-interpreting results from UCVM.
+UCVM is designed to present a standard interface to a variety of veloicty models. 
+The fact that the models have quite different characteristics may introduce unexpected
+results for some applications. In the sections below, we try to describe unique 
+characteristics of the each velocity model, to help users avoid mis-interpreting 
+results from UCVM.
 
 ### UCVM Model Coverage Regions in KML Format
 A KML file that can display the UCVM model regions is avialable here:
 * [UCVM v22.7.0 Coverage Regions KML File](https://g-c662a6.a78b8.36fe.data.globus.org/ucvm/v22_7/UCVM_Coverage_Regions_v22_7.kml)
+* [XXX UCVM v25.7.0 Coverage Regions KML File](https://g-c662a6.a78b8.36fe.data.globus.org/ucvm/v25_7/UCVM_Coverage_Regions_v25_7.kml)
 
 ## Differences Between UCVM Models
-The velocity models registered into UCVM have been developed independently and they differ in many respects. UCVM tries to provide a standard interface to these models, which may facilitate comparisons between them. However, often detailed information about how the original models are defined and constructed is required to properly interpret the information provided by them.
+The velocity models registered into UCVM have been developed independently and they 
+differ in many respects. UCVM tries to provide a standard interface to these models, 
+which may facilitate comparisons between them. However, often detailed information 
+about how the original models are defined and constructed is required to properly 
+interpret the information provided by them.
 
-The details about each model are typically provided in the associated peer reviewed publication. A list of these publications is given in the UCVM README. The following section identifies issues that should be considered when interpretting a model and the properties returned by UCVM.
+The details about each model are typically provided in the associated peer reviewed 
+publication. A list of these publications is given in the UCVM README. The following
+section identifies issues that should be considered when interpretting a model and 
+the properties returned by UCVM.
 
 1. Is the original model defined as a flat model, or does it include topography?
-2. What are the model volume dimensions, including the depth of the model. Does the model include a default background model, or does it return no data, when queried outside its defined region.
-3. What material properties (e.g. Vp, Vs, density) were determined by the developers, and which properties are scaled from the original properties.
-4. Is the model defined for a solid volume, or does it leave information undefined in parts of its defined volume?
-5. Does the model have its own query interface, and if so, does the original interface provide information that is not returned by the UCVM standard query interface.
-6. Is it reasonable to modify the surface properties of the model with a Vs30-based geotechnical layer algorithm, like the Ely/Jordan GTL method implemented in UCVM?
-7. Does the model have an optional Geotechnical layer, to restore low Vs values near the surface. If so, at what depth does the model merge the GTL values with the main model.
+2. What are the model volume dimensions, including the depth of the model. Does the 
+model include a default background model, or does it return no data, when queried 
+outside its defined region.
+3. What material properties (e.g. Vp, Vs, density) were determined by the developers,
+and which properties are scaled from the original properties.
+4. Is the model defined for a solid volume, or does it leave information undefined in 
+parts of its defined volume?
+5. Does the model have its own query interface, and if so, does the original interface
+provide information that is not returned by the UCVM standard query interface.
+6. Is it reasonable to modify the surface properties of the model with a Vs30-based 
+geotechnical layer algorithm, like the Ely/Jordan GTL method implemented in UCVM?
+7. Does the model have an optional Geotechnical layer, to restore low Vs values near 
+the surface. If so, at what depth does the model merge the GTL values with the main model.
 8. If the model is defined on a discritized mesh, are the returned values interpolated?
 9. Are the material properties interpolated, or returned without interpolation?
 
-Details about models are provided in their associated papers, and in the sections below. Additional model specific descriptions are included in the [[GTL-Testing]] part of this wiki, which include test plots that show specific test queries to determine how specific models behave through using various UCVM query options.
+Details about models are provided in their associated papers, and in the sections below. 
+Additional model specific descriptions are included in the [[GTL-Testing]] part of this wiki,
+which include test plots that show specific test queries to determine how specific models 
+behave through using various UCVM query options.
 
-If you have cannot find the answers to these questions about specific UCVM models, please contact us at software@scec.org and we will try to help answer questions about speficic UCVM models, based on our experience working with the models registered into UCVM.
+If you have cannot find the answers to these questions about specific UCVM models, please
+contact us at software@scec.org and we will try to help answer questions about speficic 
+UCVM models, based on our experience working with the models registered into UCVM.
 
 ## Removing or Adding Elevation
-UCVM provides query by elevation and query by depth options. Query by depth is the default, and depth is a positive number below ground level. Query by elevation is relative to mean sea level, with positive above sea level and negative below sea level.
+UCVM provides query by elevation and query by depth options. Query by depth is the default,
+and depth is a positive number below ground level. Query by elevation is relative to 
+mean sea level, with positive above sea level and negative below sea level.
 
-Digital elevations models are used to support the query by elevation capabilities. UCVM has an embedded digital elevation model (DEM) that is uses to determine the elevation of any given lat,lon. This include bathemetry information for off-shore points. In some case, including CVM-H, the CVM-H basins, Cencal, Imperial, and Coachella models, they provide their own digital elevation model. There can be slight differences between the UCVM DEM and the native DEM. This can lead to small discrpencies for queries returned by UCVM and the native model query interface.
+Digital elevations models are used to support the query by elevation capabilities. UCVM
+has an embedded digital elevation model (DEM) that is uses to determine the elevation of 
+any given lat,lon. This include bathemetry information for off-shore points. In some case,
+including CVM-H, the CVM-H basins, Cencal, Imperial, and Coachella models, they provide 
+their own digital elevation model. There can be slight differences between the UCVM DEM
+and the native DEM. This can lead to small discrpencies for queries returned by UCVM and 
+the native model query interface.
 
-ALBACORE model is unusual in that it defines the model with elevation on land, but queries off-shore are relative to sea level.
+ALBACORE model is unusual in that it defines the model with elevation on land, but queries 
+off-shore are relative to sea level.
 
-Models with query by elevation will typically return Vs=0 for regions that are below sea level, but above ground level, indicating that the query is in water.
+Models with query by elevation will typically return Vs=0 for regions that are below sea level,
+but above ground level, indicating that the query is in water.
 
 ## Model Configuration files
-UCVM defines a configuration file for each registered model. The model configuration files are collected in the installation directory in UCVM/model/model_abbreviation/model_name.conf (e.g. UCVM/model/1d/1d.conf)
+UCVM defines a configuration file for each registered model. The model configuration files
+are collected in the installation directory in UCVM/model/model_abbreviation/model_name.conf
+(e.g. UCVM/model/1d/1d.conf)
 
-Users can examine these .conf files to determine basic information about a model. In most cases, these model configuration files are static, and should not be modified by the user. In a few cases, such as bbp1d.conf file, there are user configuration options in the bbp1d.conf file (specifically a flag to specify whether the model should be delivered with interpolation).
+Users can examine these .conf files to determine basic information about a model. In most cases,
+these model configuration files are static, and should not be modified by the user. In a few cases,
+such as bbp1d.conf file, there are user configuration options in the bbp1d.conf file (specifically
+a flag to specify whether the model should be delivered with interpolation).
 
-The parameters that can be set in the ucvm.conf and in the model specific model.conf files typically include whether the model will including a Ely/Jordan GTL and whether the model will include a default background model. 
+The parameters that can be set in the ucvm.conf and in the model specific model.conf files 
+typically include whether the model will including a Ely/Jordan GTL and whether the model will
+include a default background model. 
 
-The Ely/Jordan GTL can be added by modifying the model.conf file, or on the ucvm_query command line. These two methods of adding the GTL are equivalent. The depth at which the Vs30 values are merged into the models Vp and Vs values is dependent on the model. In some modeles, like CVM-H, the default merge depth is 350 meters. For other models including CCA, and CVMS5, these models are coarser, so the merge depth is 500m. Please note that the rho values are modified by the Ely/Jordan method, but they are not merged into the native model values smoothly. The Ely/Jordan values are just replaced by the original values at the merge depth.
+The Ely/Jordan GTL can be added by modifying the model.conf file, or on the ucvm_query command
+line. These two methods of adding the GTL are equivalent. The depth at which the Vs30 values 
+are merged into the models Vp and Vs values is dependent on the model. In some modeles, like 
+CVM-H, the default merge depth is 350 meters. For other models including CCA, and CVMS5, these 
+models are coarser, so the merge depth is 500m. Please note that the rho values are modified by
+the Ely/Jordan method, but they are not merged into the native model values smoothly. The 
+Ely/Jordan values are just replaced by the original values at the merge depth.
 
 
 ## CVM-H
-Southern California Velocity Model developed by Harvard Structural Geology Group with optional geotechnical layer (abbr:cvmh)[1.6G]. This is the most recent version of a southern California velocity model developed by the Harvard structural geology group. More information about the CVM-H velocity model is available on a SCEC Website:
+Southern California Velocity Model developed by Harvard Structural Geology Group with optional
+geotechnical layer (abbr:cvmh)[1.6G]. This is the most recent version of a southern California 
+velocity model developed by the Harvard structural geology group. More information about the 
+CVM-H velocity model is available on a SCEC Website:
 [SCEC Community Velocity Model - Harvard Website](https://scec.usc.edu/scecpedia/CVM-H)
 
-CVM-H has its own digital elevation model and it was designed to query by elevation. The UCVM interface provides query by depth capabilities for this model.
+CVM-H has its own digital elevation model and it was designed to query by elevation. The UCVM
+interface provides query by depth capabilities for this model.
 
-CVM-H model properties are returned without interpolation. This means the vertical resolution of the model can be seen in vertical profiles are stair step-shaped changes in the Vs, Vp, and rho properties. 
+CVM-H model properties are returned without interpolation. This means the vertical resolution
+of the model can be seen in vertical profiles are stair step-shaped changes in the Vs, Vp, and
+rho properties. 
 
-CVM-H default configuration is to provide no geotechnical layer, and no background model. These can be added by modifying the CVM-H parameters in the ucvm.conf file. If a GTL is added, it applies a Vs30 GTL and smooths it with the underlying CVM-H properties at 350m.
+CVM-H default configuration is to provide no geotechnical layer, and no background model. 
+These can be added by modifying the CVM-H parameters in the ucvm.conf file. If a GTL is added,
+it applies a Vs30 GTL and smooths it with the underlying CVM-H properties at 350m.
 
 ## CVM-S4
-Southern California Velocity Model developed by SCEC, Caltech, USGS Group with geotechnical layer (abbr:cvms)[326Mb]. This is the best available version of the rule-based SCEC southern California velocity model. SCEC produced several iteration of this model from about 1995-2004. The later version are considered improvements on previous versions of the SCEC CVM models, so this replaces earlier version. The version available through UCVM contains all available code fixes that have been added to the model since its release in 2004.
+Southern California Velocity Model developed by SCEC, Caltech, USGS Group with geotechnical 
+layer (abbr:cvms)[326Mb]. This is the best available version of the rule-based SCEC southern 
+California velocity model. SCEC produced several iteration of this model from about 1995-2004.
+The later version are considered improvements on previous versions of the SCEC CVM models, so 
+this replaces earlier version. The version available through UCVM contains all available code 
+fixes that have been added to the model since its release in 2004.
 
-This models provides two regions that define a geotechnical layer (GTL), the return low Vs values, in the top 350m. These are polygon regions, as shown in the coverage maps, that provide GTL information Los Angeles region and in the Salton Sea area.
+This models provides two regions that define a geotechnical layer (GTL), the return low Vs 
+values, in the top 350m. These are polygon regions, as shown in the coverage maps, that provide 
+GTL information Los Angeles region and in the Salton Sea area.
 
 More information about the SCEC CVM-S4 is available on a SCEC Website at:
 [SCEC CVM-S4 Website](http://scec.usc.edu/scecpedia/CVM-S4)
 
 ## CVM-S4.26
-Tomography improved version of CVM-S4 with no geotechnical layer but has an optional Ely-Jordan GTL (abbr:cvms5) [1.2G]. This is a tomography improved model of the CVM-S4 model. The tomography was performed on a 500m x 500m x 500m resolution mesh for the full region. The results are delivered on this fairly low resolution mesh, with linear interpolation used to determine material properties between mesh points. The tomography used a minimum Vs value for the region at about 900m/s, so this model does not deliver any low (or realistic) Vs values, when the GTL flag is set gtl = off. When the flag is set gtl = on, UCVM will add the Ely-Jordan Vs30-based GTL into the top 500 meters which provide velocities down to half the Vs30 values for each point, which may be 150m/s in some areas.
+Tomography improved version of CVM-S4 with no geotechnical layer but has an optional 
+Ely-Jordan GTL (abbr:cvms5) [1.2G]. This is a tomography improved model of the CVM-S4 model.
+The tomography was performed on a 500m x 500m x 500m resolution mesh for the full region. 
+The results are delivered on this fairly low resolution mesh, with linear interpolation used 
+to determine material properties between mesh points. The tomography used a minimum Vs value 
+for the region at about 900m/s, so this model does not deliver any low (or realistic) Vs 
+values, when the GTL flag is set gtl = off. When the flag is set gtl = on, UCVM will add the 
+Ely-Jordan Vs30-based GTL into the top 500 meters which provide velocities down to half the 
+Vs30 values for each point, which may be 150m/s in some areas.
 
 <pre>
 # UTM Zone
@@ -107,14 +182,32 @@ top_left_corner_n               = 4241072.1151732076
 </pre>
 
 ## CVM-S4.26.M01
-CVM-S4.26 with added geotechnical layer (abbr:cvmsi)[1.6Gb]. This is a version of the CVM-S4.26 model that combines the tomography improved CVM-S4.26 model with some elements of the CVM-S rule-based geotechnical layer in the top 350m. This provides more realistic low Vs values often wanted in 3D ground motion simulations in the Los Angeles Region. The algorithm used to combine the tomography mesh, and the geotechnical layer are defined the UCVM site.
+CVM-S4.26 with added geotechnical layer (abbr:cvmsi)[1.6Gb]. This is a version of the 
+CVM-S4.26 model that combines the tomography improved CVM-S4.26 model with some elements 
+of the CVM-S rule-based geotechnical layer in the top 350m. This provides more realistic 
+low Vs values often wanted in 3D ground motion simulations in the Los Angeles Region. The
+algorithm used to combine the tomography mesh, and the geotechnical layer are defined the
+UCVM site.
 
 ## USGS Bay Area Model
-USGS developed San Francisco and Central California velocity model (abbr:cencal) [17Mb]. Cencal v08.3.0. Cencal is The USGS 3-D Geologic and Seismic Velocity Models of the San Francisco Bay region. This model provide a three-dimensional view of the geologic structure and physical properties of the region down to a depth of 45 km (28 miles). Construction of this 3D Bay Area model was a joint effort of the USGS Earthquake Hazards Program and the USGS National Cooperative Geologic Mapping Program.
+USGS developed San Francisco and Central California velocity model (abbr:cencal) [17Mb].
+Cencal v08.3.0. Cencal is The USGS 3-D Geologic and Seismic Velocity Models of the 
+San Francisco Bay region. This model provide a three-dimensional view of the geologic 
+structure and physical properties of the region down to a depth of 45 km (28 miles). 
+Construction of this 3D Bay Area model was a joint effort of the USGS Earthquake Hazards 
+Program and the USGS National Cooperative Geologic Mapping Program.
 
-Computational research has shown that the 3-D structure of the earth has a significant impact on how strongly an earthquake is felt at different locations and on the duration of the shaking. Because seismic waves propagate through different rock types with differing speeds that depend on the rock properties, the waves can be reflected and refracted as they travel through various rock types. These effects need to be understood in order to predict the shaking in future large earthquakes.
+Computational research has shown that the 3-D structure of the earth has a significant 
+impact on how strongly an earthquake is felt at different locations and on the duration of
+the shaking. Because seismic waves propagate through different rock types with differing 
+speeds that depend on the rock properties, the waves can be reflected and refracted as they
+travel through various rock types. These effects need to be understood in order to predict
+the shaking in future large earthquakes.
 
-The Cencal 3-D models combine 100 years of surface geologic mapping by the USGS, the California Geological Survey, and many other institutions together with decades of research into the seismic properties of the rocks in the Bay Area. Traditional two-dimensional geologic maps show only the distribution of rock units at Earth's surface.
+The Cencal 3-D models combine 100 years of surface geologic mapping by the USGS, the 
+California Geological Survey, and many other institutions together with decades of research
+into the seismic properties of the rocks in the Bay Area. Traditional two-dimensional 
+geologic maps show only the distribution of rock units at Earth's surface.
 
 The Cencal Seismic Velocity Model is defined in two files, formatted as etrees.
 
@@ -122,7 +215,9 @@ The Cencal Seismic Velocity Model is defined in two files, formatted as etrees.
 This is an Etree database file for inner, fine resolution model covering the San Francisco Bay area
 
 * Regional model USGSBayAreaVMExt-08.3.0.etree.gz(1.1 GB)
-This is an Etree database file for outer, coarser resolution model. The model fits around the detailed model and extends the region covered by the model. If you are only interested in the volume covered by the detailed model, you do not need to download this model.
+This is an Etree database file for outer, coarser resolution model. The model fits around
+the detailed model and extends the region covered by the model. If you are only interested 
+in the volume covered by the detailed model, you do not need to download this model.
 
 * Cencal Coverage Region
 
@@ -147,7 +242,8 @@ NE corner (lon,lat)     -122.562365     39.174505       -123.273199     41.48486
   -6400m > z > -45000m  800m    200m
 </pre>
 
-  Transition from detailed model to extended model. This is a region 3.2km in width surrounding the detailed model. It is part of the extended model.
+  Transition from detailed model to extended model. This is a region 3.2km in width 
+surrounding the detailed model. It is part of the extended model.
 <pre>
   Elevation     Horiz. Resolution       Vertical Resolution (see elevation note)
   z > -3200m    200m    50m
@@ -178,8 +274,13 @@ Azimuths of sides: 53.638, 323.638
 https://earthquake.usgs.gov/data/3dgeologic/
 
 ## CCA06
-Central California Area Velocity Model at iteration 6 with an optional Ely-Jordan GTL (abbr: cca) [9.2Gb]. This is a trilinearly interpolated version of the 6th iteration of Po Chen and En-Jui Lee's full 3D tomographic inversions of the central California region. The inversions were done on a 500m coarse mesh, however the trilinearly interpolation allows this model to be queried at arbitrary precision.
-The GTL flag is default to off. When the flag is set gtl = on, UCVM will add the Ely-Jordan Vs30-based GTL into the top 500 meters.
+Central California Area Velocity Model at iteration 6 with an optional Ely-Jordan 
+GTL (abbr: cca) [9.2Gb]. This is a trilinearly interpolated version of the 6th 
+iteration of Po Chen and En-Jui Lee's full 3D tomographic inversions of the central 
+California region. The inversions were done on a 500m coarse mesh, however the trilinearly
+interpolation allows this model to be queried at arbitrary precision.
+The GTL flag is default to off. When the flag is set gtl = on, UCVM will add the Ely-Jordan 
+Vs30-based GTL into the top 500 meters.
 
 <pre>
 # UTM Zone
@@ -225,7 +326,13 @@ seek_direction = bottom-up
 </pre>
 
 ## CS17.3
-CyberShake Study 17.3 Central California Velocity Model with an optional Ely-Jordan GTL (abbr:cs173) [72Gb]. This model was removed from this release, due to it's large size and limited use, but can be accessed from earlier versions of UCVM. CyperShake Study 17.3 Central California Velocity Model. This is a 175m resolution mesh tiled from CCA06, CenCal, CVM-S4.26-M01 with 10km smoothing on each horizontal interface used in the CyberShake Study 17.3, a Central California Seismic Hazard Model. The GTL flag is default to off. When the flag is set, gtl = on, UCVM will add the Ely-Jordan Vs30-based GTL into the top 175 meters.
+CyberShake Study 17.3 Central California Velocity Model with an optional Ely-Jordan GTL 
+(abbr:cs173) [72Gb]. This model was removed from this release, due to it's large size and 
+limited use, but can be accessed from earlier versions of UCVM. CyperShake Study 17.3 
+Central California Velocity Model. This is a 175m resolution mesh tiled from CCA06, CenCal,
+CVM-S4.26-M01 with 10km smoothing on each horizontal interface used in the CyberShake Study 17.3,
+a Central California Seismic Hazard Model. The GTL flag is default to off. When the flag is set,
+gtl = on, UCVM will add the Ely-Jordan Vs30-based GTL into the top 175 meters.
 
 <pre>
 # UTM Zone
@@ -261,8 +368,13 @@ seek_direction = top-down
 </pre>
 
 ## CS17.3-H
-CyberShake Study 17.3 Central California Velocity Model integrated with Harvard group's Santa Maria and San Joaquin Basin 
-Models with an optional Ely-Jordan GTL (abbr:cs173h) [72Gb]. This model was reemoved from this release, due to it's large size and limited use, but is available from previous version of the software. CyperShake Study 17.3 Central California Velocity Model integrated with Harvard group's Santa Maria and San Joaquin Basin Models. The GTL flag is default to off. When the flag is set, gtl = on, UCVM will add the Ely-Jordan Vs30-based GTL into the top 175 meters.
+CyberShake Study 17.3 Central California Velocity Model integrated with Harvard group's 
+Santa Maria and San Joaquin Basin 
+Models with an optional Ely-Jordan GTL (abbr:cs173h) [72Gb]. This model was reemoved from
+this release, due to it's large size and limited use, but is available from previous version 
+of the software. CyperShake Study 17.3 Central California Velocity Model integrated with 
+Harvard group's Santa Maria and San Joaquin Basin Models. The GTL flag is default to off. 
+When the flag is set, gtl = on, UCVM will add the Ely-Jordan Vs30-based GTL into the top 175 meters.
 
 <pre>
 # UTM Zone
@@ -298,9 +410,14 @@ seek_direction = top-down
 </pre>
 
 ## ALBACORE
-ALBACORE Southern California off-shore Velocity Model (abbr:albacore) [2.3Mb]. The ALBACORE model was developed using off-shore ocean bottom sensors. This model is unique that it is defined as query by depth on shore, but query by elevation off-shore. This means, if you query a point in the ocean, depth 0 is not 0 meters below ground level, but 0 meters below mean sea level. In this case, ALBACORE will return Vs=0 to indicate you are in water.
+ALBACORE Southern California off-shore Velocity Model (abbr:albacore) [2.3Mb]. The ALBACORE 
+model was developed using off-shore ocean bottom sensors. This model is unique that it is
+defined as query by depth on shore, but query by elevation off-shore. This means, if you query a 
+point in the ocean, depth 0 is not 0 meters below ground level, but 0 meters below mean sea 
+level. In this case, ALBACORE will return Vs=0 to indicate you are in water.
 
-In addition, the ALBACORE model coverage region varies by depth. Many UCVM models are defined for a rectangular region, but the horizontal extent of the ALBACORE models varies by depth.
+In addition, the ALBACORE model coverage region varies by depth. Many UCVM models are defined 
+for a rectangular region, but the horizontal extent of the ALBACORE models varies by depth.
 
 ## IVLSU
 SSIP Imperial Valley Velocity Model developed by LSU (abbr:ivlsu) [1Mb]
@@ -312,7 +429,9 @@ SSIP Coachella Valley Velocity Model developed by LSU (abbr:cvlsu) [1Mb]
 Wasatch Front Community Velocity Model(UTAH) (abbr:wfcvm) [50Mb]
 
 ## CVM-H Basin Models
-The CVM-H Basin models are the same resolution and contain the same material properties found in the CVM-H v15.1 model. However, these basin models are delivered as standlalone models so they can be combined with background models more easily.
+The CVM-H Basin models are the same resolution and contain the same material properties found 
+in the CVM-H v15.1 model. However, these basin models are delivered as standlalone models so
+they can be combined with background models more easily.
 
 ### CVMHLABN
 CVMH Los Angeles Basin Velocity Model | cvmhlabn | 1.6G
@@ -342,7 +461,9 @@ CVMH Santa Maria Basin Velocity Model | cvmhsmbn | 1.6G
 CVMH Salton Trough Basin Velocity Model | cvmhstbn | 2.5G
 
 ## Modified Hadley Kanamori 1D
-Southern California regional 1D model based on Hadley-Kanamori model (abbr:1d) [8Kb]. This is the UCVM default background model. It is a modified Hadley-Kanamori 1d model develop for southern California. This model uses linear interpolation between layers.
+Southern California regional 1D model based on Hadley-Kanamori model (abbr:1d) [8Kb].
+This is the UCVM default background model. It is a modified Hadley-Kanamori 1d model
+develop for southern California. This model uses linear interpolation between layers.
 <pre>
     # 1D Velocity Model configuration
     #
@@ -359,13 +480,22 @@ Southern California regional 1D model based on Hadley-Kanamori model (abbr:1d) [
    vp_vals=5.0, 5.5, 6.3, 6.3, 6.4, 6.7, 6.75, 6.8, 7.8
 </pre>
 
-This model definition only gives Vp values. Vs and rho are scaled from this Vp. The rules UCVM uses to produce the Vs, and rho values are giving in the ../src/ucvm/ucvm_model_1d.c files mentioned in this configuration file.
+This model definition only gives Vp values. Vs and rho are scaled from this Vp. The 
+rules UCVM uses to produce the Vs, and rho values are giving in the ../src/ucvm/ucvm_model_1d.c 
+files mentioned in this configuration file.
 
-An table from the original Hadley Kanamori paper, giving the original HK 1D model definition is posted on a SCEC website:
+An table from the original Hadley Kanamori paper, giving the original HK 1D model 
+definition is posted on a SCEC website:
 [Hadley Kanamori 1D model description](http://scec.usc.edu/scecpedia/Hadley-Kanamori)
 
 ## Northridge Region 1D
-Los Angeles Region 1D model used in SCEC Broadband Platform (abbr:bbp1d) [1Kb]. The BBP1D model was originally constructed by R. Graves as a 1d model for the Northridge Region. It was developed by averaging velocity profiles from a series of site around the Los Angeles basin. The resulting model is used in the SCEC Broadband Platform when simulating regional Los Angeles area earthquakes. This model configuration file provides a user specified flag specifying whether linear interpolation is used for material properties between layers. By default, linear interpolation is used.
+Los Angeles Region 1D model used in SCEC Broadband Platform (abbr:bbp1d) [1Kb]. 
+The BBP1D model was originally constructed by R. Graves as a 1d model for the 
+Northridge Region. It was developed by averaging velocity profiles from a series of 
+site around the Los Angeles basin. The resulting model is used in the SCEC Broadband 
+Platform when simulating regional Los Angeles area earthquakes. This model configuration
+file provides a user specified flag specifying whether linear interpolation is used for 
+material properties between layers. By default, linear interpolation is used.
 
 <pre>
 # Northridge Region 1D Velocity Model Configuration
@@ -418,7 +548,13 @@ https://scec.usc.edu/scecpedia/BBP_1D_LA_Basin_Model
 [BBP1D LA Basin 1D Model](https://scec.usc.edu/scecpedia/BBP_1D_LA_Basin_Model)
 
 ### State-wide Topography and Vs30 Model
-To provide query by depth and query by elevation and Vs30 values for all models, UCVM provides a statewide topography and Vs30 model. This is constructed as an etree data structure that stores the topography and vs30 values. The topography data is provided by USGS DEM. The Vs30 data is provided by Thompson California Vs30 Model(2018/2022). For regions outside of California, the Vs30 values were derived from the Wald vs30 topography relationship. The regional specification for the UCVM topography and Vs30 etree are:
+To provide query by depth and query by elevation and Vs30 values for all models,
+UCVM provides a statewide topography and Vs30 model. This is constructed as an
+etree data structure that stores the topography and vs30 values. The topography
+data is provided by USGS DEM. The Vs30 data is provided by Thompson California 
+Vs30 Model(2018/2022). For regions outside of California, the Vs30 values were derived 
+from the Wald vs30 topography relationship. The regional specification for the UCVM 
+topography and Vs30 etree are:
 <pre>
 # UCVM model config file
 # Projection parameters for reference
@@ -433,4 +569,6 @@ proj_size=1800000.0,900000.0
 [<img src="https://github.com/sceccode/ucvm/wiki/images/ucvm_logo.png"  width="700" height="700" />](https://github.com/sceccode/ucvm/wiki/images/ucvm_logo.png)
 
 Map shows coverage region for California CVMs registered into UCVM.
-Coverage region for UCVM 2D maps (yellow) overlayed upon regions of various California 3D velocity models (CVM-S4: red, CVM-S4 geotechnical regions: red polygons, CVM-H high resolution: small light blue square, CVM-H low resolution: larger light blue square, USGS High Resolution Bay Area: small white rectangle, USGS Low Resolution Bay Area: large white rectangle, CVM-S4.26, CVM-S4.26M01: green, CCA 06: small yellow, CS17.3, CS17.3-H: large orange rectangle, Havard San Joaquin Basin Model: small orange rectangle, Havard Santa Maria Basin Model: orange square, CS18.5 Cypershake Study's Tiled Velocity Model: blue) 
+
+Coverage region for UCVM 2D maps (yellow) overlayed upon regions of various California 3D
+velocity models (CVM-S4: red, CVM-S4 geotechnical regions: red polygons, CVM-H high resolution: small light blue square, CVM-H low resolution: larger light blue square, USGS High Resolution Bay Area: small white rectangle, USGS Low Resolution Bay Area: large white rectangle, CVM-S4.26, CVM-S4.26M01: green, CCA 06: small yellow, CS17.3, CS17.3-H: large orange rectangle, Havard San Joaquin Basin Model: small orange rectangle, Havard Santa Maria Basin Model: orange square, CS18.5 Cypershake Study's Tiled Velocity Model: blue) 
