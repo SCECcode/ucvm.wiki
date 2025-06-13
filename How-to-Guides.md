@@ -145,7 +145,7 @@ These models are available on request.
 
 * SCEC CS17.3 [CyberShake Central California - 2017](https://strike.scec.org/scecpedia/CyberShake_Study_17.3#Velocity_Models)
 * SCEC CS17.3H [CyberShake Central Califorina w/ Harvard San Joaquin and Santa Maria Basins](https://strike.scec.org/scecpedia/UCVMC_CS17.3-H_plots)
-* SCEC CS248 [CyberShake Northen California w/SFCVM, cca and sf1d velocity models](https://strike.scec.org/scecpedia/UCVMC_CS17.3-H_plots)
+* SCEC CS248 [CyberShake Northen California w/SFCVM, CCA and sf1d velocity models](https://strike.scec.org/scecpedia/CyberShake_Study_24.8#Velocity_Model)
 
 
 ## Standard UCVM installation requires the following considerations:
