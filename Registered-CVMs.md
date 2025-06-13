@@ -33,6 +33,7 @@ CVMHSMBN | CVMH Santa Maria Basin Velocity Model | cvmhsmbn | 1.6G
 CVMHSTBN | CVMH Salton Trough Basin Velocity Model | cvmhstbn | 2.5G
 Modified Hadley Kanamori 1D  | Southern California regional 1D model based on Hadley-Kanamori model | 1d | 8K
 Northridge Region 1D | Los Angeles Region 1D model used in SCEC Broadband Platform | bbp1d | 1K
+Sierra Foothills 1D | SFCVM Sierra Foothill 1D model used in Cybershake 24.8 | sf1d | 1K
 
 This table shows the standard scientific name for each model (on the left), and the model abbreviations 
 used by UCVM in column 2. It is the abbreviation listed in column 2 that is used to specify the model 
