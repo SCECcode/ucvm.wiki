@@ -53,8 +53,8 @@ Additional model specific descriptions are included in the [[GTL-Testing]] part 
 which include test plots that show specific test queries to determine how specific models 
 behave through using various UCVM query options.
 
-If you have cannot find the answers to these questions about specific UCVM models, please
-contact us at software@scec.org and we will try to help answer questions about speficic 
+If you cannot find the answers to these questions about specific UCVM models, please
+contact us at software@scec.org and we will try to help answer questions about specific 
 UCVM models, based on our experience working with the models registered into UCVM.
 
 ## Removing or Adding Elevation
@@ -189,7 +189,7 @@ low Vs values often wanted in 3D ground motion simulations in the Los Angeles Re
 algorithm used to combine the tomography mesh, and the geotechnical layer are defined the
 UCVM site.
 
-## USGS Bay Area Model
+## USGS Bay Area Model (Deprecated in version 25.7)
 USGS developed San Francisco and Central California velocity model (abbr:cencal) [17Mb].
 Cencal v08.3.0. Cencal is The USGS 3-D Geologic and Seismic Velocity Models of the 
 San Francisco Bay region. This model provide a three-dimensional view of the geologic 
@@ -547,7 +547,7 @@ The following SCEC website provides more information about this model.
 https://scec.usc.edu/scecpedia/BBP_1D_LA_Basin_Model
 [BBP1D LA Basin 1D Model](https://scec.usc.edu/scecpedia/BBP_1D_LA_Basin_Model)
 
-### State-wide Topography and Vs30 Model
+## State-wide Topography and Vs30 Model
 To provide query by depth and query by elevation and Vs30 values for all models,
 UCVM provides a statewide topography and Vs30 model. This is constructed as an
 etree data structure that stores the topography and vs30 values. The topography
