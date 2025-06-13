@@ -6,11 +6,10 @@ A reference to this file is required because the contents of this file control t
 
 This file also contains flags for selected UCVM velocity models including CVM-H.
 
-
 <pre>
 #
 # UCVM Config file 
-# Updated July 2022
+# Updated July 2025
 #
 # UCVM install path. Updated by install script to point to
 # installation directory
@@ -29,18 +28,18 @@ ucvm_utah_mappath=PREFIX/model/ucvm/ucvm_utah.e
 #
 # Standard California Velocity Models Registered into UCVM
 #
-# SCEC CVM-H v15.1 (aka CVM-H) 
-#cvmh_modelpath=CVMH_MODEL
-#
 # USGS Bay Area high-rez and extended etrees v08.3.0 (aka Cencal)
 #cencal_modelpath=CENCAL_MODEL
 #cencal_extmodelpath=CENCAL_EXTMODEL
 #
-# UCVM defines two different 1D model
+# UCVM defines 3 different 1D model
 # 1d = modified (higher resolution, more layers) hadley-kanamori model
 # bbp1d = 1D Los Angeles Basin model used in SCEC Broadband Platform
+# sf1d = 1D SFCVM Sierra Foothillmodel used in CyberShake 24.8
 1d_modelpath=PREFIX/model/1d/1d.conf
 bbp1d_modelpath=PREFIX/model/1d/bbp1d.conf
+#nc1d_modelpath=PREFIX/model/1d/nc1d.conf
+sf1d_modelpath=PREFIX/model/1d/sf1d.conf
 #
 # The entries above are updated by the install script.
 # The entries below are manually updated by the user, as needed.
@@ -59,5 +58,4 @@ bbp1d_modelpath=PREFIX/model/1d/bbp1d.conf
 cvmh_param=USE_1D_BKG,False
 cvmh_param=USE_GTL,False
 #
-
 </pre>
