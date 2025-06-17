@@ -132,6 +132,10 @@ GTL information Los Angeles region and in the Salton Sea area.
 More information about the SCEC CVM-S4 is available on a SCEC Website at:
 [SCEC CVM-S4 Website](http://scec.usc.edu/scecpedia/CVM-S4)
 
+reference: Magistrale, H, Day, S, Clayton, RW, Graves, RW (2000) The SCEC southern California ref three-dimensional seismic velocity model version 2. Bulletin of the Seismological Society of America 90(6B): S65–S76
+
+reference: Kohler, MD, Magistrale, H, Clayton, RW (2003) Mantle heterogeneities and the SCEC ref three-dimensional seismic velocity model version 3. Bulletin of the Seismological Society of America 93(2): 757–774
+
 ## CVM-S4.26
 Tomography improved version of CVM-S4 with no geotechnical layer but has an optional 
 Ely-Jordan GTL (abbr:cvms5) [1.2G]. This is a tomography improved model of the CVM-S4 model.
@@ -181,6 +185,8 @@ top_left_corner_e               = 329711.22891251586
 top_left_corner_n               = 4241072.1151732076
 </pre>
 
+reference: Lee, E.-J., P. Chen, T. H. Jordan, P. J. Maechling, M. A. M. Denolle, and G. C.Beroza (2014), Full 3-D tomography for crustal structure in Southern California based on the scattering-integral and the adjoint-wavefield methods, J. Geophys. Res. Solid Earth, 119, doi:10.1002/2014JB011346. SCEC Contribution 6093
+
 ## CVM-S4.26.M01
 CVM-S4.26 with added geotechnical layer (abbr:cvmsi)[1.6Gb]. This is a version of the 
 CVM-S4.26 model that combines the tomography improved CVM-S4.26 model with some elements 
@@ -188,6 +194,8 @@ of the CVM-S rule-based geotechnical layer in the top 350m. This provides more r
 low Vs values often wanted in 3D ground motion simulations in the Los Angeles Region. The
 algorithm used to combine the tomography mesh, and the geotechnical layer are defined the
 UCVM site.
+
+reference: Lee, E.-J., P. Chen, T. H. Jordan, P. J. Maechling, M. A. M. Denolle, and G. C.Beroza (2014), Full 3-D tomography for crustal structure in Southern California based on the scattering-integral and the adjoint-wavefield methods, J. Geophys. Res. Solid Earth, 119, doi:10.1002/2014JB011346. SCEC Contribution 6093
 
 ## USGS Bay Area Model (Deprecated in version 25.7)
 USGS developed San Francisco and Central California velocity model (abbr:cencal) [17Mb].
@@ -419,19 +427,31 @@ level. In this case, ALBACORE will return Vs=0 to indicate you are in water.
 In addition, the ALBACORE model coverage region varies by depth. Many UCVM models are defined 
 for a rectangular region, but the horizontal extent of the ALBACORE models varies by depth.
 
+reference: Bowden, D. C., Kohler, M. D., Tsai, V. C., & Weeraratne, D. S. (2016). Offshore southern California lithospheric velocity structure from noise cross-correlation functions. Journal of Geophysical Research, 121(5), 3415-3427. doi:10.1002/2016JB012919
+
 ## IVLSU
-SSIP Imperial Valley Velocity Model developed by LSU (abbr:ivlsu) [1Mb]
+The SSIP Imperial Valley model provides P-wave velocities for the shallow crust in the southern Salton Trough, from the southern Salton Sea to the USA-Mexico border. The model combines travel-time observations from explosions recorded during the Salton Seismic Imaging Project (SSIP) and the IV1979 active source experiment with local earthquake recordings. The model extends from the surface to 8-km depth.
+
+reference: Persaud P., Y. Ma, J. M. Stock, J. Hole, G. Fuis and L. Han (2016), Fault zone characteristics and basin complexity in the southern Salton Trough, California , Geology, 44(9), p. 747-750, doi:10.1130/G38033.1
 
 ## CVLSU
-SSIP Coachella Valley Velocity Model developed by LSU (abbr:cvlsu) [1Mb]
+The SSIP Coachella Valley model provides P-wave velocities for the shallow crust in the northern Salton Trough. The model combines travel-time observations from explosions recorded during the Salton Seismic Imaging Project (SSIP) with local earthquake recordings. The model extends from the surface to 9-km depth.
+
+reference: Persaud P., Y. Ma, J. M. Stock, J. Hole, G. Fuis and L. Han (2016), Fault zone characteristics and basin complexity in the southern Salton Trough, California , Geology, 44(9), p. 747-750, doi:10.1130/G38033.1
 
 ## WFCVM
-Wasatch Front Community Velocity Model(UTAH) (abbr:wfcvm) [50Mb]
+Wasatch Front Community Velocity Model(UTAH) 
+
+reference: Magistrale, H, Olsen, KB, Pechmann, JC (2008) Construction and verification of a Wasatch front community velocity model. Technical report no. HQGR.060012, 14 pp. Reston, VA: US Geological Survey
 
 ## CVM-H Basin Models
-The CVM-H Basin models are the same resolution and contain the same material properties found 
+The CVM-H basin models describe seismic P- and S-wave velocities, and densities in sedimentary basins, based on sonic logs in wells, stacking velocities in seismic reflection surveys, and calibrated age-depth relationships in some basins. The base of models is the top of crystalline or metamorphic rocks below the basins.
+
+These basin models are the same resolution and contain the same material properties found 
 in the CVM-H v15.1 model. However, these basin models are delivered as standlalone models so
 they can be combined with background models more easily.
+
+reference: Plesch, A., C.H. Thurber, C. Tape, and J.H. Shaw (2021, 08), The SCEC CVM effort: new basin models, enhanced access and tomographic updates. Oral Presentation at 2021 SCEC Annual Meeting
 
 ### CVMHLABN
 CVMH Los Angeles Basin Velocity Model | cvmhlabn | 1.6G
@@ -480,6 +500,7 @@ reference: Aagaard, B.T., and Hirakawa, E.T., 2021, San Francisco Bay region 3D 
 
 ## SJFZ
 San Jacinto Fault Zone
+
 reference:Fang, H., H. Zhang, H. Yao, A. Allam, D. Zigone, Y. Ben-Zion, C. Thurber, and R. D. van der Hilst (2016), A new algorithm for three-dimensional joint inversion of body-wave and surface-wave data and its application to the Southern California Plate Boundary Region, J. Geophys. Res. Solid Earth, 121, doi:10.1002/2015JB012702
 
 ## UWLINCA
