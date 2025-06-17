@@ -101,10 +101,12 @@ Ely/Jordan values are just replaced by the original values at the merge depth.
 
 ## CVM-H
 Southern California Velocity Model developed by Harvard Structural Geology Group with optional
-geotechnical layer (abbr:cvmh)[1.6G]. This is the most recent version of a southern California 
-velocity model developed by the Harvard structural geology group. More information about the 
-CVM-H velocity model is available on a SCEC Website:
-[SCEC Community Velocity Model - Harvard Website](https://scec.usc.edu/scecpedia/CVM-H)
+geotechnical layer (abbr:cvmh)[1.6G]. 
+
+This velocity model describes seismic P- and S-wave velocities and densities, and is 
+comprised of basin structures embedded in tomographic and teleseismic crust and upper mantle 
+models. This latest release of the CVM-H (15.1.1) represents the integration of various model 
+components, including fully 3D waveform tomographic results
 
 CVM-H has its own digital elevation model and it was designed to query by elevation. The UCVM
 interface provides query by depth capabilities for this model.
@@ -114,8 +116,10 @@ of the model can be seen in vertical profiles are stair step-shaped changes in t
 rho properties. 
 
 CVM-H default configuration is to provide no geotechnical layer, and no background model. 
-These can be added by modifying the CVM-H parameters in the ucvm.conf file. If a GTL is added,
-it applies a Vs30 GTL and smooths it with the underlying CVM-H properties at 350m.
+These can be added by modifying the configuration file in model/config directory. If a GTL 
+is added, it applies a Vs30 GTL and smooths it with the underlying CVM-H properties at 350m.
+
+reference: Shaw, J. H., et al. (2015), Unified structural representation of the southern California crust and upper mantle, Earth Planet. Sci. Lett., 415, 1–15, doi:10.1016/j.epsl.2015.01.016
 
 ## CVM-S4
 Southern California Velocity Model developed by SCEC, Caltech, USGS Group with geotechnical 
