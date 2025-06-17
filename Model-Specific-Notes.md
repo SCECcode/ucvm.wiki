@@ -460,6 +460,41 @@ CVMH Santa Maria Basin Velocity Model | cvmhsmbn | 1.6G
 ### CVMHSTBN
 CVMH Salton Trough Basin Velocity Model | cvmhstbn | 2.5G
 
+
+## CANVAS
+The California-Nevada Adjoint Simulations (CANVAS) model is a radially anisotropic adjoint waveform tomography model of the crust and uppermost mantle of California and Nevada.
+
+CANVAS describes radially anisotropic P- and S-wave speeds for California and Nevada based on publicly available broadband data. CANVAS was determined by optimizing the fit between observed and synthetic data for moderate-magnitude (Mw 4.5-6.5) earthquakes that occurred within its domain. CANVAS effectively predicts waveform fits down to minimum periods of 12 seconds.
+
+reference: Doody, C., Rodgers, A., Afanasiev, M., Boehm, C., Krischer, L., Chiang, A., & Simmons, N. (2023). CANVAS: An adjoint waveform tomography model of California and Nevada. Journal of Geophysical Research: Solid Earth, 128(12). https://doi.org/10.1029/2023JB027583
+
+reference: Doody, C. (2023). Dataset for `CANVAS: An adjoint waveform tomography model of California and Nevada` [Data set]. In Journal of Geophysical Research: Solid Earth (Vol. 128, Number 12). Zenodo. https://doi.org/10.5281/zenodo.8415562
+
+## CS248
+CS248 is the velocity model used for CyberShake Study 24.8 in Northern California. It was constructed by tiling together the USGS SFCVM v21.1, CCA-06, and a 1D velocity model derived from the Sierra region of the SFCVM(SF1d). The Nakata/Pitarka correction was applied to the gabbro.  The minimum Vs was 400 m/s, interfaces were smoothed at a distance of 20km, an Ely-Jordan taper was applied to the top 700m, the Vp/Vs ratio was capped at 4, and the surface point was populated at a depth of 20m.
+
+## SFCVM
+USGS San Francisco Bay region 3D seismic velocity model v21.1
+
+reference: Aagaard, B.T., and Hirakawa, E.T., 2021, San Francisco Bay region 3D seismic velocity model v21.1: U.S. Geological Survey data release, https://doi.org/10.5066/P9TRDCHE
+
+## SJFZ
+San Jacinto Fault Zone
+reference:Fang, H., H. Zhang, H. Yao, A. Allam, D. Zigone, Y. Ben-Zion, C. Thurber, and R. D. van der Hilst (2016), A new algorithm for three-dimensional joint inversion of body-wave and surface-wave data and its application to the Southern California Plate Boundary Region, J. Geophys. Res. Solid Earth, 121, doi:10.1002/2015JB012702
+
+## UWLINCA
+The UW statewide model is a three-dimensional (3D) tomographic model of the P wave velocity (Vp) structure of all of California. It was obtained using a regional-scale double-difference tomography algorithm that incorporates a finite-difference travel time calculator and spatial smoothing constraints. Arrival times from earthquakes and travel times from controlled-source explosions, recorded at network and/or temporary stations, were inverted for Vp on a 3D grid with horizontal node spacing of 10 to 20 km and vertical node spacing of 3 to 8 km. That model has been interpolated onto a uniform mesh. The original model started at 1 km above sea level, but resolution was poor, so for computaitonal convenience, the model presented here starts at sea level (Z = 0 km). Poorly resolved model nodes are masked with NaNs.
+
+reference: Lin, G., C. H. Thurber, H. Zhang, E. Hauksson, P. Shearer, F. Waldhauser, T. M. Brocher, and J. Hardebeck (2010), A California statewide three-dimensional seismic velocity model from both absolute and differential times. Bulletin of the Seismological Society of America, 100, 225-240. doi:10.1785/0120090028. SCEC Contribution 1360
+
+## UWSFBCVM
+The UW San Francisco Bay velocity model describes 3D seismic P- and S-wave velocities from a tomographic inversion for crustal structure in the San Francisco Bay region. The inversion used a modified version of the code by Fang et al. (JGR, 2016), which inverts both body-wave arrival times and surface-wave dispersion measurements for 3D P- and S-wave velocity structure simultaneously with determining earthquake locations.
+
+reference: Fang, H., H. Zhang, H. Yao, A. Allam, D. Zigone, Y. Ben-Zion, C. Thurber, and R. D. van der Hilst (2016), A new algorithm for three-dimensional joint inversion of body-wave and surface-wave data and its application to the Southern California Plate Boundary Region, J. Geophys. Res. Solid Earth, 121, doi:10.1002/2015JB012702
+
+reference: Guo, H., T. Taira, A. Nayak, C. H. Thurber, and E. Hirakawa, Three-dimensional seismic velocity models for the San Francisco Bay region, California from joint body-wave and surface-wave tomography validated by waveform simulation, J. Geophys. Res. Solid Earth, submitted
+
+
 ## Modified Hadley Kanamori 1D
 Southern California regional 1D model based on Hadley-Kanamori model (abbr:1d) [8Kb].
 This is the UCVM default background model. It is a modified Hadley-Kanamori 1d model
@@ -546,6 +581,9 @@ interpolation=linear
 The following SCEC website provides more information about this model.
 https://scec.usc.edu/scecpedia/BBP_1D_LA_Basin_Model
 [BBP1D LA Basin 1D Model](https://scec.usc.edu/scecpedia/BBP_1D_LA_Basin_Model)
+
+##  Sierra Foothills 1D Model
+SFCVM Sierra Foothills 1D Model used in Cybershake 24.8 (abbr:sf1d).
 
 ## State-wide Topography and Vs30 Model
 To provide query by depth and query by elevation and Vs30 values for all models,
