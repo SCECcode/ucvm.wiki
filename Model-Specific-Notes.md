@@ -101,7 +101,7 @@ Ely/Jordan values are just replaced by the original values at the merge depth.
 
 ## CVM-H
 Southern California Velocity Model developed by Harvard Structural Geology Group with optional
-geotechnical layer (abbr:cvmh)[1.6G]. 
+geotechnical layer (abbr:cvmh)[1.5G]. 
 
 This velocity model describes seismic P- and S-wave velocities and densities, and is 
 comprised of basin structures embedded in tomographic and teleseismic crust and upper mantle 
@@ -123,7 +123,9 @@ reference: Shaw, J. H., et al. (2015), Unified structural representation of the 
 
 ## CVM-S4
 Southern California Velocity Model developed by SCEC, Caltech, USGS Group with geotechnical 
-layer (abbr:cvms)[326Mb]. This is the best available version of the rule-based SCEC southern 
+layer (abbr:cvms) [50M].
+
+This is the best available version of the rule-based SCEC southern 
 California velocity model. SCEC produced several iteration of this model from about 1995-2004.
 The later version are considered improvements on previous versions of the SCEC CVM models, so 
 this replaces earlier version. The version available through UCVM contains all available code 
@@ -142,7 +144,9 @@ reference: Kohler, MD, Magistrale, H, Clayton, RW (2003) Mantle heterogeneities 
 
 ## CVM-S4.26
 Tomography improved version of CVM-S4 with no geotechnical layer but has an optional 
-Ely-Jordan GTL (abbr:cvms5) [1.2G]. This is a tomography improved model of the CVM-S4 model.
+Ely-Jordan GTL (abbr:cvms5) [1.2G]. 
+
+This is a tomography improved model of the CVM-S4 model.
 The tomography was performed on a 500m x 500m x 500m resolution mesh for the full region. 
 The results are delivered on this fairly low resolution mesh, with linear interpolation used 
 to determine material properties between mesh points. The tomography used a minimum Vs value 
@@ -192,17 +196,19 @@ top_left_corner_n               = 4241072.1151732076
 reference: Lee, E.-J., P. Chen, T. H. Jordan, P. J. Maechling, M. A. M. Denolle, and G. C.Beroza (2014), Full 3-D tomography for crustal structure in Southern California based on the scattering-integral and the adjoint-wavefield methods, J. Geophys. Res. Solid Earth, 119, doi:10.1002/2014JB011346. SCEC Contribution 6093
 
 ## CVM-S4.26.M01
-CVM-S4.26 with added geotechnical layer (abbr:cvmsi)[1.6Gb]. This is a version of the 
-CVM-S4.26 model that combines the tomography improved CVM-S4.26 model with some elements 
-of the CVM-S rule-based geotechnical layer in the top 350m. This provides more realistic 
-low Vs values often wanted in 3D ground motion simulations in the Los Angeles Region. The
-algorithm used to combine the tomography mesh, and the geotechnical layer are defined the
-UCVM site.
+CVM-S4.26 with added geotechnical layer (abbr:cvmsi)[1.3G]. 
+
+This is a version of the CVM-S4.26 model that combines the tomography improved CVM-S4.26 
+model with some elements of the CVM-S rule-based geotechnical layer in the top 350m. This 
+provides more realistic low Vs values often wanted in 3D ground motion simulations in the 
+Los Angeles Region. The algorithm used to combine the tomography mesh, and the geotechnical 
+layer are defined the UCVM site.
 
 reference: Lee, E.-J., P. Chen, T. H. Jordan, P. J. Maechling, M. A. M. Denolle, and G. C.Beroza (2014), Full 3-D tomography for crustal structure in Southern California based on the scattering-integral and the adjoint-wavefield methods, J. Geophys. Res. Solid Earth, 119, doi:10.1002/2014JB011346. SCEC Contribution 6093
 
 ## USGS Bay Area Model (Deprecated in version 25.7)
-USGS developed San Francisco and Central California velocity model (abbr:cencal) [17Mb].
+USGS developed San Francisco and Central California velocity model (abbr:cencal) [15G].
+
 Cencal v08.3.0. Cencal is The USGS 3-D Geologic and Seismic Velocity Models of the 
 San Francisco Bay region. This model provide a three-dimensional view of the geologic 
 structure and physical properties of the region down to a depth of 45 km (28 miles). 
@@ -287,7 +293,9 @@ https://earthquake.usgs.gov/data/3dgeologic/
 
 ## CCA06
 Central California Area Velocity Model at iteration 6 with an optional Ely-Jordan 
-GTL (abbr: cca) [9.2Gb]. This is a trilinearly interpolated version of the 6th 
+GTL (abbr: cca) [1.1G]. 
+
+This is a trilinearly interpolated version of the 6th 
 iteration of Po Chen and En-Jui Lee's full 3D tomographic inversions of the central 
 California region. The inversions were done on a 500m coarse mesh, however the trilinearly
 interpolation allows this model to be queried at arbitrary precision.
@@ -339,8 +347,10 @@ seek_direction = bottom-up
 
 ## CS17.3
 CyberShake Study 17.3 Central California Velocity Model with an optional Ely-Jordan GTL 
-(abbr:cs173) [72Gb]. This model was removed from this release, due to it's large size and 
-limited use, but can be accessed from earlier versions of UCVM. CyperShake Study 17.3 
+(abbr:cs173) [72Gb]. 
+
+This model was suppressed from this release, due to it's large size and 
+limited use, but can be accessed per request. CyperShake Study 17.3 
 Central California Velocity Model. This is a 175m resolution mesh tiled from CCA06, CenCal,
 CVM-S4.26-M01 with 10km smoothing on each horizontal interface used in the CyberShake Study 17.3,
 a Central California Seismic Hazard Model. The GTL flag is default to off. When the flag is set,
@@ -381,12 +391,13 @@ seek_direction = top-down
 
 ## CS17.3-H
 CyberShake Study 17.3 Central California Velocity Model integrated with Harvard group's 
-Santa Maria and San Joaquin Basin 
-Models with an optional Ely-Jordan GTL (abbr:cs173h) [72Gb]. This model was reemoved from
-this release, due to it's large size and limited use, but is available from previous version 
-of the software. CyperShake Study 17.3 Central California Velocity Model integrated with 
-Harvard group's Santa Maria and San Joaquin Basin Models. The GTL flag is default to off. 
-When the flag is set, gtl = on, UCVM will add the Ely-Jordan Vs30-based GTL into the top 175 meters.
+Santa Maria and San Joaquin Basin Models with an optional Ely-Jordan GTL (abbr:cs173h) [72Gb].
+
+This model was suppressed from this release, due to it's large size and limited use, but is 
+available per request. CyperShake Study 17.3 Central California 
+Velocity Model integrated with Harvard group's Santa Maria and San Joaquin Basin Models. 
+The GTL flag is default to off.  When the flag is set, gtl = on, UCVM will add the 
+Ely-Jordan Vs30-based GTL into the top 175 meters.
 
 <pre>
 # UTM Zone
@@ -422,8 +433,9 @@ seek_direction = top-down
 </pre>
 
 ## ALBACORE
-ALBACORE Southern California off-shore Velocity Model (abbr:albacore) [2.3Mb]. The ALBACORE 
-model was developed using off-shore ocean bottom sensors. This model is unique that it is
+ALBACORE Southern California off-shore Velocity Model (abbr:albacore) [2.3Mb]. 
+
+This model was developed using off-shore ocean bottom sensors. This model is unique that it is
 defined as query by depth on shore, but query by elevation off-shore. This means, if you query a 
 point in the ocean, depth 0 is not 0 meters below ground level, but 0 meters below mean sea 
 level. In this case, ALBACORE will return Vs=0 to indicate you are in water.
@@ -434,17 +446,28 @@ for a rectangular region, but the horizontal extent of the ALBACORE models varie
 reference: Bowden, D. C., Kohler, M. D., Tsai, V. C., & Weeraratne, D. S. (2016). Offshore southern California lithospheric velocity structure from noise cross-correlation functions. Journal of Geophysical Research, 121(5), 3415-3427. doi:10.1002/2016JB012919
 
 ## IVLSU
-The SSIP Imperial Valley model provides P-wave velocities for the shallow crust in the southern Salton Trough, from the southern Salton Sea to the USA-Mexico border. The model combines travel-time observations from explosions recorded during the Salton Seismic Imaging Project (SSIP) and the IV1979 active source experiment with local earthquake recordings. The model extends from the surface to 8-km depth.
+The SSIP Imperial Valley Velocity Model (abbr:ivlsu) [2.3Mb]. 
+
+This model provides P-wave velocities for the shallow crust in the southern Salton Trough,
+from the southern Salton Sea to the USA-Mexico border. The model combines travel-time 
+observations from explosions recorded during the Salton Seismic Imaging Project (SSIP) and 
+the IV1979 active source experiment with local earthquake recordings. The model extends from
+the surface to 8-km depth.
 
 reference: Persaud P., Y. Ma, J. M. Stock, J. Hole, G. Fuis and L. Han (2016), Fault zone characteristics and basin complexity in the southern Salton Trough, California , Geology, 44(9), p. 747-750, doi:10.1130/G38033.1
 
 ## CVLSU
-The SSIP Coachella Valley model provides P-wave velocities for the shallow crust in the northern Salton Trough. The model combines travel-time observations from explosions recorded during the Salton Seismic Imaging Project (SSIP) with local earthquake recordings. The model extends from the surface to 9-km depth.
+The SSIP Coachella Valley Velocity Model (abbr:cvlsu) [684K].
+
+This model provides P-wave velocities for the shallow crust in the northern Salton Trough.
+The model combines travel-time observations from explosions recorded during the 
+Salton Seismic Imaging Project (SSIP) with local earthquake recordings. The model extends 
+from the surface to 9-km depth.
 
 reference: Persaud P., Y. Ma, J. M. Stock, J. Hole, G. Fuis and L. Han (2016), Fault zone characteristics and basin complexity in the southern Salton Trough, California , Geology, 44(9), p. 747-750, doi:10.1130/G38033.1
 
 ## WFCVM
-Wasatch Front Community Velocity Model(UTAH) 
+Wasatch Front Community Velocity Model (abbr:wfcvm) [45M].
 
 reference: Magistrale, H, Olsen, KB, Pechmann, JC (2008) Construction and verification of a Wasatch front community velocity model. Technical report no. HQGR.060012, 14 pp. Reston, VA: US Geological Survey
 
@@ -458,62 +481,85 @@ they can be combined with background models more easily.
 reference: Plesch, A., C.H. Thurber, C. Tape, and J.H. Shaw (2021, 08), The SCEC CVM effort: new basin models, enhanced access and tomographic updates. Oral Presentation at 2021 SCEC Annual Meeting
 
 ### CVMHLABN
-CVMH Los Angeles Basin Velocity Model | cvmhlabn | 1.6G
+CVMH Los Angeles Basin Velocity Model (abbr:cvmhlabn) [1.6G].
 
 ### CVMHSGBN 
-CVMH San Gabriel Valley Basin Velocity Model | cvmhsgbn | 1.4G
+CVMH San Gabriel Valley Basin Velocity Model (abbr:cvmhsgbn) [1.4G].
 
 ### CVMHVBN
-CVMH Ventura Basin Velocity Model | cvmhvbn | 1.5G
+CVMH Ventura Basin Velocity Model (abbr:cvmhvbn) [1.5G].
 
 ### CVMHIBBN
-CVMH Inner Borderland Basin Velocity Model | cvmhibbn | 2.1G
+CVMH Inner Borderland Basin Velocity Model (abbr:cvmhibbn) [2.1G].
 
 ### CVMHRBN
-CVMH Ridge Basin Velocity Model | cvmhrbn | 1.4G
+CVMH Ridge Basin Velocity Model (abbr:cvmhrbn) [1.4G].
 
 ### CVMHSBBN
-CVMH San Bernardino Basin Velocity Model | cvmhsbbn | 1.3G
+CVMH San Bernardino Basin Velocity Model (abbr:cvmhsbbn) [1.3G].
 
 ### CVMHSBCBN
-CVMH Santa Barbara Channel Basin Velocity Model | 1.6G
+CVMH Santa Barbara Channel Basin Velocity Model (abbr:cvmhsbcvm) [1.6G].
 
 ### CVMHSMBN
-CVMH Santa Maria Basin Velocity Model | cvmhsmbn | 1.6G
+CVMH Santa Maria Basin Velocity Model (abbr:cvmhsmbn) [1.6G].
 
 ### CVMHSTBN
-CVMH Salton Trough Basin Velocity Model | cvmhstbn | 2.5G
-
+CVMH Salton Trough Basin Velocity Model (abbr:cvmhstbn) [2.5G] .
 
 ## CANVAS
-The California-Nevada Adjoint Simulations (CANVAS) model is a radially anisotropic adjoint waveform tomography model of the crust and uppermost mantle of California and Nevada.
+The California-Nevada Adjoint Simulations (CANVAS) model is a radially anisotropic adjoint waveform 
+tomography model of the crust and uppermost mantle of California and Nevada (abbr:canvas) [39M].
 
-CANVAS describes radially anisotropic P- and S-wave speeds for California and Nevada based on publicly available broadband data. CANVAS was determined by optimizing the fit between observed and synthetic data for moderate-magnitude (Mw 4.5-6.5) earthquakes that occurred within its domain. CANVAS effectively predicts waveform fits down to minimum periods of 12 seconds.
+This model describes radially anisotropic P- and S-wave speeds for California and Nevada based on 
+publicly available broadband data. CANVAS was determined by optimizing the fit between observed and 
+synthetic data for moderate-magnitude (Mw 4.5-6.5) earthquakes that occurred within its domain. 
+CANVAS effectively predicts waveform fits down to minimum periods of 12 seconds.
 
 reference: Doody, C., Rodgers, A., Afanasiev, M., Boehm, C., Krischer, L., Chiang, A., & Simmons, N. (2023). CANVAS: An adjoint waveform tomography model of California and Nevada. Journal of Geophysical Research: Solid Earth, 128(12). https://doi.org/10.1029/2023JB027583
 
 reference: Doody, C. (2023). Dataset for `CANVAS: An adjoint waveform tomography model of California and Nevada` [Data set]. In Journal of Geophysical Research: Solid Earth (Vol. 128, Number 12). Zenodo. https://doi.org/10.5281/zenodo.8415562
 
 ## CS248
-CS248 is the velocity model used for CyberShake Study 24.8 in Northern California. It was constructed by tiling together the USGS SFCVM v21.1, CCA-06, and a 1D velocity model derived from the Sierra region of the SFCVM(SF1d). The Nakata/Pitarka correction was applied to the gabbro.  The minimum Vs was 400 m/s, interfaces were smoothed at a distance of 20km, an Ely-Jordan taper was applied to the top 700m, the Vp/Vs ratio was capped at 4, and the surface point was populated at a depth of 20m.
+CS248 is the velocity model used for CyberShake Study 24.8 in Northern California (abbr:cs248) [394G].
+
+This model was constructed by tiling together the USGS SFCVM v21.1, CCA-06, and a 1D velocity model derived 
+from the Sierra region of the SFCVM(SF1d). The Nakata/Pitarka correction was applied to the gabbro.  The 
+minimum Vs was 400 m/s, interfaces were smoothed at a distance of 20km, an Ely-Jordan taper was applied to
+the top 700m, the Vp/Vs ratio was capped at 4, and the surface point was populated at a depth of 20m.
 
 ## SFCVM
-USGS San Francisco Bay region 3D seismic velocity model v21.1
+USGS San Francisco Bay region 3D seismic velocity model v21.1 (abbr:sfcvm) [3G].
 
 reference: Aagaard, B.T., and Hirakawa, E.T., 2021, San Francisco Bay region 3D seismic velocity model v21.1: U.S. Geological Survey data release, https://doi.org/10.5066/P9TRDCHE
 
 ## SJFZ
-San Jacinto Fault Zone
+San Jacinto Fault Zone (abbr:sjfz) [3.6M].
 
 reference:Fang, H., H. Zhang, H. Yao, A. Allam, D. Zigone, Y. Ben-Zion, C. Thurber, and R. D. van der Hilst (2016), A new algorithm for three-dimensional joint inversion of body-wave and surface-wave data and its application to the Southern California Plate Boundary Region, J. Geophys. Res. Solid Earth, 121, doi:10.1002/2015JB012702
 
 ## UWLINCA
-The UW statewide model is a three-dimensional (3D) tomographic model of the P wave velocity (Vp) structure of all of California. It was obtained using a regional-scale double-difference tomography algorithm that incorporates a finite-difference travel time calculator and spatial smoothing constraints. Arrival times from earthquakes and travel times from controlled-source explosions, recorded at network and/or temporary stations, were inverted for Vp on a 3D grid with horizontal node spacing of 10 to 20 km and vertical node spacing of 3 to 8 km. That model has been interpolated onto a uniform mesh. The original model started at 1 km above sea level, but resolution was poor, so for computaitonal convenience, the model presented here starts at sea level (Z = 0 km). Poorly resolved model nodes are masked with NaNs.
+The UW Statewide Velocity Model (abbr:uwlinca) [700k].
+
+This model a three-dimensional (3D) tomographic model of the P wave velocity (Vp) structure of all 
+of California. It was obtained using a regional-scale double-difference tomography algorithm that 
+incorporates a finite-difference travel time calculator and spatial smoothing constraints. Arrival 
+times from earthquakes and travel times from controlled-source explosions, recorded at network 
+and/or temporary stations, were inverted for Vp on a 3D grid with horizontal node spacing of 10 to
+20 km and vertical node spacing of 3 to 8 km. That model has been interpolated onto a uniform mesh. 
+The original model started at 1 km above sea level, but resolution was poor, so for computaitonal 
+convenience, the model presented here starts at sea level (Z = 0 km). Poorly resolved model nodes 
+are masked with NaNs.
 
 reference: Lin, G., C. H. Thurber, H. Zhang, E. Hauksson, P. Shearer, F. Waldhauser, T. M. Brocher, and J. Hardebeck (2010), A California statewide three-dimensional seismic velocity model from both absolute and differential times. Bulletin of the Seismological Society of America, 100, 225-240. doi:10.1785/0120090028. SCEC Contribution 1360
 
 ## UWSFBCVM
-The UW San Francisco Bay velocity model describes 3D seismic P- and S-wave velocities from a tomographic inversion for crustal structure in the San Francisco Bay region. The inversion used a modified version of the code by Fang et al. (JGR, 2016), which inverts both body-wave arrival times and surface-wave dispersion measurements for 3D P- and S-wave velocity structure simultaneously with determining earthquake locations.
+The UW San Francisco Bay Velocity Model (abbr:uwsfbcvm) [864k].
+
+This model describes 3D seismic P- and S-wave velocities from a tomographic inversion for crustal 
+structure in the San Francisco Bay region. The inversion used a modified version of the code by 
+Fang et al. (JGR, 2016), which inverts both body-wave arrival times and surface-wave dispersion 
+measurements for 3D P- and S-wave velocity structure simultaneously with determining earthquake locations.
 
 reference: Fang, H., H. Zhang, H. Yao, A. Allam, D. Zigone, Y. Ben-Zion, C. Thurber, and R. D. van der Hilst (2016), A new algorithm for three-dimensional joint inversion of body-wave and surface-wave data and its application to the Southern California Plate Boundary Region, J. Geophys. Res. Solid Earth, 121, doi:10.1002/2015JB012702
 
@@ -522,6 +568,7 @@ reference: Guo, H., T. Taira, A. Nayak, C. H. Thurber, and E. Hirakawa, Three-di
 
 ## Modified Hadley Kanamori 1D
 Southern California regional 1D model based on Hadley-Kanamori model (abbr:1d) [8Kb].
+
 This is the UCVM default background model. It is a modified Hadley-Kanamori 1d model
 develop for southern California. This model uses linear interpolation between layers.
 <pre>
@@ -550,6 +597,7 @@ definition is posted on a SCEC website:
 
 ## Northridge Region 1D
 Los Angeles Region 1D model used in SCEC Broadband Platform (abbr:bbp1d) [1Kb]. 
+
 The BBP1D model was originally constructed by R. Graves as a 1d model for the 
 Northridge Region. It was developed by averaging velocity profiles from a series of 
 site around the Los Angeles basin. The resulting model is used in the SCEC Broadband 
@@ -608,7 +656,7 @@ https://scec.usc.edu/scecpedia/BBP_1D_LA_Basin_Model
 [BBP1D LA Basin 1D Model](https://scec.usc.edu/scecpedia/BBP_1D_LA_Basin_Model)
 
 ##  Sierra Foothills 1D Model
-SFCVM Sierra Foothills 1D Model used in Cybershake 24.8 (abbr:sf1d).
+SFCVM Sierra Foothills 1D Model used in Cybershake 24.8 (abbr:sf1d) [].
 
 ## State-wide Topography and Vs30 Model
 To provide query by depth and query by elevation and Vs30 values for all models,
