@@ -5,7 +5,7 @@ UCVM users need to know the velocity model of interest, and then the abbreviatio
 
 Model Name | Description | UCVM Abbreviation |Size
 -----------|-------------|-------------------|-----
-San Jacinto Fault Zone  | xxx | sjfz | 12M
+San Jacinto Fault Zone  | Vp/Vs tomography in the southern California plate boundary region using body- and surface-wave traveltime data | sjfz | 12M
 UW San Francisco Bay | 3D tomographic inversion for crustal structure (Vp and Vs) in SF bay region| uwsfbcvm | 864K
 UW Statewide | 3D tomographic inversion model of the P wave velocity structure (Vp) of all of California | uwlinca | 700K
 CANVAS     | An adjoint waveform tomography model of California and Nevada | canvas | 39M
