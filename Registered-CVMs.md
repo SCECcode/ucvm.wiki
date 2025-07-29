@@ -42,27 +42,45 @@ of interest when calling UCVM. The sections below describe each of these registe
 ### UCVM Model Coverage Regions in KML Format
 A KML file that can display the UCVM model regions is avialable here:
 * [UCVM v22.7.0 Coverage Regions KML File](https://g-c662a6.a78b8.36fe.data.globus.org/ucvm/v22_7/UCVM_Coverage_Regions_v22_7.kml)
-* [XXX UCVM v25.7.0 Coverage Regions KML File](https://g-c662a6.a78b8.36fe.data.globus.org/ucvm/v25_7/UCVM_Coverage_Regions.kml)
+* [UCVM v25.7.0 Coverage Regions KML File](https://g-c662a6.a78b8.36fe.data.globus.org/ucvm/v25_7/UCVM_Coverage_Regions_v25_7.kml)
 
 ### Map Regions
 
 [<img src="https://github.com/sceccode/ucvm/wiki/images/ucvm_logo.png"  width="700" height="700" />](https://github.com/sceccode/ucvm/wiki/images/ucvm_logo.png)
 
-Map shows coverage region for California CVMs registered into UCVM.
-Ordered from Top to bottom.
-Coverage region for UCVM 2D maps (yellow) overlayed upon regions of various California 3D velocity models 
-(CVM-S4: red,
- CVM-S4 geotechnical regions: red polygons,
- CVM-H high resolution: small light blue square,
- CVM-H low resolution: larger light blue square,
- USGS High Resolution Bay Area: small white rectangle,
- USGS Low Resolution Bay Area: large white rectangle,
- CVM-S4.26, CVM-S4.26M01: green,
- CCA 06: small yellow, 
- CS17.3, CS17.3-H: large orange rectangle,
- Havard San Joaquin Basin Model: small orange rectangle,
- Havard Santa Maria Basin Model: orange square,
- CS18.5 Cypershake Study's Tiled Velocity Model: blue) 
+
+Map shows coverage region for California CVMs registered into UCVM.  Ordered from north to south and right to left.
+Coverage region for UCVM 2D maps (large red rectangle) overlayed upon regions of various California 3D velocity models
+(CANVAS: green rectangle, 
+UW statewide: large spring green rectangle,
+Wasatch front Utah: small pink rectangle to the right,
+CS248 Cypershake Study's Tiled Velocity Model: large pink rectangle
+CVM-H high resolution: small spring green square,
+CVM-H low resolution: larger spring green square,
+CS17.3, CS17.3-H: large orange rectangle,
+CVM-H San Joaquin Basin Model: small orange long rectangle,
+USGS High Resolution Bay Area: small teal rectangle,
+USGS Low Resolution Bay Area: large teal rectangle,
+UW San Francisco Bay: large red square,
+CCA 06: orange rectangle in the mid state ,
+CVM-S4.26, CVM-S4.26M01: large yellow rectangle,
+CVM-S4: navy,
+CVM-S4 geotechnical regions: navy polygons,
+CVM-S4.26, CVM-S4.26M01: large yellow rectangle,
+CVM-H Santa Maria Basin: small navy square,
+CVM-H Ridge Basin: small red square,
+Albacore: irregular mustard green,
+CVM-H Santa Barbara Channel Basin: spring green square,
+CVM-H Ventura Basin: navy square,
+San Jacinto Fault Zone: large black square,
+CVM-H San Gabriel Basin: small teal rectangle,
+CVM-H LA Basin: small yellow square,
+CVM-H Inner Borderland Basin: large bright green square,
+CVM-H Santa Bernardino Basin: small red square,
+SSIP Coachella Valley: small dark red square,
+CVM-H Salton Trough Basin: large white square,
+SSIP Imperial Valley: small green rectangle
+)
 
 ### Details about Specific Models
 Please see the [[Model-specific Notes|Model-specific-Notes]] for information about specific models,
