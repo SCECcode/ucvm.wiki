@@ -9,6 +9,7 @@ San Jacinto Fault Zone  | Vp/Vs tomography in the southern California plate boun
 UW San Francisco Bay | 3D tomographic inversion for crustal structure (Vp and Vs) in SF bay region| uwsfbcvm | 864K
 UW Statewide | 3D tomographic inversion model of the P wave velocity structure (Vp) of all of California | uwlinca | 700K
 CANVAS     | An adjoint waveform tomography model of California and Nevada | canvas | 39M
+USGS San Francisco Bay | A detailed and a regional domain covering SF and central California | sfcvm | 2.9G
 CVM-H      | Southern California Velocity Model developed by Harvard Structural Geology Group with optional geotechnical layer | cvmh | 1.6G
 CVM-S4     | Southern California Velocity Model developed by SCEC, Caltech, USGS Group with geotechnical layer | cvms | 326M
 CVM-S4.26  | Tomography improved version of CVM-S4 with no geotechnical layer but has an optional Ely-Jordan GTL | cvms5 | 1.2G
