@@ -32,8 +32,8 @@ Velocity models in UCVM are identified by both a descriptive name and an abbrevi
   (Inner Borderland Basin, LA Basin, Ridge Basin, Salton Trough Basin, San Bernardino Basin, San Gabriel Basin, Santa Barbara Channel Basin, Santa Maria Basin, Ventura Basin)
 * [ALBACORE (albacore)](https://github.com/SCECcode/albacore)
 * [CANVAS (canvas)](https://github.com/SCECcode/canvas)
-* [CCA [cca)](https://github.com/SCECcode/cca)
-* [San Francisco Bay Velocity Model (sfcvm)](https://github.com/SCECcode/sfcvm)
+* [CCA-06 (cca)](https://github.com/SCECcode/cca)
+* [USGS San Francisco Bay Region Velocity Model (sfcvm)](https://github.com/SCECcode/sfcvm)
 * [San Jacinto Fault Zone (sjfz)](https://github.com/SCECcode/sjfz)
 * [SSIP Coachella Valley (cvlsu)](https://github.com/SCECcode/cvlsu)
 * [SSIP Imperial Valley (ivlsu)](https://github.com/SCECcode/ivlsu)
@@ -43,9 +43,9 @@ Velocity models in UCVM are identified by both a descriptive name and an abbrevi
 
 The following models are not distributed as part of the standard UCVM distribution, because of their large size and limited utility. Please contact UCVM developers if you need access to these:
 
-* [CS173 (](https://github.com/SCECcode/cs173)
-* [CS173h](https://github.com/SCECcode/cs173h)
-* [CS 248](https://github.com/SCECcode/cs248)
+* [CS173 (cs173)](https://github.com/SCECcode/cs173)
+* [CS173-H (cs173h)](https://github.com/SCECcode/cs173h)
+* [CS248 (cs248)](https://github.com/SCECcode/cs248)
 
 3. UCVM matplotlib-based plotting scripts are located in the [UCVM plotting package](https://github.com/SCECcode/ucvm_plotting) github repository. These scripts currently use Python 3.
 
