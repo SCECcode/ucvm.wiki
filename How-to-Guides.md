@@ -4,7 +4,7 @@
 
 There are several ways to get access to UCVM. Below, we outline several of the options:
 
-1. [SCEC Community Velocity Model Explorer](http://moho.scec.org/cvm-explorer)  CVM explorer 
+1. [SCEC Community Velocity Model Explorer](http://moho.scec.org/cvm-explorer/)  CVM explorer 
 provides a web-based interface which can be used to access UCVM velocity models. A key advantange
 of this approach is that no UCVM software installation required. Good for moderate number of 
 query points using the map-based interactive interface and for producing and visualize various
@@ -96,32 +96,26 @@ libtool/2.4.7
 The following California velocity models packages are included as part of a standard UCVM installation. Each of
 these models can be downloaded during the installation process:
 
-* SCEC CVM-S4: 'cvms'
-* SCEC CVM-S4.26: 'cvms5'
-* SCEC CVM-S4.26.M01: 'cvmsi'
-* SCEC CVM-H v15.1: 'cvmh'
+* SCEC CVM-S4: 'cvms' : [Rule-based SCEC Southern California model] 
+* SCEC CVM-S4.26: 'cvms5' : [Tomography improved Southern California model - based on CVM-S starting model]
+* SCEC CVM-S4.26.M01: 'cvmsi' : [Tomography improved Southern California model with low, near surface, velocities restored]
+* SCEC CVM-H v15.1: 'cvmh' : [Southern California model developed by Harvard research group]
 * ALBACORE: 'albacore': [Albacore Offshore jouthern California model]
-* CANVAS: 'canvas'
+* CANVAS: 'canvas' : [Tomography-based, low resolution, statewide model]
 * SCEC CCA06: 'cca': [Tomography improved Central California model from CVM-S4 and USGS Cencal starting models.]
-* CS173 : 'cs173'
-* CS173h : 'cs173h'
-* CS248: 'cs248'
-* USGS San Francisco Bay: 'sfcvm'
-* San Jacinto Fault Zone: 'sjfz'
-* Coachela Valley: 'cvlsu'
-* Imperial Valley: 'ivlsu'
-* UW Statewide: 'uwlinca'
-* UW San Francico Bay: 'uwsfbcvm'
-* Wasatch Front Utah: 'wfcvm'
-
-* Deprecated: USGS BayArea Velocity Model 0.8.3: 'cencal' 
+* USGS San Francisco Bay: 'sfcvm' : [USGS Northern California model v21.1]
+* San Jacinto Fault Zone: 'sjfz' : [Southern California, San Jacinto region velocity model]
+* Coachella Valley: 'cvlsu' : [Salton Sea Imaging Project model for Coachella Valley]
+* Imperial Valley: 'ivlsu' : [Salton Sea Imaging Project model for Imperial Valley]
+* UW Statewide: 'uwlinca' : [University of Wisconsin, Lin-Thurber, California Statewide model]
+* UW San Francico Bay: 'uwsfbcvm' : [University of Wisconsin San Francisco Bay model]
+* Wasatch Front Utah: 'wfcvm' : [Rule-based Wasatch front model]
 
 The CVM-H basins are released separately as component-based regional velocity models that are constructured from
 components such as basin and background models. These CVM-H basin models are identifical material properties, in
 their values and resolution, as the basin models in CVM-H v15.2, but the basins are provided as standalone models.
 UCVM currently support combining these basin models with other UCVM models through a tiling process. In this process,
 the models are combined, but no smoothing is done between the models.
-
 * CVM-H LA Basin : 'cvmhlabn'
 * CVM-H San Gabriel Basin : 'cvmhsgbn'
 * CVM-H Ventura Basin : 'cvmhvbn'
@@ -132,21 +126,20 @@ the models are combined, but no smoothing is done between the models.
 * CVM-H Santa Barbara Channel Basin : 'cvmhsbcbn'
 * CVM-H Santa Maria Basin : 'cvmhsmbn'
 
+
+Previous releases of UCVM provided several "tiled" models that were created and used for CyberShake simulations. These are very large models that have been preserved to support analysis and reproducibility of previous SCEC CyberShake results. Unless you are analyzing CyberShake results, it is unlikely you will want to use these models. These large, high resolution models developed for CyberShake simulations are available on request:
+* CS173 : 'cs173' : [CyberShake Central California - 2017](https://strike.scec.org/scecpedia/CyberShake_Study_17.3#Velocity_Models)]
+* CS173h : 'cs173h' : [CyberShake Central Califorina w/ Harvard San Joaquin and Santa Maria Basins](https://strike.scec.org/scecpedia/UCVMC_CS17.3-H_plots)]
+* CS248: 'cs248' : [CyberShake Northen California w/SFCVM, CCA and sf1d velocity models](https://strike.scec.org/scecpedia/CyberShake_Study_24.8#Velocity_Model)]
+
 Three 1D models are defined in the ucvm codebase:
 * Southern California 1D Velocity Model: '1d': A modified Hadley-Kanamori 1D model
 * Southern California Northridge Region 1D Velocity Model: 'bbp1d': A 1D model developed by R. Graves
 for use in LA region simulations
 * SFCVM Sierra Foothills 1D Velocity Model : 'sf1d': 1D model developed for Cybershake 24.8 
 
-Previous releases of UCVM provided several "tiled" models that were created and used for CyberShake simulations.  
-These are very large models that have been preserved to support analysis and reproducibility of previous SCEC 
-CyberShake results. Unless you are analyzing CyberShake results, it is unlikely you will want to use these models.
-These models are available on request.
-
-* SCEC CS17.3 [CyberShake Central California - 2017](https://strike.scec.org/scecpedia/CyberShake_Study_17.3#Velocity_Models)
-* SCEC CS17.3H [CyberShake Central Califorina w/ Harvard San Joaquin and Santa Maria Basins](https://strike.scec.org/scecpedia/UCVMC_CS17.3-H_plots)
-* SCEC CS248 [CyberShake Northen California w/SFCVM, CCA and sf1d velocity models](https://strike.scec.org/scecpedia/CyberShake_Study_24.8#Velocity_Model)
-
+Deprecated Models: 
+* USGS BayArea Velocity Model 0.8.3: 'cencal' : [USGS Northern California model from 2008]
 
 ## Standard UCVM installation requires the following considerations:
 UCVM installation from source code on a Linux computer requires two directories: 
