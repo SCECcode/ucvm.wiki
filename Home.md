@@ -29,7 +29,7 @@ Velocity models in UCVM are identified by both a descriptive name and an abbrevi
 * [CVM-S4.26.M01 (cvmsi)](https://github.com/SCECcode/cvmsi)
 * [CVM-H v15.1.1 (cvmh)](https://github.com/SCECcode/cvmh) 
 * [CVM-H v15.1.1 Basins](https://github.com/SCECcode/cvmhbn)
-  (Inner Borderland Basin, LA Basin, Ridge Basin, Salton Trough Basin, San Bernardino Basin, San Gabriel Basin, Santa Barbara Channel Basin, Santa Maria Basin, Ventura Basin)
+  (Inner Borderland Basin (cvmhibbn), LA Basin (cvmhlabn), Ridge Basin (cvmhrbn), Salton Trough Basin (cvmhstbn), San Bernardino Basin (cvmhsbbn), San Gabriel Basin (cvmhsgbn), Santa Barbara Channel Basin (cvmhsbcbn), Santa Maria Basin (cvmhsmbn), Ventura Basin (cvmhvbn))
 * [ALBACORE (albacore)](https://github.com/SCECcode/albacore)
 * [CANVAS (canvas)](https://github.com/SCECcode/canvas)
 * [CCA-06 (cca)](https://github.com/SCECcode/cca)
