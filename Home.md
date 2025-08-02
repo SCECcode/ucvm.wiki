@@ -9,15 +9,15 @@ The Unified Community Velocity Model (UCVM) software framework is a collection o
 
 ## Changes in UCVM v25.7
 
-A major update in UCVM v25.7 is the adoption of PROJ 8.1.1. As a result, this version no longer includes the [[CenCal](https://github.com/SCECcode/cencal)](https://github.com/SCECcode/cencal) model, which depends on an earlier version of PROJ. However, the newer USGS San Francisco Bay Region velocity model v21.1—an updated version of the CenCal model—is available in this release.
+This version of UCVM includes several new velocity models developed by collaborating research organizations, including the USGS, University of Wisconsin, LLNL, and others. For authoritative information about how these models were developed and guidance on their appropriate use, please refer to the original model developers.
+
+Starting with this UCVM v25.7 release, we have updated UCVM to use a new version of PROJ, called PROJ 8.1.1. The [[CenCal](https://github.com/SCECcode/cencal)](https://github.com/SCECcode/cencal) velocity model, which was previously accessible through UCVM, depends on an earlier version of PROJ, so this model is no longer supported. However, the newer USGS San Francisco Bay Region velocity model v21.1, which is an updated version of the CenCal model, is available in this UCVM release.
 
 SCEC has also developed several high-resolution, large-scale regional velocity models for use in CyberShake simulations, including CS173, CS173-H, and CS248. These models are maintained in UCVM to support reproducibility of previous CyberShake runs. Because of their size (over 100 GB) and their specific design for CyberShake workflows, they are not included in the standard UCVM distribution.
 
 If you need access to these models, please contact the UCVM development team at [[software@scec.org](mailto:software@scec.org)](mailto:software@scec.org), or open an issue on the [[UCVM GitHub repository](https://github.com/SCECcode/ucvm)](https://github.com/SCECcode/ucvm), and we will assist you with installation.
 
-This version of UCVM includes several new velocity models developed by collaborating research organizations, including the USGS, University of Wisconsin, LLNL, and others. For authoritative information about how these models were developed and guidance on their appropriate use, please refer to the original model developers.
-
-Velocity models in UCVM are identified by both a descriptive name and an abbreviation used in UCVM commands. Users should first locate the model of interest by its descriptive name, then use the corresponding abbreviation to access it within UCVM. The list below provides each available model along with its descriptive name and UCVM abbreviation.
+Velocity models that can be queried by UCVM are identified by both a descriptive name and an abbreviation that is used in UCVM commands. Users should first locate the model of interest by its descriptive name, then use the corresponding abbreviation to access it within UCVM. The list below provides each available model along with its descriptive name and UCVM abbreviation.
 
 ## Collection of repositories in UCVM ecosystem
 
