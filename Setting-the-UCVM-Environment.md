@@ -1,4 +1,6 @@
-During UCVM installation, a script is created that will setup required environment variables used by the UCVM software. Typically, users will add this script to their .bashrc or .cshrc file, so the environment is setup before they invoke UCVM commands.
+During UCVM installation, a script is created that will setup required environment variables used by the UCVM software. Typically, users will add this script to their .bashrc or .cshrc file, so the environment is setup before they invoke UCVM commands. Two version of this setup file is provided, one for .bashrc users (setup_ucvm.sh) and one for .cshrc users (setup_ucvm.csh).
+
+This script will set needed UCVM environment variables, the PROJ library path, and add the UCVM executables to your path.
 
 ## Defining them using the UCVM setup script
 Example instructions from the UCVM installation include:
