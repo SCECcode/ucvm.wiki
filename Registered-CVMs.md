@@ -84,4 +84,4 @@ SSIP Imperial Valley: small green rectangle
 
 ### Details about Specific Models
 Please see the [[Model-specific Notes|Model-specific-Notes]] for information about specific models,
-and differences between models, registered into USC.
+and differences between models, registered into UCVM.
