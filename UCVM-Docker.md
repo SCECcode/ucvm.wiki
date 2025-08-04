@@ -15,9 +15,9 @@ UCVM Docker images contains UCVM software which can be run without a significant
 - ls /Users/maechlin/ucvm_docker/target
 
 4. Open a terminal window and start the UCVM Docker image using the docker run command below. The UCVM image will be downloaded from Dockerhub. The image is about 6GB so download time may be minutes or longer.
-- docker run -p 8888:8888 --rm -it --mount type=bind,source="$(pwd)"/target,destination=/home/ucvmuser/target ucvm_257_cvmsi:0801
+- docker run --rm -it --mount type=bind,source="$(pwd)"/target,destination=/home/ucvmuser/target sceccode/ucvm_257_cvmsi:0801
 
-5. The images starts and users sees a Linux bash shell command line prompt as user "ucvm" in directory: /app/target
+5. The images starts and users sees a Linux bash shell command line prompt as user "ucvmuser" in directory: /home/ucvmuser/target
  
 7. Run a ucvm_query test query
 - $ucvm_query -f /app/ucvm/conf/ucvm.conf -m cvmh < /app/test_latlons.txt
