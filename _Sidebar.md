@@ -1,5 +1,5 @@
 **[UCVM Documentation](https://github.com/sceccode/ucvm/wiki)**
-1. [Overview and Introduction] (https://github.com/sceccode/ucvm/wiki)
+1. [Overview and Introduction](https://github.com/sceccode/ucvm/wiki)
 2. [Installation](https://github.com/sceccode/ucvm/wiki/How-to-Guides)
 3. [Registered CVMs](https://github.com/SCECcode/ucvm/wiki/Registered-CVMs)
    1. [Model-Specific-Notes](https://github.com/SCECcode/ucvm/wiki/Model-Specific-Notes)
