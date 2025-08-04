@@ -98,7 +98,13 @@ As another example, UCVM v25.7 release was also tested on TACC Stampede3. The mo
 login4.stampede3(1347)$ module list
 
 Currently Loaded Modules:
-  1) autotools/1.4   2) cmake/3.31.5   3) xalt/3.1.1   4) python/3.9.18   5) TACC   6) gcc/13.2.0   7) impi/21.11
+1) autotools/1.4   
+2) cmake/3.31.5   
+3) xalt/3.1.1   
+4) python/3.9.18   
+5) TACC   
+6) gcc/13.2.0   
+7) impi/21.11
 </pre>
 
 ## Velocity Models Registered in UCVM v25.7
