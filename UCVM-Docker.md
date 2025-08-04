@@ -18,13 +18,14 @@ UCVM Docker images contains UCVM software which can be run without a significant
 4. Open a terminal window and start the UCVM Docker image using the docker run command below. The UCVM image will be downloaded from Dockerhub. The image is about 6GB so download time may be minutes or longer.
 - docker run --rm -it --mount type=bind,source="$(pwd)"/target,destination=/home/ucvmuser/target sceccode/ucvm_257_cvmsi:0801
 
-5. The images starts and users sees a Linux bash shell command line prompt as user "ucvmuser" in directory: /home/ucvmuser/target
+5. The images starts and users sees a Linux bash shell command line prompt as user "ucvmuser" in directory: 
+- /home/ucvmuser/target
  
 7. Run a ucvm_query test query
-- $ucvm_query -f /app/ucvm/conf/ucvm.conf -m cvmh < /app/test_latlons.txt
+- $ucvm_query -f /home/ucvmuser/app/ucvm/conf/ucvm.conf -m cvmsi < /home/ucvmuser/app/ucvm/tests/inputs/test_latlons.txt
 
 8. Create your own test_latlons.txt in your "target" directory
 - Files saved to "target" will be saved after container exits. So put any input or outputs in the "target" directory. 
-- If you edit the /app/ucvm/conf/ucvm.conf file, since that file is in the container file system, file edits will be lost when the container exits.
+- If you edit the /home/ucvmuser/app/ucvm/conf/ucvm.conf file, since that file is in the container file system, file edits will be lost when the container exits.
 
 Once installed, UCVM provides an executable program, called ucvm_query, that implements a query interface to multiple seismic velocity models.
