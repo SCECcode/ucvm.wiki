@@ -102,9 +102,11 @@ Currently Loaded Modules:
 </pre>
 
 ## Velocity Models Registered in UCVM v25.7
+The following California velocity models packages are included as part of a standard UCVM installation. 
 
-The following California velocity models packages are included as part of a standard UCVM installation. Each of
-these models can be downloaded during the installation process:
+Detailed descriptions and references for these models can be found in the Model Spectific Notes:
+
+Each of these models can be downloaded during the installation process:
 
 * SCEC CVM-S4: 'cvms' : [Rule-based SCEC Southern California model] 
 * SCEC CVM-S4.26: 'cvms5' : [Tomography improved Southern California model - based on CVM-S starting model]
