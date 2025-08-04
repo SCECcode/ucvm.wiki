@@ -15,8 +15,14 @@ UCVM Docker images contains UCVM software which can be run without a significant
 - mkdir target
 - ls /Users/maechlin/ucvm_docker/target
 
-4. Open a terminal window and start the UCVM Docker image using the docker run command below. The UCVM image will be downloaded from Dockerhub. The image is about 6GB so download time may be minutes or longer.
+4. Open a terminal window and start the UCVM Docker image using the docker run command below. The UCVM image will be downloaded from Dockerhub. The image is about 6GB so download time may be minutes or longer. Here are examples for three available images. You only need to run the command that retrieves the model you are interested in querying. You don't need to run all three of these commands.
 - docker run --rm -it --mount type=bind,source="$(pwd)"/target,destination=/home/ucvmuser/target sceccode/ucvm_257_cvmsi:0801
+- docker run --rm -it --mount type=bind,source="$(pwd)"/target,destination=/home/ucvmuser/target sceccode/ucvm_257_cvmh:0801
+- docker run --rm -it --mount type=bind,source="$(pwd)"/target,destination=/home/ucvmuser/target sceccode/ucvm_257_sfcvm:0802
+or
+- docker run --rm -it --mount type=bind,source="$(pwd)"/target,destination=/home/ucvmuser/target sceccode/ucvm_257_cvmsi:latest
+- docker run --rm -it --mount type=bind,source="$(pwd)"/target,destination=/home/ucvmuser/target sceccode/ucvm_257_cvmh:latest
+- docker run --rm -it --mount type=bind,source="$(pwd)"/target,destination=/home/ucvmuser/target sceccode/ucvm_257_sfcvm:latesy
 
 5. The images starts and users sees a Linux bash shell command line prompt as user "ucvmuser" in directory: 
 - /home/ucvmuser/target
