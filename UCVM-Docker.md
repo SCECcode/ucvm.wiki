@@ -4,6 +4,7 @@ UCVM Docker images contains UCVM software which can be run without a significant
 1. Install Docker Client on User Computer and Start Docker Client
 - Docker Client download from [Dockerhub](https://hub.docker.com)
 - Increase Docker configuration to 2 CPUs and 50GB memory
+- Using the Docker Desktop configuration, Select Resources, Select File Sharing, and make sure the installation directory you will use on your local computer is shared with Docker.
 
 2. Open a terminal window on your local computer, and create a directory where you will run UCVM.
 - mkdir /Users/maechlin/ucvm_docker
