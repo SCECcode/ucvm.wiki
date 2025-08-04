@@ -17,7 +17,7 @@ Then log out, and log in, move to tests directory, and run the tests
 </pre>
 
 ## UCVM Environment Variables
-If you have errors running UCVM commands, make sure these two environment variables used by the UCVM software are set in your environment.
+If you have errors running UCVM commands, make sure these two environment variables used by the UCVM software are set in your environment. The required enviroment variables should be defined in the ucvm_env.sh (or ucvm_env.csh) with commands like this:
 
-export UCVM_SRC_PATH=$WORK/ucvm_src/ucvm
-export UCVM_INSTALL_PATH=$WORK/ucvm_257
+* export UCVM_SRC_PATH=$WORK/ucvm_src/ucvm
+* export UCVM_INSTALL_PATH=$WORK/ucvm_257
