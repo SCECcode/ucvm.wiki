@@ -3,7 +3,7 @@
 2. [Registered CVMs](https://github.com/SCECcode/ucvm/wiki/Registered-CVMs)
    1. [Model-Specific-Notes](https://github.com/SCECcode/ucvm/wiki/Model-Specific-Notes)
 3. [UCVM Configuration File](https://github.com/SCECcode/ucvm/wiki/ucvm_conf)
-4. [Setting the UCVM Environment](https://github.com/SCECcode/ucvm/wiki/Setting the UCVM Environment)
+4. [Setting the UCVM Environment](https://github.com/SCECcode/ucvm/wiki/Setting-the-UCVM-Environment)
 5. [Basic UCVM Commands](https://github.com/SCECcode/ucvm/wiki/Command-Reference)
    1. [Query by Elevation or Depth](https://github.com/SCECcode/ucvm/wiki/Query-By-Elevation-Versus-Query-By-Depth)
    2. [Ely/Jordan GTL](https://github.com/SCECcode/ucvm/wiki/GTL)
