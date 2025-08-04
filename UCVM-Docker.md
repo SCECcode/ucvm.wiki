@@ -19,7 +19,9 @@ UCVM Docker images contains UCVM software which can be run without a significant
 - docker run --rm -it --mount type=bind,source="$(pwd)"/target,destination=/home/ucvmuser/target sceccode/ucvm_257_cvmsi:0801
 - docker run --rm -it --mount type=bind,source="$(pwd)"/target,destination=/home/ucvmuser/target sceccode/ucvm_257_cvmh:0801
 - docker run --rm -it --mount type=bind,source="$(pwd)"/target,destination=/home/ucvmuser/target sceccode/ucvm_257_sfcvm:0802
+
 or
+
 - docker run --rm -it --mount type=bind,source="$(pwd)"/target,destination=/home/ucvmuser/target sceccode/ucvm_257_cvmsi:latest
 - docker run --rm -it --mount type=bind,source="$(pwd)"/target,destination=/home/ucvmuser/target sceccode/ucvm_257_cvmh:latest
 - docker run --rm -it --mount type=bind,source="$(pwd)"/target,destination=/home/ucvmuser/target sceccode/ucvm_257_sfcvm:latesy
