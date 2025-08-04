@@ -138,9 +138,9 @@ the models are combined, but no smoothing is done between the models.
 * CVM-H Santa Maria Basin : [cvmhsmbn]
 
 Previous releases of UCVM provided several "tiled" models that were created and used for CyberShake simulations. These are very large models that have been preserved to support analysis and reproducibility of previous SCEC CyberShake results. Unless you are analyzing CyberShake results, it is unlikely you will want to use these models. These large, high resolution models developed for CyberShake simulations are available on request:
-* CS173 : [cs173] : [CyberShake Central California - 2017](https://strike.scec.org/scecpedia/CyberShake_Study_17.3#Velocity_Models)]
-* CS173h : [cs173h] : [CyberShake Central Califorina w/ Harvard San Joaquin and Santa Maria Basins](https://strike.scec.org/scecpedia/UCVMC_CS17.3-H_plots)]
-* CS248: [cs248] : [CyberShake Northen California w/SFCVM, CCA and sf1d velocity models](https://strike.scec.org/scecpedia/CyberShake_Study_24.8#Velocity_Model)]
+* CS173 : [cs173] : [CyberShake Central California - 2017](https://strike.scec.org/scecpedia/CyberShake_Study_17.3#Velocity_Models)
+* CS173h : [cs173h] : [CyberShake Central Califorina w/ Harvard San Joaquin and Santa Maria Basins](https://strike.scec.org/scecpedia/UCVMC_CS17.3-H_plots)
+* CS248: [cs248] : [CyberShake Northen California w/SFCVM, CCA and sf1d velocity models](https://strike.scec.org/scecpedia/CyberShake_Study_24.8#Velocity_Model)
 
 Three 1D models are defined in the ucvm codebase:
 * Southern California 1D Velocity Model: [1d] : A modified Hadley-Kanamori 1D model
