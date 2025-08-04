@@ -711,3 +711,5 @@ SSIP Coachella Valley: small dark red square,
 CVM-H Salton Trough Basin: large white square,
 SSIP Imperial Valley: small green rectangle
 )
+A KML file that can display the UCVM model regions is avialable here:
+* [UCVM v25.7.0 Coverage Regions KML File](https://g-c662a6.a78b8.36fe.data.globus.org/ucvm/v25_7/UCVM_Coverage_Regions_v25_7.kml)
