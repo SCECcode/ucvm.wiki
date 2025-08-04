@@ -256,6 +256,8 @@ seek_axis = fast-X
 seek_direction = bottom-up
 </pre>
 
+reference: Jordan, T. H., Callaghan, S. (2018) SCEC Central Coast Seismic Velocity Model,  USGS 2018 San Francisco Bay Region Seismic Velocity Models for Seismic Hazard Assessment Workshop, Oral Presentation, March 18, 2018
+
 ## ALBACORE
 ALBACORE Southern California off-shore Velocity Model (abbr:albacore) [2.3Mb]. 
 
@@ -279,6 +281,8 @@ from the southern Salton Sea to the USA-Mexico border. The model combines travel
 observations from explosions recorded during the Salton Seismic Imaging Project (SSIP) and 
 the IV1979 active source experiment with local earthquake recordings. The model extends from
 the surface to 8-km depth.
+
+reference: Persaud P., (2016) Integrated 3-D Seismotectonic-Velocity Model of the Salton Trough Region based on Seismicity and Explosive Shots from the Salton Seismic Imaging Project Final Technical Report to U.S. Geological Survey NEHRP, Award G15AP00062.
 
 reference: Persaud P., Y. Ma, J. M. Stock, J. Hole, G. Fuis and L. Han (2016), Fault zone characteristics and basin complexity in the southern Salton Trough, California , Geology, 44(9), p. 747-750, doi:10.1130/G38033.1
 
