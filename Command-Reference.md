@@ -1,4 +1,6 @@
 ## Information required in Basic UCVM Query
+After UCVM is installed, and you have run the ucvm_env.sh (or ucvm_env.csh) script to setup the environment and paths correctly, the UCVM software is ready to run.
+
 The basic UCVM interface is an command line executable called 
 * ucvm_query  
 * e.g. $ ucvm_query -f $UCVM_INSTALL_PATH/conf/ucvm.conf -m cvmh -l 33.84007,-117.95683,0.0

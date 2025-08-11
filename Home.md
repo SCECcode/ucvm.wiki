@@ -7,45 +7,52 @@ UCVM provides seismic velocity information for several California regions. Seism
 
 The Unified Community Velocity Model (UCVM) software framework is a collection of software tools designed to provide a standard interface to multiple, alternative, California velocity models. UCVM development is an interdisciplinary research collaboration involving geoscientists, computer scientists, and software developers. UCVM is used in high resolution 3D wave propagation simulations for California.
 
-## Changes in UCVM v25.7
+This version of UCVM includes several new velocity models developed by collaborating research organizations, including the USGS, University of Wisconsin, LLNL, and others. A list of the available models are posted here: [Registered CVMs](https://github.com/SCECcode/ucvm/wiki/Registered-CVMs). Descriptions of each model and references are posted here: [Model-Specific-Notes](https://github.com/SCECcode/ucvm/wiki/Model-Specific-Notes). For authoritative information about how these models were developed and guidance on their appropriate use, please refer to the original model developers. 
 
-One major change in UCVM v25.7 is the adoptation of PROJ 8.1.1. As the result, some of the accompany CVM model code is not backward compatiable to earlier version and vice versa.
+Velocity models that can be queried by UCVM are identified by both a descriptive name and an abbreviation that is used in UCVM commands. Users should first locate the model of interest by its descriptive name, then use the corresponding abbreviation to access it within UCVM. 
+
+To separate the UCVM software from the original model software and data, we have committed the UCVM software into its own GitHub repository, and now most models are stored in their own GitHub repositories. The UCVM installation process retrieves data from multiple GitHub repositories, including the collection of GitHub repositories listed below.
 
 ## Collection of repositories in UCVM ecosystem
 
 1. This UCVM github repository is for the [UCVM core package](https://github.com/SCECcode/ucvm.git) that provides the UCVM command line interfaces and linkable APIs.
 
 2. These CVM velocity models are managed in their own github repositories 
-* [CVM-S4](https://github.com/SCECcode/cvms) 
-* [CVM-S4.26](https://github.com/SCECcode/cvms5) 
-* [CVM-S4.26.M01](https://github.com/SCECcode/cvmsi)
-* [CVM-H v15.1.1](https://github.com/SCECcode/cvmh) 
+* [CVM-S4 (cvms)](https://github.com/SCECcode/cvms) 
+* [CVM-S4.26 (cvms5)](https://github.com/SCECcode/cvms5) 
+* [CVM-S4.26.M01 (cvmsi)](https://github.com/SCECcode/cvmsi)
+* [CVM-H v15.1.1 (cvmh)](https://github.com/SCECcode/cvmh) 
 * [CVM-H v15.1.1 Basins](https://github.com/SCECcode/cvmhbn)
-  (CVM-H Inner Borderland Basin, CVM-H LA Basin, CVM-H Ridge Basin, 
-  CVM-H Salton Trough Basin, CVM-H San Bernardino Basin, CVM-H San Gabriel Basin,
-  CVM-H Santa Barbara Channel Basin, CVM-H Santa Maria Basin, CVM-H Ventura Basin)
-* [ALBACORE](https://github.com/SCECcode/albacore)
-* [CANVAS](https://github.com/SCECcode/canvas)
-* [CCA](https://github.com/SCECcode/cca)
-* [CS173](https://github.com/SCECcode/cs173)
-* [CS173h](https://github.com/SCECcode/cs173h)
-* [CS 248](https://github.com/SCECcode/cs248)
-* [San Francisco Bay Velocity Model](https://github.com/SCECcode/sfcvm)
-* [San Jacinto Fault Zone](https://github.com/SCECcode/sjfz)
-* [SSIP Coachella Valley](https://github.com/SCECcode/cvlsu)
-* [SSIP Imperial Valley](https://github.com/SCECcode/ivlsu)
-* [UW Statewide](https://github.com/SCECcode/uwlinca)
-* [UW San Francisco Bay](https://github.com/SCECcode/uwsfbcvm)
-* [Wasatch Front Utah](https://github.com/SCECcode/wfcvm)
+  (Inner Borderland Basin (cvmhibbn), LA Basin (cvmhlabn), Ridge Basin (cvmhrbn), Salton Trough Basin (cvmhstbn), San Bernardino Basin (cvmhsbbn), San Gabriel Basin (cvmhsgbn), Santa Barbara Channel Basin (cvmhsbcbn), Santa Maria Basin (cvmhsmbn), Ventura Basin (cvmhvbn))
+* [ALBACORE (albacore)](https://github.com/SCECcode/albacore)
+* [CANVAS (canvas)](https://github.com/SCECcode/canvas)
+* [CCA-06 (cca)](https://github.com/SCECcode/cca)
+* [USGS San Francisco Bay Region Velocity Model (sfcvm)](https://github.com/SCECcode/sfcvm)
+* [San Jacinto Fault Zone (sjfz)](https://github.com/SCECcode/sjfz)
+* [SSIP Coachella Valley (cvlsu)](https://github.com/SCECcode/cvlsu)
+* [SSIP Imperial Valley (ivlsu)](https://github.com/SCECcode/ivlsu)
+* [UW Statewide (uwlinca)](https://github.com/SCECcode/uwlinca)
+* [UW San Francisco Bay (uwsfbcvm)](https://github.com/SCECcode/uwsfbcvm)
+* [Wasatch Front Utah (wfcvm)](https://github.com/SCECcode/wfcvm)
 
-Incompatiable with newer software stack
-* [Cencal](https://github.com/SCECcode/cencal)
+The following models are not distributed as part of the standard UCVM distribution, because of their large size and limited utility. Please contact UCVM developers if you need access to these:
+
+* [CS173 (cs173)](https://github.com/SCECcode/cs173)
+* [CS173-H (cs173h)](https://github.com/SCECcode/cs173h)
+* [CS248 (cs248)](https://github.com/SCECcode/cs248)
 
 3. UCVM matplotlib-based plotting scripts are located in the [UCVM plotting package](https://github.com/SCECcode/ucvm_plotting) github repository. These scripts currently use Python 3.
 
 4. Scripts for retrieving and running UCVM Docker images are located in the [UCVM Docker repository](https://github.com/SCECcode/ucvm_docker) github repository. 
 
 5. Scripts for access and manipulate the UCVM metadata files generated by the UCVM core and by the UCVM plotting scripts [UVM metadata utilities](https://github.com/SCECcode/ucvm_metadata_utilities).
+
+## Changes in UCVM v25.7
+Starting with this UCVM v25.7 release, we have updated UCVM to use a new version of PROJ, called PROJ 8.1.1. The USGS [CenCal](https://github.com/SCECcode/cencal) velocity model, which was previously accessible through UCVM, depends on an earlier version of PROJ, so this model is no longer included in UCVM. However, the newer USGS San Francisco Bay Region velocity model v21.1, which is an updated version of the CenCal model, is available in this UCVM release.
+
+SCEC has also developed several high-resolution, large-scale regional velocity models for use in CyberShake simulations, including CS173, CS173-H, and CS248. These models are maintained in UCVM to support reproducibility of previous CyberShake runs. Because of their size (over 100 GB) and their specific design for CyberShake workflows, they are not included in the standard UCVM distribution.
+
+If you need access to these models, please contact the UCVM development team at [software@scec.org](mailto:software@scec.org), or open an issue on the [UCVM GitHub repository](https://github.com/SCECcode/ucvm), and we will assist you with installation.
 
 ## Documentation
 UCVM is distributed as open-source scientific software. It can be installed compiled and run on most Linux-based computer systems if the system includes software development tools including Python, C, and Fortran compilers, and other software tools.
