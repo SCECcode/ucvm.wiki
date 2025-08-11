@@ -42,7 +42,7 @@ of interest when calling UCVM. The sections below describe each of these registe
 
 ### UCVM Model Coverage Regions in KML Format
 A KML file that can display the UCVM model regions is avialable here:
-* [UCVM v25.7.0 Coverage Regions KML File](https://g-c662a6.a78b8.36fe.data.globus.org/ucvm/v25_7/UCVM_Coverage_Regions_v25_7.kml)
+* [UCVM v25.7.0 Coverage Regions KML File](https://g-3a9041.a78b8.36fe.data.globus.org/ucvm/v25_7/UCVM_Coverage_Regions_v25_7.kml)
 
 ### Map Regions
 
