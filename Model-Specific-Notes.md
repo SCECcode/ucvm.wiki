@@ -17,7 +17,7 @@ results from UCVM.
 ### UCVM Model Coverage Regions in KML Format
 A KML file that can display the UCVM model regions is avialable here:
 * [UCVM v22.7.0 Coverage Regions KML File](https://g-3a9041.a78b8.36fe.data.globus.org/ucvm/v22_7/UCVM_Coverage_Regions_v22_7.kml)
-* [XXX UCVM v25.7.0 Coverage Regions KML File](https://g-3a9041.a78b8.36fe.data.globus.org/ucvm/v25_7/UCVM_Coverage_Regions_v25_7.kml)
+* [UCVM v25.7.0 Coverage Regions KML File](https://g-3a9041.a78b8.36fe.data.globus.org/ucvm/v25_7/UCVM_Coverage_Regions_v25_7.kml)
 
 ## Differences Between UCVM Models
 The velocity models registered into UCVM have been developed independently and they 
