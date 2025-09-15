@@ -60,6 +60,8 @@ compiler and software versions.
 * Git client
 * GNU gcc/gfortran compilers version 10+
 * Python 3.8 (Anaconda 4.10.0 (64-bit))
+* zlib library
+* perl with perl-ExtUtils-MakeMaker perl-Text-Template perl-Pod-Html
 
 External Libraries Installed by UCVM (provided during installation): 
 * Euclid Etree library: http://www.cs.cmu.edu/~euclid
