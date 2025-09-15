@@ -1,13 +1,4 @@
 ## Model Names and Abbreviations
-CVM names and naming conventions within UCVM can be confusing, largely because the CVM 
-model names and abbreviations have changed during UCVM development, and there is not 
-consistent use throughout the software and documentation. 
-
-UCVM users need to know the velocity model of interest, and then the abbreviation that 
-UCVM uses to refer to the CVM of interest. The following tables briefly describes the
-standard CVM models available through UCVM, and the abbreviation used by the UCVM 
-software to refer to each model. 
-
 UCVM is designed to present a standard interface to a variety of veloicty models. 
 The fact that the models have quite different characteristics may introduce unexpected
 results for some applications. In the sections below, we try to describe unique 
