@@ -1,21 +1,20 @@
-## Model Names and Abbreviations
-UCVM is designed to present a standard interface to a variety of veloicty models. 
-The fact that the models have quite different characteristics may introduce unexpected
-results for some applications. In the sections below, we try to describe unique 
-characteristics of the each velocity model, to help users avoid mis-interpreting 
-results from UCVM.
-
-### UCVM Model Coverage Regions in KML Format
+## UCVM Model Coverage Regions in KML Format
 A KML file that can display the UCVM model regions is avialable here:
-* [UCVM v22.7.0 Coverage Regions KML File](https://g-3a9041.a78b8.36fe.data.globus.org/ucvm/v22_7/UCVM_Coverage_Regions_v22_7.kml)
 * [UCVM v25.7.0 Coverage Regions KML File](https://g-3a9041.a78b8.36fe.data.globus.org/ucvm/v25_7/UCVM_Coverage_Regions_v25_7.kml)
+* [UCVM v22.7.0 Coverage Regions KML File](https://g-3a9041.a78b8.36fe.data.globus.org/ucvm/v22_7/UCVM_Coverage_Regions_v22_7.kml)
 
 ## Differences Between UCVM Models
+UCVM is designed to present a standard interface to a variety of veloicty models. 
 The velocity models registered into UCVM have been developed independently and they 
-differ in many respects. UCVM tries to provide a standard interface to these models, 
+differ in many respects. UCVM tries to provide a standard access to these models, 
 which may facilitate comparisons between them. However, often detailed information 
 about how the original models are defined and constructed is required to properly 
-interpret the information provided by them.
+interpret the information provided by them. The fact that the models have quite 
+different characteristics may introduce unexpected results for some applications. 
+
+In the sections below, we try to describe unique 
+characteristics of the each velocity model, to help users avoid mis-interpreting 
+results from UCVM.
 
 The details about each model are typically provided in the associated peer reviewed 
 publication. A list of these publications is given in the UCVM README. The following
