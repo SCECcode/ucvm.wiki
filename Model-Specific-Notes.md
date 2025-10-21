@@ -60,9 +60,6 @@ their own digital elevation model. There can be slight differences between the U
 and the native DEM. This can lead to small discrpencies for queries returned by UCVM and 
 the native model query interface.
 
-ALBACORE model is unusual in that it defines the model with elevation on land, but queries 
-off-shore are relative to sea level.
-
 Models with query by elevation will typically return Vs=0 for regions that are below sea level,
 but above ground level, indicating that the query is in water.
 
@@ -107,6 +104,9 @@ rho properties.
 CVM-H default configuration is to provide no geotechnical layer, and no background model. 
 These can be added by modifying the configuration file in model/config directory. If a GTL 
 is added, it applies a Vs30 GTL and smooths it with the underlying CVM-H properties at 350m.
+The GTL values used are based on CVM-S4 which are known for really good near surface properties 
+values for regions like LA area and Salton sea.
+
 
 reference: Shaw, J. H., et al. (2015), Unified structural representation of the southern California crust and upper mantle, Earth Planet. Sci. Lett., 415, 1–15, doi:10.1016/j.epsl.2015.01.016
 
@@ -259,8 +259,8 @@ defined as query by depth on shore, but query by elevation off-shore. This means
 point in the ocean, depth 0 is not 0 meters below ground level, but 0 meters below mean sea 
 level. In this case, ALBACORE will return Vs=0 to indicate you are in water.
 
-In addition, the ALBACORE model coverage region varies by depth. Many UCVM models are defined 
-for a rectangular region, but the horizontal extent of the ALBACORE models varies by depth.
+ALBACORE model is unusual in that it defines the model with elevation on land, but queries 
+off-shore are relative to sea level.
 
 reference: Bowden, D. C., Kohler, M. D., Tsai, V. C., & Weeraratne, D. S. (2016). Offshore southern California lithospheric velocity structure from noise cross-correlation functions. Journal of Geophysical Research, 121(5), 3415-3427. doi:10.1002/2016JB012919
 
@@ -297,7 +297,17 @@ reference: Magistrale, H, Olsen, KB, Pechmann, JC (2008) Construction and verifi
 ## CVM-H Basin Models
 The CVM-H basin models describe seismic P- and S-wave velocities, and densities in sedimentary basins, based on sonic logs in wells, stacking velocities in seismic reflection surveys, and calibrated age-depth relationships in some basins. The base of models is the top of crystalline or metamorphic rocks below the basins.
 
-These basin models are the same resolution and contain the same material properties found in the CVM-H v15.1 model. However, these basin models are delivered as standlalone models so they can be combined with background models more easily.
+These basin models are found in the CVM-H v15.1 model. However, these basin models are delivered as standlalone models so they can be combined with background models more easily.
+
+These basin models are not identical to the basins within CVM-H for historical reasons. As an example,
+The regional CVM-H originally came with a high resolution model for the LA area, in parallel with a 
+lower resolution model for the larger region, and also including the LA area. Subsequently, only the 
+regional lower resolution model was updated which led to inconsistencies at the boundaries of the
+higher resolution model for the LA area. The UCVM now queries the older, high resolution model in 
+the LA area and the newer lower resolution outside the LA area for CVM-H.  This is the reason for the 
+vertical discontinuities in the plots. The LA basin only model is extracted from the newer, lower 
+resolution model and is therefore very consistent with the CVM-H outside of the basin area but is not
+identical to the higher resolution model for LA area in CVM-H.
 
 reference: Plesch, A., C.H. Thurber, C. Tape, and J.H. Shaw (2021, 08), The SCEC CVM effort: new basin models, enhanced access and tomographic updates. Oral Presentation at 2021 SCEC Annual Meeting
 
@@ -336,6 +346,8 @@ This model describes radially anisotropic P- and S-wave speeds for California an
 publicly available broadband data. CANVAS was determined by optimizing the fit between observed and 
 synthetic data for moderate-magnitude (Mw 4.5-6.5) earthquakes that occurred within its domain. 
 CANVAS effectively predicts waveform fits down to minimum periods of 12 seconds.
+
+Queries off-shore are relative to sea level.
 
 reference: Doody, C., Rodgers, A., Afanasiev, M., Boehm, C., Krischer, L., Chiang, A., & Simmons, N. (2023). CANVAS: An adjoint waveform tomography model of California and Nevada. Journal of Geophysical Research: Solid Earth, 128(12). https://doi.org/10.1029/2023JB027583
 
