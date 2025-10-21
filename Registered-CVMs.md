@@ -87,7 +87,7 @@ SSIP Imperial Valley: small green rectangle
 | Model Name                                 | Valid to add Ely-GTL                                                     | Original Model Query Mode (Depth or Elevation) | UCVM Abbreviation |
 |--------------------------------------------|-------------------------------------------------------------------------|-------------------------------------------------|-------------------|
 | Albacore                                   | No - GTL was not intended for use in ocean regions                      | Depth below ground on land (+), on water (*)                  | alba              |
-| CVM-H v15.1                               | Yes – Turn on GTL using flag in ucvm.conf file                          | Elevation above/below (+/-) sea level           | cvmh              |
+| CVM-H v15.1                               | Yes – Turn on GTL using flag in model data directory                          | Elevation above/below (+/-) sea level           | cvmh              |
 | CVM-S4                                    | No – Model has borehole-based GTL                                        | Depth below ground (+)                           | cvms              |
 | CVM-S4.26                                 | Yes – Turn on GTL using flag in model data directory                     | Depth below ground (+)                           | cvms5             |
 | CVM-S4.26.M01                             | No – Model uses cvm-s4 gtl                                             | Depth below ground (+)                           | cvmsi             |
@@ -95,11 +95,13 @@ SSIP Imperial Valley: small green rectangle
 | CS17.3                                    | No – Model uses CVM-S4.26.M01 which has a GTL                           | Depth below ground (+)                           | cs173             |
 | CS17.3-H                                  | No – Model is based on CCA with GTL added, so GTL was already added.    | Depth below ground (+)                           | cs173h            |
 | CS18.8                                    | No – Model is based CCA06 with GTL and CVM-S4.26.M01 with already have GTLs | Depth below ground (+)                           | cs188             |
-| USGS Bay Area Velocity Model 0.8.3       | No – Model has GTL                                                     | Elevation above/below (+/-) sea level           | cencal            |
+| USGS Bay Area Velocity Model 0.8.3**       | No – Model has GTL                                                     | Elevation above/below (+/-) sea level           | cencal            |
 | Southern California 1D                     | No                                                                     | Depth below ground (+)                           | 1d                |
 | Northridge Region 1D                      | No                                                                     | Depth below ground (+)                           | bbp1d             |
 
 
+* see [[Model-specific Notes|Model-specific-Notes]] for details
+** not supported 
 
 ### Details about Specific Models
 Please see the [[Model-specific Notes|Model-specific-Notes]] for information about specific models,
