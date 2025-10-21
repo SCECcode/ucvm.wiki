@@ -86,18 +86,36 @@ SSIP Imperial Valley: small green rectangle
 
 | Model Name                                 | Valid to add Ely-GTL                                                     | Original Model Query Mode (Depth or Elevation) | UCVM Abbreviation |
 |--------------------------------------------|-------------------------------------------------------------------------|-------------------------------------------------|-------------------|
-| Albacore                                   | No - GTL was not intended for use in ocean regions                      | Depth below ground on land (+), on water (*)                  | alba              |
-| CVM-H v15.1                               | Yes – Turn on GTL using flag in model data directory                          | Elevation above/below (+/-) sea level           | cvmh              |
-| CVM-S4                                    | No – Model has borehole-based GTL                                        | Depth below ground (+)                           | cvms              |
-| CVM-S4.26                                 | Yes – Turn on GTL using flag in model data directory                     | Depth below ground (+)                           | cvms5             |
-| CVM-S4.26.M01                             | No – Model uses cvm-s4 gtl                                             | Depth below ground (+)                           | cvmsi             |
-| CCA06                                     | Yes – Turn on GTL using flag in model data directory                     | Depth below ground (+)                           | cca               |
-| CS17.3                                    | No – Model uses CVM-S4.26.M01 which has a GTL                           | Depth below ground (+)                           | cs173             |
-| CS17.3-H                                  | No – Model is based on CCA with GTL added, so GTL was already added.    | Depth below ground (+)                           | cs173h            |
-| CS18.8                                    | No – Model is based CCA06 with GTL and CVM-S4.26.M01 with already have GTLs | Depth below ground (+)                           | cs188             |
-| USGS Bay Area Velocity Model 0.8.3**       | No – Model has GTL                                                     | Elevation above/below (+/-) sea level           | cencal            |
-| Southern California 1D                     | No                                                                     | Depth below ground (+)                           | 1d                |
-| Northridge Region 1D                      | No                                                                     | Depth below ground (+)                           | bbp1d             |
+| Albacore | No - GTL was not intended for use in ocean regions | Depth below ground on land (+), on water (*) | alba |
+| CVM-H v15.1 | Yes – Turn on GTL using flag in model data directory | Elevation above/below (+/-) sea level | cvmh |
+| CVM-S4 | No – Model has borehole-based GTL | Depth below ground (+) | cvms |
+| CVM-S4.26 | Yes – Turn on GTL using flag in model data directory | Depth below ground (+) | cvms5 |
+| CVM-S4.26.M01 | No – Model uses cvm-s4 gtl | Depth below ground (+) | cvmsi |
+| CCA06 | Yes – Turn on GTL using flag in model data directory | Depth below ground (+) | cca |
+| CS17.3 | No – Model uses CVM-S4.26.M01 which has a GTL | Depth below ground (+) | cs173 |
+| CS17.3-H | No – Model is based on CCA with GTL added, so GTL was already added | Depth below ground (+) | cs173h |
+| CS18.8 | No – Model is based CCA06 with GTL and CVM-S4.26.M01 with already have GTLs | Depth below ground (+) | cs188 |
+| San Jacinto Fault Zone | No??? | Depth below ground (+) | sjfz |
+| UW San Francisco Bay | No??? | Depth below sea level (+) | uwsfbcvm |
+| UW Statewide | No??? | Depth below sea level (+) | uwlinca |
+| CANVAS | No??? | Depth below ground (+) | canvas |
+| USGS San Francisco Bay | No??? | Depth below ground (+) | sfcvm |
+| CS248 | No??? sfcvm,cca,sf1d,smoothing | Depth below ground (+) | cs248 |
+| IVLSU | No??? | Depth below ground (+) | ivlsu |
+| CVLSU | No??? | Depth below ground (+) | cvlsu | 
+| WFCVM | No??? | Depth below ground (+) | wfcvm | 
+| CVMHLABN | No??? | Depth below ground (+) | cvmhlabn | 
+| CVMHSGBN | No??? | Depth below ground (+) | cvmhsgbn | 
+| CVMHVBN | No??? | Depth below ground (+) | cvmhvbn | 
+| CVMHIBBN | No??? | Depth below ground (+) | cvmhibbn | 
+| CVMHRBN | No??? | Depth below ground (+) | cvmhrbn | 
+| CVMHSBBN | No??? | Depth below ground (+) | cvmhsbbn | 
+| CVMHSBCBN | No??? | Depth below ground (+) | cvmhsbcbn | 
+| CVMHSMBN | No??? | Depth below ground (+) | cvmhsmbn | 
+| CVMHSTBN | No??? | Depth below ground (+) | cvmhstbn | 
+| USGS Bay Area Velocity Model 0.8.3** | No – Model has GTL | Elevation above/below (+/-) sea level | cencal |
+| Southern California 1D | No | Depth below ground (+) | 1d |
+| Northridge Region 1D | No | Depth below ground (+) | bbp1d |
 | Sierra Foothills 1D | No | Depth below ground (+) | sf1d |
 
 
