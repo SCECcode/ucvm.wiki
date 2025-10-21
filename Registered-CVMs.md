@@ -98,6 +98,7 @@ SSIP Imperial Valley: small green rectangle
 | USGS Bay Area Velocity Model 0.8.3**       | No – Model has GTL                                                     | Elevation above/below (+/-) sea level           | cencal            |
 | Southern California 1D                     | No                                                                     | Depth below ground (+)                           | 1d                |
 | Northridge Region 1D                      | No                                                                     | Depth below ground (+)                           | bbp1d             |
+| Sierra Foothills 1D | No | Depth below ground (+) | sf1d |
 
 
 * see [[Model-specific Notes|Model-specific-Notes]] for details
