@@ -104,8 +104,8 @@ rho properties.
 CVM-H default configuration is to provide no geotechnical layer, and no background model. 
 These can be added by modifying the configuration file in model/config directory. If a GTL 
 is added, it applies a Vs30 GTL and smooths it with the underlying CVM-H properties at 350m.
-The GTL values used are based on CVM-S4 which are known for really good near surface properties 
-values for regions like LA area and Salton sea.
+The GTL values used are based on CVM-S4 which are known for really good near surface properties
+for regions, ie. LA area and Salton sea.
 
 
 reference: Shaw, J. H., et al. (2015), Unified structural representation of the southern California crust and upper mantle, Earth Planet. Sci. Lett., 415, 1–15, doi:10.1016/j.epsl.2015.01.016

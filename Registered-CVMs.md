@@ -86,7 +86,7 @@ SSIP Imperial Valley: small green rectangle
 
 | Model Name                                 | Valid to add Ely-GTL                                                     | Original Model Query Mode (Depth or Elevation) | UCVM Abbreviation |
 |--------------------------------------------|-------------------------------------------------------------------------|-------------------------------------------------|-------------------|
-| Albacore                                   | No - GTL was not intended for use in ocean regions                      | Depth below ground on land (+)                  | alba              |
+| Albacore                                   | No - GTL was not intended for use in ocean regions                      | Depth below ground on land (+), on water (*)                  | alba              |
 | CVM-H v15.1                               | Yes – Turn on GTL using flag in ucvm.conf file                          | Elevation above/below (+/-) sea level           | cvmh              |
 | CVM-S4                                    | No – Model has borehole-based GTL                                        | Depth below ground (+)                           | cvms              |
 | CVM-S4.26                                 | Yes – Turn on GTL using flag in model data directory                     | Depth below ground (+)                           | cvms5             |
