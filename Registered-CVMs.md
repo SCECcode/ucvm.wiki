@@ -98,9 +98,9 @@ SSIP Imperial Valley: small green rectangle
 | San Jacinto Fault Zone | No??? | Depth below ground (+) | sjfz |
 | UW San Francisco Bay | No??? | Depth below sea level (+) | uwsfbcvm |
 | UW Statewide | No??? | Depth below sea level (+) | uwlinca |
-| CANVAS | No??? | Depth below ground (+) | canvas |
+| CANVAS | No??? | Depth below ground on land(+), on water by sea level(+) | canvas |
 | USGS San Francisco Bay | No??? | Depth below ground (+) | sfcvm |
-| CS248 | No??? sfcvm,cca,sf1d,smoothing | Depth below ground (+) | cs248 |
+| CS248 | YES - Model is based on sfcvm, CCA06(GTL disabled) and sf1d | Depth below ground (+) | cs248 |
 | IVLSU | No??? | Depth below ground (+) | ivlsu |
 | CVLSU | No??? | Depth below ground (+) | cvlsu | 
 | WFCVM | No??? | Depth below ground (+) | wfcvm | 

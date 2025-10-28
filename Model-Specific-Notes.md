@@ -107,8 +107,26 @@ is added, it applies a Vs30 GTL and smooths it with the underlying CVM-H propert
 The GTL values used are based on CVM-S4 which are known for really good near surface properties
 for regions, ie. LA area and Salton sea.
 
-
 reference: Shaw, J. H., et al. (2015), Unified structural representation of the southern California crust and upper mantle, Earth Planet. Sci. Lett., 415, 1–15, doi:10.1016/j.epsl.2015.01.016
+
+Various iterative improvements of CVM-H in SCEC reports,
+https://files.scec.org/s3fs-public/reports/2010/10083_report.pdf
+https://files.scec.org/s3fs-public/reports/2010/10081_report.pdf
+https://files.scec.org/s3fs-public/reports/2011/11091_report.pdf
+https://files.scec.org/s3fs-public/reports/2012/64bd7f4198f8ba359b8790b1c920406d/12124_report.pdf
+https://files.scec.org/s3fs-public/reports/2012/ca7d318eaa938b26dee3b5014e7c7c1f/12106_report.pdf
+https://files.scec.org/s3fs-public/reports/2012/2604212aaefed03c88f6e4f702ad4d4c/12037_report.pdf
+https://files.scec.org/s3fs-public/reports/2013/ab972db2744311e3693aca63dbaf3b0e/13013_report.pdf
+https://files.scec.org/s3fs-public/15029report.pdf
+
+### Embedded LA basin 
+
+The exact coordinate for higher resolution LA basin in UTM Zone 11, NAD 27 coordinates are:
+Origin(NW)   : 371053.25 3774000 (-119.322991 / 33.013591)
+NE-Corner    : 417052.25 3774000 (-117.257011 / 33.034954)
+SW-Corner    : 371053.25 3725250 (-119.371155 / 34.770882)
+
+This is the area where the coverage of raw data from oil wells and seismic reflection derived stacking velocities warranted development of a higher resolution grid.
 
 ## CVM-S4
 Southern California Velocity Model developed by SCEC, Caltech, USGS Group with geotechnical 
