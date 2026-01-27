@@ -140,7 +140,7 @@ The later version are considered improvements on previous versions of the SCEC C
 this replaces earlier version. The version available through UCVM contains all available code 
 fixes that have been added to the model since its release in 2004.
 
-This models provides two regions that define a geotechnical layer (GTL), the return low Vs 
+This model provides two regions that define a geotechnical layer (GTL), the return low Vs 
 values, in the top 300m (Vp 200m). These are polygon regions, as shown in the coverage maps, that provide 
 GTL information Los Angeles region and in the Salton Sea area.
 
