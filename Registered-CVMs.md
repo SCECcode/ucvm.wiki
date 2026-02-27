@@ -120,7 +120,7 @@ SSIP Imperial Valley: small green rectangle
 
 
 * see [[Model-specific Notes|Model-specific-Notes]] for details
-** not supported 
+* ** not supported 
 
 ### Details about Specific Models
 Please see the [[Model-specific Notes|Model-specific-Notes]] for information about specific models,
