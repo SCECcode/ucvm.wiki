@@ -410,6 +410,29 @@ reference: Fang, H., H. Zhang, H. Yao, A. Allam, D. Zigone, Y. Ben-Zion, C. Thur
 
 reference: Guo, H., T. Taira, A. Nayak, C. H. Thurber, and E. Hirakawa, Three-dimensional seismic velocity models for the San Francisco Bay region, California from joint body-wave and surface-wave tomography validated by waveform simulation, J. Geophys. Res. Solid Earth, submitted
 
+## SJQBN        
+San Joaquin Basin Velocity Model (abbr:sjqbn) [4.4M].    
+
+San Joaquin basin Velocity Model is from Harvard Group...
+
+Current sjqbn dataset in UCVM is in netcdf format extracted from CS173H dataset by Te-Yang Yeh. The data has z=0 at surface with squashed topography. (similar to cs173) 
+
+reference: XXX
+
+## MUSCAL
+Multi-Scale Statewide California Velocity Model (abbr:muscal) [35M]
+
+The Multi-Scale CALifornia (MUSCAL) statewide Vp and Vs velocity models provide high-quality integrated description of seismic
+structures across the state. Starting with the CANVAS base model (Doody et al., 2023), MUSCAL incorporates multiple regional 
+and local velocity datasets into a unified structure, capturing features ranging from broad crustal-mantle structures to 
+fine-scale local anomalies such as sedimentary basins.
+   To ensure quality, the merged multi-scale models underwent a data-informed refinement process guided by simulations of 
+small validation events. A key feature of MUSCAL is the inclusion of a locally optimized near-surface low-velocity taper 
+(LVT), specifically designed to better represent under-resolved shallow structures and improve the accuracy of ground-motion 
+predictions.
+
+reference: XXX
+
 ## Modified Hadley Kanamori 1D
 Southern California regional 1D model based on Hadley-Kanamori model (abbr:1d) [8Kb].
 
@@ -499,7 +522,7 @@ The following SCEC website provides more information about this model.
 https://scec.usc.edu/scecpedia/BBP_1D_LA_Basin_Model
 [BBP1D LA Basin 1D Model](https://scec.usc.edu/scecpedia/BBP_1D_LA_Basin_Model)
 
-##  Sierra Foothills 1D Model
+## Sierra Foothills 1D Model
 SFCVM Sierra Foothills 1D Model used in Cybershake 24.8 (abbr:sf1d) [].
 
 This model was created by creating a 1D representation of the (unmodified) Sierra region in SFCVM v22.1.  It is intended for use in the northeastern parts of California, a region covered by few CVMs.  It was created by extracting a 1D profile from the Sierra region and then manually creating a 1D model which closely approximates this profile.  Note that the Sierra region as specified in SFCVM v22.1 has high near surface velocities (around 3500 m/s), so this is reflected in Sierra Foothills 1D as well.
