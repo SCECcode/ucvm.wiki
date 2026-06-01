@@ -151,7 +151,7 @@ reference: Magistrale, H, Day, S, Clayton, RW, Graves, RW (2000) The SCEC southe
 
 reference: Kohler, MD, Magistrale, H, Clayton, RW (2003) Mantle heterogeneities and the SCEC ref three-dimensional seismic velocity model version 3. Bulletin of the Seismological Society of America 93(2): 757–774
 
-#### Bullseyes features in CVM-S4
+### Bullseyes features in CVM-S4
 The bullseyes features that are due to borehole readings embedded within the rules in CVM-S4 become more noticeable due to the GTL processing in CVM-S4. This features will also show up in CVM-S4.26M01.
 
 ## CVM-S4.26
@@ -447,7 +447,7 @@ small validation events. A key feature of MUSCAL is the inclusion of a locally o
 (LVT), specifically designed to better represent under-resolved shallow structures and improve the accuracy of ground-motion 
 predictions.
 
-Optional 1d background model based on model's boundary/surface data points
+Optional 1d background based on model's boundary/surface data points. 
 
 reference: Yeh, T.-Y., Y. Ben-Zion, and K.B. Olsen (2026), Multi-Scale P and S Seismic Velocity Models of California and Western Nevada, JGR, in review.<br>doi: 10.5281/zenodo.19243476
 
