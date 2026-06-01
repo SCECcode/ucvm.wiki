@@ -151,7 +151,7 @@ reference: Magistrale, H, Day, S, Clayton, RW, Graves, RW (2000) The SCEC southe
 
 reference: Kohler, MD, Magistrale, H, Clayton, RW (2003) Mantle heterogeneities and the SCEC ref three-dimensional seismic velocity model version 3. Bulletin of the Seismological Society of America 93(2): 757–774
 
-## Bullseyes features in CVM-S4
+#### Bullseyes features in CVM-S4
 The bullseyes features that are due to borehole readings embedded within the rules in CVM-S4 become more noticeable due to the GTL processing in CVM-S4. This features will also show up in CVM-S4.26M01.
 
 ## CVM-S4.26
