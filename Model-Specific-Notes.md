@@ -389,6 +389,22 @@ This San Jacinto Fault Zone velocity model was obtained using seismic tomography
 
 reference:Fang, H., H. Zhang, H. Yao, A. Allam, D. Zigone, Y. Ben-Zion, C. Thurber, and R. D. van der Hilst (2016), A new algorithm for three-dimensional joint inversion of body-wave and surface-wave data and its application to the Southern California Plate Boundary Region, J. Geophys. Res. Solid Earth, 121, doi:10.1002/2015JB012702
 
+## UWPKFCVM
+The UW Parkfield Velocity Model (abbr:uwpkfcvm) [5.3M].
+
+The UW Parkfield velocity model describes 3D seismic P- and S-wave velocities from a tomographic inversion for crustal structure in the greater Parkfield region. The inversion used the code tomoDD by Zhang and Thurber 
+(BSSA, 2003), which inverts body-wave arrival times for 3D P- and S-wave velocity structure simultaneously 
+with determining earthquake locations. A novel aspect of this model is that it used P- and S-wave arrivals 
+from low-frequency earthquakes (LFEs) to improve resolution at greater depths than previous 
+body-wave tomography studies of the Parkfield region. The coordinate system origin is 
+(35° 57.60' N, -120° 30.28' W) with the Y-axis rotation to an azimuth of 139.2°.
+
+reference:Zeng, Xiangfang, C. H. Thurber, D. R. Shelly, R. M. Harrington, E. S. Cochran, N. L. Bennington, 
+D. Peterson, B. Guo and K. McClement, '3-D P- and S-wave velocity structure and low-frequency 
+earthquake locations in the Parkfield, California region'.  Geophys. J. Int. (2016) 206, 1574–1585.
+doi: 10.1093/gji/ggw217
+
+
 ## UWLINCA
 The UW Statewide Velocity Model (abbr:uwlinca) [700k].
 
@@ -413,11 +429,11 @@ reference: Guo, H., T. Taira, A. Nayak, C. H. Thurber, and E. Hirakawa, Three-di
 ## SJQBN        
 San Joaquin Basin Velocity Model (abbr:sjqbn) [4.4M].    
 
-San Joaquin basin Velocity Model is from Harvard Group...
+San Joaquin basin Velocity Model is from Harvard Structural Geology Group...
 
 Current sjqbn dataset in UCVM is in netcdf format extracted from CS173H dataset by Te-Yang Yeh. The data has z=0 at surface with squashed topography. (similar to cs173) 
 
-reference: XXX
+reference: ??? 
 
 ## MUSCAL
 Multi-Scale Statewide California Velocity Model (abbr:muscal) [35M]
@@ -431,7 +447,9 @@ small validation events. A key feature of MUSCAL is the inclusion of a locally o
 (LVT), specifically designed to better represent under-resolved shallow structures and improve the accuracy of ground-motion 
 predictions.
 
-reference: XXX
+Optional 1d background model based on model's boundary/surface data points
+
+reference: Yeh, T.-Y., Y. Ben-Zion, and K.B. Olsen (2026), Multi-Scale P and S Seismic Velocity Models of California and Western Nevada, JGR, in review.<br>doi: 10.5281/zenodo.19243476
 
 ## Modified Hadley Kanamori 1D
 Southern California regional 1D model based on Hadley-Kanamori model (abbr:1d) [8Kb].
@@ -611,12 +629,12 @@ seek_direction = top-down
 Plots and diagrams of the model available at: [CyberShake Central California - 2017](https://strike.scec.org/scecpedia/CyberShake_Study_17.3#Velocity_Models)]
 
 ## CS17.3-H
-CyberShake Study 17.3 Central California Velocity Model integrated with Harvard group's 
+CyberShake Study 17.3 Central California Velocity Model integrated with Harvard Structural Geology Group's 
 Santa Maria and San Joaquin Basin Models with an optional Ely-Jordan GTL (abbr:cs173h) [72Gb].
 
 This model was suppressed from this release, due to it's large size and limited use, but is 
 available per request. CyperShake Study 17.3 Central California 
-Velocity Model integrated with Harvard group's Santa Maria and San Joaquin Basin Models. 
+Velocity Model integrated with Harvard Structural Geology Group's Santa Maria and San Joaquin Basin Models. 
 The GTL flag is default to off.  When the flag is set, gtl = on, UCVM will add the 
 Ely-Jordan Vs30-based GTL into the top 175 meters.
 

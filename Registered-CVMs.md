@@ -6,6 +6,7 @@ UCVM users need to know the velocity model of interest, and then the abbreviatio
 Model Name | Description | UCVM Abbreviation |Size
 -----------|-------------|-------------------|-----
 San Jacinto Fault Zone  | Vp/Vs tomography in the southern California plate boundary region using body- and surface-wave traveltime data | sjfz | 12M
+UW Parkfield | 3D tomographic inversion for crustal structure (Vp and Vs) in the greater Parkfield region | uwpkfcvm | 5.3M 
 UW San Francisco Bay | 3D tomographic inversion for crustal structure (Vp and Vs) in SF bay region| uwsfbcvm | 864K
 UW Statewide | 3D tomographic inversion model of the P wave velocity structure (Vp) of all of California | uwlinca | 700K
 CANVAS     | An adjoint waveform tomography model of California and Nevada | canvas | 39M
@@ -98,6 +99,7 @@ SSIP Imperial Valley: small green rectangle
 | CS17.3-H | No – Model is based on CCA with GTL added, so GTL was already added | Depth below ground (+) | cs173h |
 | CS18.8 | No – Model is based CCA06 with GTL and CVM-S4.26.M01 with already have GTLs | Depth below ground (+) | cs188 |
 | San Jacinto Fault Zone | No??? | Depth below ground (+) | sjfz |
+| UW Parkfield | No??? | Depth below sea level (+) | uwpkfcvm |
 | UW San Francisco Bay | No??? | Depth below sea level (+) | uwsfbcvm |
 | UW Statewide | No??? | Depth below sea level (+) | uwlinca |
 | CANVAS | No??? | Depth below ground on land(+), on water by sea level(+) | canvas |
