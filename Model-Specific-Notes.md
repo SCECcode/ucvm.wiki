@@ -368,7 +368,7 @@ publicly available broadband data. CANVAS was determined by optimizing the fit b
 synthetic data for moderate-magnitude (Mw 4.5-6.5) earthquakes that occurred within its domain. 
 CANVAS effectively predicts waveform fits down to minimum periods of 12 seconds.
 
-Queries off-shore are relative to sea level.
+Queries off-shore are relative to sea level. (depth=0 at sea-level over water bodies)
 
 reference: Doody, C., Rodgers, A., Afanasiev, M., Boehm, C., Krischer, L., Chiang, A., & Simmons, N. (2023). CANVAS: An adjoint waveform tomography model of California and Nevada. Journal of Geophysical Research: Solid Earth, 128(12). https://doi.org/10.1029/2023JB027583
 
@@ -448,6 +448,8 @@ small validation events. A key feature of MUSCAL is the inclusion of a locally o
 predictions.
 
 Optional 1d background based on model's boundary/surface data points. 
+
+Model validation simulations were ran with topography but model in UCVM is a squashed model where depth=0 for solid surface, ie. land for dry area and ocean bottom in water-covered area. In contrast to CANVAS where ocean-covered area, depth=0 is at sea level, pre-adjustment were made during incorporation with CANVAS. Exception is there are misssing data at deeper water off the coast and the appearance of water body is actually due to the missing data.
 
 reference: Yeh, T.-Y., Y. Ben-Zion, and K.B. Olsen (2026), Multi-Scale P and S Seismic Velocity Models of California and Western Nevada, JGR, in review.<br>doi: 10.5281/zenodo.19243476
 
