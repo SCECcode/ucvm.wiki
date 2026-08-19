@@ -435,8 +435,8 @@ Current sjqbn dataset in UCVM is in netcdf format extracted from CS173H dataset 
 
 reference: ??? 
 
-## MUSCAL
-Multi-Scale Statewide California Velocity Model (abbr:muscal) [35M]
+## MUSCALNC
+Multi-Scale Statewide California Velocity Model (abbr:muscalnc) [35M]
 
 The Multi-Scale CALifornia (MUSCAL) statewide Vp and Vs velocity models provide high-quality integrated description of seismic
 structures across the state. Starting with the CANVAS base model (Doody et al., 2023), MUSCAL incorporates multiple regional 
