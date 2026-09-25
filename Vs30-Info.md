@@ -7,7 +7,7 @@ UCVM provides two sources of Vs30 information, and these two sources of Vs30 may
 ## Map-Based Vs30
 UCVM software framework contains a number of datasets that are used in certain UCVM function. These datasets include (1) a digital elevation model, (2) a bathymetry model, and (3) Vs30 data. These datasets are defined for the full UCVM coverage region. The elevation and bathymetry data are used to support query by elevation and query by depth functions in UCVM. The Vs30 data is used in the Ely/Jordan GTL calculation.
 
-The DEM and bathmetry sources are listed in the primary UCVM reference paper. The Vs30 data is based on two sources. Within California, the UCVM map-based Vs30 data is based on a Wills CGS Vs30 map. The current version of the Vs30 data used is Wills 2017 map, a reference is available in the UCVM release notes, and will be added below. Earlier versions of UCVM used earlier versions of the Wills map.
+The DEM and bathmetry sources are listed in the primary UCVM reference paper. The Vs30 data is based on two sources. Within California, the UCVM map-based Vs30 data is based on the Thompson California Vs30 Model v2(2020) map, a reference is available in the UCVM release notes. Earlier versions of UCVM used earlier versions of the Wills map.
 
 Outside of California, notably nothern Mexico, the UCVM map-based Vs30 data is based on the DEM model (noted above) and a Wald topography relationship, that converts topograpy information into estimated Vs30 values. This Wald method is described in the Wald et al paper, but the basic idea is that regions with steep slopes have high Vs30s, and flat regions have lower Vs30 values.
 
