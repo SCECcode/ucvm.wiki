@@ -41,7 +41,7 @@ To separate the UCVM software from the original model software and data, we have
 * [San Joaquin Basin (sjqbn)](https://github.com/SCECcode/sjqbn)
 
 * [Multi-Scale Statewide California (muscalnc)](https://github.com/SCECcode/muscalnc)
-* [ShakeOut2 (shakeout2)](https://github.com/SCECcode/shakeout2)
+* [ShakeOut Scenario 2.0 (shakeout2)](https://github.com/SCECcode/shakeout2)
 
 The following models are not distributed as part of the standard UCVM distribution, because of their large size and limited utility. Please contact UCVM developers if you need access to these:
 
