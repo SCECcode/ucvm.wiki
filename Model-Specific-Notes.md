@@ -436,7 +436,7 @@ Current sjqbn dataset in UCVM is in netcdf format extracted from CS173H dataset 
 reference: ??? 
 
 ## MUSCALNC
-Multi-Scale Statewide California Velocity Model (abbr:muscalnc) [35M]
+Multi-Scale Statewide California Velocity Model (abbr:muscalnc) [1.4G]
 
 The Multi-Scale CALifornia (MUSCAL) statewide Vp and Vs velocity models provide high-quality integrated description of seismic
 structures across the state. Starting with the CANVAS base model (Doody et al., 2023), MUSCAL incorporates multiple regional 
@@ -452,6 +452,13 @@ Optional 1d background based on model's boundary/surface data points.
 Model validation simulations were ran with topography but model in UCVM is a squashed model where depth=0 for solid surface, ie. land for dry area and ocean bottom in water-covered area. In contrast to CANVAS where ocean-covered area, depth=0 is at sea level, pre-adjustment were made during incorporation with CANVAS. Exception is there are misssing data at deeper water off the coast and the appearance of water body is actually due to the missing data.
 
 reference: Yeh, T.-Y., Y. Ben-Zion, and K.B. Olsen (2026), Multi-Scale P and S Seismic Velocity Models of California and Western Nevada, JGR, in review.<br>doi: 10.5281/zenodo.19243476
+
+## ShakeOut2
+ShakeOut2 Velocity Model (abbr:shakeout2) [834M]
+
+The velocity model for ShakeOut sceario 2.O. Based on cvmsi(embeeded basins with elygtl) and elygtl:taper from 0 to 700m depth and vs/vp/density flloring of 200m, 500m, and 200m. Created with ucvm2mesh and converted into NetCDF data format similar to the muscalnc.
+
+reference: ???
 
 ## Modified Hadley Kanamori 1D
 Southern California regional 1D model based on Hadley-Kanamori model (abbr:1d) [8Kb].
