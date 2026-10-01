@@ -454,9 +454,9 @@ Model validation simulations were ran with topography but model in UCVM is a squ
 reference: Yeh, T.-Y., Y. Ben-Zion, and K.B. Olsen (2026), Multi-Scale P and S Seismic Velocity Models of California and Western Nevada, JGR, in review.<br>doi: 10.5281/zenodo.19243476
 
 ## ShakeOut2
-ShakeOut2 Velocity Model (abbr:shakeout2) [834M]
+ShakeOut Scenario 2.0 Velocity Model (abbr:shakeout2) [834M]
 
-The velocity model for ShakeOut sceario 2.O. Based on cvmsi(embeeded basins with elygtl) and elygtl:taper from 0 to 700m depth and vs/vp/density flloring of 200m, 500m, and 200m. Created with ucvm2mesh and converted into NetCDF data format similar to the muscalnc.
+The velocity model for ShakeOut Scenario 2.O. Based on cvmsi(embeeded basins with elygtl) and elygtl:taper from 0 to 700m depth and vs/vp/density flloring of 200m, 500m, and 200m. Created with ucvm2mesh and converted into NetCDF data format similar to the muscalnc.
 
 reference: ???
 

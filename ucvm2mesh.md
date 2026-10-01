@@ -1,38 +1,44 @@
+
+UCVM can be used to generate large meshes. The UCVM distribution contains a serial meshing program called ucvm2mesh, a parallel version called ucvm2mesh_mpi and a partitioned mpi version for a very large target region, ucvm2mesh_mpi_layer.
+
+ucvm2mesh/ucvm2mesh_mpi/ucvm2mesh_mpi_layer generate mesh in either IJK-12, IJK-20, IJK-32, or SORD format. mesh specificiations are in a given configuration file.
+
+First, ucvm must be installed on a computer cluster. Most current HPC clusters are based on Linux operating systems, and in most cases, they provide the software tools needed to compile and build the ucvmc distribution, including the gnu compilers, a python interpreter, and the automake tools
+
+
+## Example ucvm2mesh
+
 ## Example ucvm2mesh_mpi
-UCVM can be used to generate large meshes. The UCVM distribution contains a serial meshing program called ucvm2mesh. This entry describes a parallel version of the meshing code, used to speed up the meshing process, called ucvm2mesh-mpi. 
+Notice: **ucvm2mesh_mpi** is meant to be run as a MPI job, not as a standalone executable.
 
-Notice: **ucvm2mesh-mpi** is meant to be run as a MPI job, not as a standalone executable.
+This entry describes a parallel version of the meshing code, used to speed up the meshing process, called ucvm2mesh_mpi. 
+Unlike its serial version, ucvm2mesh this command can use multiple cores to generate the mesh. 
 
-ucvm2mesh-mpi generates a mesh in either IJK-12, IJK-20, IJK-32, or SORD format. Unlike its serial version, ucvm2mesh this command can use multiple cores to generate the mesh. It does so by reading in the specifications in a given configuration file.
+## Preparing ucvm2mesh_mpi configuration files
 
-## Preparing ucvm2mesh-mpi configuration files
-First, we'll describe special considerations about running on a computing cluster. Then, we'll show an example of running on a specific cluster, one on campus at USC.
+The configuration files required by ucvm2mesh_mpi are more extensive than other ucvm commands. A working example of a ucvm2mesh_mpi program is provided below.
 
-The configuration files required by ucvm2mesh-mpi are more extensive than other ucvm commands. A working example of a ucvm2mesh_mpi program is provided below.
-
-First, ucvmc must be installed on a computer cluster. Most current HPC clusters are based on Linux operating systems, and in most cases, they provide the software tools needed to compile and build the ucvmc distribution, including the gnu compilers, a python interpreter, and the automake tools
-
-To successfully install and use ucvm2mesh-mpi on a cluster, consider special conditions.
+To successfully install and use ucvm2mesh_mpi on a cluster, ucvm must be built with viable mpi support from computer cluster.
 
 Clusters typically have a variety of disks and filesystems, and the user must figure out how to use them appropriate when building a ucvm mesh. Often a cluster will set a quota on a specific user directory. A cluster will provide a large temporary disk for use by running jobs. Sometimes a cluster will provide a group directory, where members of a group can install codes or store data used by the group.
 
 An important consideration for each cluster file system is whether the filesystem is visible from the compute nodes. In some cases, the computers and disks that the user sees when the log into the cluster is not visible when a job is running on the cluster. In some case, the cluster nodes are different types than the login nodes. UCVMC should be installed on a filesystem that is visible from the compute nodes.
 
-The user should identify locations for the UCVMC/source directory (25GB) and the UCVM/installation directory (20GB). After installation, the source directory can be deleted.
+The user should identify locations for the UCVM/source directory (25GB) and the UCVM/installation directory (20GB). After installation, the source directory can be deleted.
 
-Large meshes require large disk storage. ucvm2mesh-mpi can be used to generate multi-terabyte meshes. When planning to use ucvm2mesh-mpi, the user should identify the output file system with room to store the mesh being created. 
+Large meshes require large disk storage. ucvm2mesh_mpi can be used to generate multi-terabyte meshes. When planning to use ucvm2mesh_mpi, the user should identify the output file system with room to store the mesh being created. 
 
 In some cases, the user can write the output file to the cluster /scratch. However, files written to /scratch can be removed by the cluster software, so typically the user should move the output files off of scratch as part of their cluster job.
 
 ### Selecting the number of nodes and processors (or cores)
-Typically, ucvm2mesh-mpi configurations are organized around processors. The mesh extraction job is divided onto multiple processor, which speeds up the mesh building process. 
+Typically, ucvm2mesh_mpi configurations are organized around processors. The mesh extraction job is divided onto multiple processor, which speeds up the mesh building process. 
 
 Cluster hardware is often discussed using the term node, in which case, a cluster node will often have multiple processors. Typically, you cannot schedule a job on anything less than 1 node. If your node has 32 processors, and you schedule 1 processor per node, the other 31 processors will be idle. However, the RAM memory on a node is often shared by all the processors, so if you try to run 32 processors on a node, each of your jobs will have less RAM to work with. If your job runs out of memory, you may need to run with fewer processors per node.
 
-Worse case, you can run ucvm2mesh-mpi on one processor per node. If your nodes have more then one processor, you can run ucvm2mesh-mpi on multiple processors per node. If you have a 32 processor node, you might be able to run ucvm2mesh-mpi on 32 processors per node.
+Worse case, you can run ucvm2mesh_mpi on one processor per node. If your nodes have more then one processor, you can run ucvm2mesh_mpi on multiple processors per node. If you have a 32 processor node, you might be able to run ucvm2mesh_mpi on 32 processors per node.
 
 ### static versus dynamic linking
-Some cluster require that all executables are statically linked. The default ucvm2mesh-mpi is dynamic linking. Dynamically linked executables are typically smaller, but they achieve lower performance than statically linked programs. Statically linked ucvm2mesh-mpi are advanced topic covered in the advanced user guide on the SCEC wiki.
+Some cluster require that all executables are statically linked. The default ucvm2mesh_mpi is dynamic linking. Dynamically linked executables are typically smaller, but they achieve lower performance than statically linked programs. Statically linked ucvm2mesh_mpi are advanced topic covered in the advanced user guide on the SCEC wiki.
 
 ### Example processor division.
 To figure our how to divide your ucvm2mesh-mpi job onto multiple processors, first calculate the total mesh points. We will use the following example, which defines a 1760800 mesh point mesh.
@@ -77,7 +83,7 @@ meshfile=/lustre/scratch/user/mesh_cvmh_ijk12_2000m.media
 gridfile=/lustre/scratch/user/mesh_cvmh_ijk12_2000m.grid
 </pre>
 
-### Running ucvm2mesh
+### Running ucvm2mesh-mpi
 ucvm2mesh-mpi needs to be submitted as a job to the cluster scheduler. In some cases, this can be done on the command line, like this. 
 mpirun -np 20 ucvm2mesh_mpi -f ./ucvm2mesh_example.conf
 
@@ -96,7 +102,7 @@ ucvmlist=cvmh,bbp1d
 ucvmconf=/auto/scec-00/maechlin/t1/conf/ucvm.conf
 # Gridding cell centered or vertex
 gridtype=CENTER
-# Spacing of cells
+# Spacing of cells(m)
 spacing=2000.0
 # Projection
 proj=+proj=utm +datum=WGS84 +zone=11
@@ -278,7 +284,7 @@ srun -v --mpi=pmi2 /auto/scec-00/maechlin/ucvmc/bin/ucvm2mesh_mpi -f /auto/scec-
 ## Installing and Running UCVM2mesh_mpi
 <pre>
 1.	Building and running UCVMC v171:
-We built and ran UCVMC v17.1 on USC hpc. We re-built it using openmpi libraries and used updated job submit scripts for slurm. 
+We built and ran UCVM v17.1 on USC hpc. We re-built it using openmpi libraries and used updated job submit scripts for slurm. 
 - Examples of how to run ucvm2mesh_mpi are in my directory at 
 - /home/scec-00/maechlin/ucvmc_mpi_testing/testcase6/
 - There is a ucvm2mesh.conf and a makemesh.slurm which run successful for small meshes.
