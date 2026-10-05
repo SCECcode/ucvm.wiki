@@ -55,6 +55,10 @@ spacing=1000.0
 # format: 1 row 1 target depth 
 z_file = so2_zlist
 
+# (optional) filename to store lat/lon coordinate lists
+x_file = so2_xlist
+y_file = so2_ylist
+
 # Projection
 proj=+proj=utm +datum=WGS84 +zone=11
 #to rotate, rot=-39.9
